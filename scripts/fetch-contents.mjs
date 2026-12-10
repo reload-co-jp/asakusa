@@ -133,7 +133,25 @@ const findPlaceId = (places, placeName) => {
 const INSECURE_TLS_HOSTS = new Set(["www.ekimise.jp"])
 const insecureDispatcher = new Agent({ connect: { rejectUnauthorized: false } })
 
+// 429/503(Google ニュース等のレート制限)は待機して再試行する。Retry-Afterがあればそれを優先
+const HTTP_RETRY_STATUSES = new Set([429, 503])
+const HTTP_RETRY_DELAYS_MS = [10000, 30000]
+
 const fetchHtml = async (url) => {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      return await fetchHtmlOnce(url)
+    } catch (err) {
+      if (!HTTP_RETRY_STATUSES.has(err.status) || attempt >= HTTP_RETRY_DELAYS_MS.length) throw err
+      const retryAfterMs = Number(err.retryAfter) * 1000
+      const wait = retryAfterMs > 0 && retryAfterMs <= 60000 ? retryAfterMs : HTTP_RETRY_DELAYS_MS[attempt]
+      console.warn(`  [RETRY] HTTP ${err.status}、${wait / 1000}秒待機後再試行 (${attempt + 1}/${HTTP_RETRY_DELAYS_MS.length})`)
+      await sleep(wait)
+    }
+  }
+}
+
+const fetchHtmlOnce = async (url) => {
   const controller = new AbortController()
   const timer = setTimeout(() => controller.abort(), FETCH_TIMEOUT_MS)
   const insecure = INSECURE_TLS_HOSTS.has(new URL(url).hostname)
@@ -146,7 +164,12 @@ const fetchHtml = async (url) => {
       headers: { "User-Agent": UA },
       ...(insecure ? { dispatcher: insecureDispatcher } : {}),
     })
-    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    if (!res.ok) {
+      const err = new Error(`HTTP ${res.status}`)
+      err.status = res.status
+      err.retryAfter = res.headers.get("retry-after")
+      throw err
+    }
     return await res.text()
   } finally {
     clearTimeout(timer)
