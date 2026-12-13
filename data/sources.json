@@ -236,5 +236,47 @@
     "url": "https://www.walkerplus.com/event_list/ar0313106/taito/",
     "source_type": "event_platform",
     "priority": 4
+  },
+  {
+    "id": "asakusa-keizai",
+    "name": "浅草経済新聞",
+    "url": "https://asakusa.keizai.biz/rss.xml",
+    "source_type": "web_media",
+    "priority": 4
+  },
+  {
+    "id": "kaiten-heiten-asakusa",
+    "name": "開店閉店.com「浅草」",
+    "url": "https://kaiten-heiten.com/search/%E6%B5%85%E8%8D%89/feed/rss2/",
+    "source_type": "web_media",
+    "priority": 4
+  },
+  {
+    "id": "kaiten-heiten-kuramae",
+    "name": "開店閉店.com「蔵前」",
+    "url": "https://kaiten-heiten.com/search/%E8%94%B5%E5%89%8D/feed/rss2/",
+    "source_type": "web_media",
+    "priority": 4
+  },
+  {
+    "id": "kaiten-heiten-oshiage",
+    "name": "開店閉店.com「押上」",
+    "url": "https://kaiten-heiten.com/search/%E6%8A%BC%E4%B8%8A/feed/rss2/",
+    "source_type": "web_media",
+    "priority": 4
+  },
+  {
+    "id": "google-news-asakusa-open",
+    "name": "Google ニュース「浅草 オープン」",
+    "url": "https://news.google.com/rss/search?q=%E6%B5%85%E8%8D%89%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3&hl=ja&gl=JP&ceid=JP:ja",
+    "source_type": "web_media",
+    "priority": 4
+  },
+  {
+    "id": "google-news-kuramae-open",
+    "name": "Google ニュース「蔵前 オープン」",
+    "url": "https://news.google.com/rss/search?q=%E8%94%B5%E5%89%8D%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3&hl=ja&gl=JP&ceid=JP:ja",
+    "source_type": "web_media",
+    "priority": 4
   }
 ]
