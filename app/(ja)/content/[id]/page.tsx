@@ -61,6 +61,8 @@ export const generateMetadata = async ({
       url: localePath(locale, path),
       images: content.image_url ? [content.image_url] : undefined,
       type: "article",
+      publishedTime: content.published_at,
+      section: t.categories[content.category],
     },
   }
 }
@@ -146,6 +148,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           headline: content.title,
           description: content.summary,
           datePublished: content.published_at,
+          dateModified: content.published_at,
           articleSection: t.categories[content.category],
           ...(content.image_url && {
             image: `${SITE_URL}${content.image_url}`,

@@ -1,17 +1,9 @@
 import { contents } from "@/lib/data"
 import { addDays, jstDateString } from "@/lib/date"
 import { SITE_URL } from "@/lib/json-ld"
+import { escapeXml } from "@/lib/xml"
 
 export const dynamic = "force-static"
-
-const escapeXml = (s: string): string =>
-  s.replace(
-    /[<>&'"]/g,
-    (c) =>
-      ({ "<": "&lt;", ">": "&gt;", "&": "&amp;", "'": "&apos;", '"': "&quot;" })[
-        c
-      ]!
-  )
 
 // Google News サイトマップ。対象は直近2日以内に公開したニュース記事のみ
 // https://developers.google.com/search/docs/crawling-indexing/sitemaps/news-sitemap
