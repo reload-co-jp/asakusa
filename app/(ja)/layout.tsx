@@ -17,8 +17,12 @@ export const generateMetadata = async (): Promise<Metadata> => {
     metadataBase: new URL(SITE_URL),
     title: t.siteName,
     description: t.siteDescription,
-    // Google Discoverで大きい画像プレビューを許可
-    robots: { "max-image-preview": "large" },
+    // Google Discoverで大きい画像プレビュー・スニペット全文を許可
+    robots: {
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
     // 動的セグメント[locale]下ではファイル規約のopengraph-imageが静的exportで正しく出力されないためpublic/に置く
     openGraph: { images: "/opengraph-image.png" },
   }
@@ -68,7 +72,15 @@ const RootLayout = async ({ children }: { children: React.ReactNode }) => {
       className={`${serif.variable} ${display.variable}`}
       lang={HTML_LANG[locale]}
     >
-      <head />
+      <head>
+        {/* Google Discoverのフォロー・Google News用フィード(ページ毎のalternatesで上書きされないよう直接出す) */}
+        <link
+          href={`${SITE_URL}/feed.xml`}
+          rel="alternate"
+          title={t.siteName}
+          type="application/rss+xml"
+        />
+      </head>
       <body>
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-YER1QP2CXX"
