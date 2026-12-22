@@ -7,13 +7,6 @@
     "priority": 1
   },
   {
-    "id": "taito-event",
-    "name": "台東区イベント",
-    "url": "https://www.city.taito.lg.jp/event/index.html",
-    "source_type": "government",
-    "priority": 1
-  },
-  {
     "id": "e-asakusa",
     "name": "浅草観光連盟",
     "url": "https://e-asakusa.jp/",
@@ -51,7 +44,7 @@
   {
     "id": "hanayashiki",
     "name": "浅草花やしき",
-    "url": "https://www.hanayashiki.net/event_this/",
+    "url": "https://www.hanayashiki.net/",
     "source_type": "official",
     "priority": 2
   },
@@ -81,7 +74,8 @@
     "name": "浅草地下街",
     "url": "https://asakusachikagai.com/",
     "source_type": "official",
-    "priority": 2
+    "priority": 2,
+    "disabled": true
   },
   {
     "id": "prtimes",
@@ -99,10 +93,11 @@
   },
   {
     "id": "hanayashiki-kagekijo",
-    "name": "花やしき歌劇場",
+    "name": "浅草花劇場",
     "url": "https://www.hanayashiki-kagekijo.com/",
     "source_type": "official",
-    "priority": 2
+    "priority": 2,
+    "feed_url": "https://www.hanayashiki-kagekijo.com/events/json/{year}/list.json"
   },
   {
     "id": "asakusa-toyokan",
@@ -126,7 +121,7 @@
     "priority": 4
   },
   {
-    "id": "google-news",
+    "id": "google-news-event",
     "name": "Google ニュース「浅草 イベント」",
     "url": "https://news.google.com/rss/search?q=%E6%B5%85%E8%8D%89%20%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88&hl=ja&gl=JP&ceid=JP:ja",
     "source_type": "web_media",
@@ -144,14 +139,8 @@
     "name": "PR TIMES「田原町」",
     "url": "https://prtimes.jp/main/action.php?run=html&page=searchkey&search_word=%E7%94%B0%E5%8E%9F%E7%94%BA",
     "source_type": "press_release",
-    "priority": 3
-  },
-  {
-    "id": "prtimes-inaricho",
-    "name": "PR TIMES「稲荷町」",
-    "url": "https://prtimes.jp/main/action.php?run=html&page=searchkey&search_word=%E7%A8%B2%E8%8D%B7%E7%94%BA",
-    "source_type": "press_release",
-    "priority": 3
+    "priority": 3,
+    "disabled": true
   },
   {
     "id": "prtimes-honjoazumabashi",
@@ -231,6 +220,34 @@
     "priority": 2
   },
   {
+    "id": "mokubatei",
+    "name": "浅草 木馬亭",
+    "url": "https://mokubatei.com/new",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "kappabashi",
+    "name": "かっぱ橋道具街",
+    "url": "https://www.kappabashi.or.jp/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "tokyo-solamachi",
+    "name": "東京ソラマチ",
+    "url": "https://www.tokyo-solamachi.jp/event/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
+    "id": "sumida-aquarium",
+    "name": "すみだ水族館",
+    "url": "https://www.sumida-aquarium.com/news/",
+    "source_type": "official",
+    "priority": 2
+  },
+  {
     "id": "walkerplus-taito",
     "name": "ウォーカープラス 台東区",
     "url": "https://www.walkerplus.com/event_list/ar0313106/taito/",
@@ -270,13 +287,7 @@
     "name": "Google ニュース「浅草 オープン」",
     "url": "https://news.google.com/rss/search?q=%E6%B5%85%E8%8D%89%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3&hl=ja&gl=JP&ceid=JP:ja",
     "source_type": "web_media",
-    "priority": 4
-  },
-  {
-    "id": "google-news-kuramae-open",
-    "name": "Google ニュース「蔵前 オープン」",
-    "url": "https://news.google.com/rss/search?q=%E8%94%B5%E5%89%8D%20%E3%82%AA%E3%83%BC%E3%83%97%E3%83%B3&hl=ja&gl=JP&ceid=JP:ja",
-    "source_type": "web_media",
-    "priority": 4
+    "priority": 4,
+    "disabled": true
   }
 ]

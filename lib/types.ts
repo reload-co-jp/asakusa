@@ -194,6 +194,10 @@ export type Source = {
   url: string
   source_type: SourceType
   priority: number
+  // 巡回時の取得先(JSON等)。{year} は今年に置換。未指定なら url を取得
+  feed_url?: string
+  // 巡回停止。既存記事の出典表示のため削除せず残す
+  disabled?: boolean
 }
 
 type Localized = Record<"ja" | "en" | "zh", string>

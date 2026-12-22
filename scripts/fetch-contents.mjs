@@ -190,6 +190,30 @@ const rssToHtml = (xml) => {
   return `<html><body>${items.join("\n")}</body></html>`
 }
 
+// JSONの記事一覧(オブジェクト配列)を一覧ページ相当のHTMLに変換する。permalink/url/link をリンク、title をリンク文字列にする
+const JSON_LINK_KEYS = ["title", "permalink", "url", "link", "thumbnail"]
+const jsonToHtml = (text) => {
+  const data = JSON.parse(text)
+  const $ = cheerio.load("")
+  const rows = (Array.isArray(data) ? data : [])
+    .filter((item) => item && typeof item === "object")
+    .map((item) => {
+      const href = item.permalink ?? item.url ?? item.link
+      const a = $("<a>").attr("href", typeof href === "string" ? href : "")
+      a.text(String(item.title ?? ""))
+      const img =
+        typeof item.thumbnail === "string"
+          ? $.html($("<img>").attr("src", item.thumbnail))
+          : ""
+      const rest = Object.entries(item)
+        .filter(([k, v]) => !JSON_LINK_KEYS.includes(k) && v !== "" && v != null)
+        .map(([k, v]) => `${k}: ${typeof v === "string" ? v : JSON.stringify(v)}`)
+        .join(" / ")
+      return `<p>${$.html(a)} ${img} ${$("<span>").text(rest).html()}</p>`
+    })
+  return `<html><body>${rows.join("\n")}</body></html>`
+}
+
 // Google ニュースの記事リンク(news.google.com/rss/articles/...)を元記事URLに変換する。失敗時はnull
 const resolveGoogleNewsUrl = async (url) => {
   const id = new URL(url).pathname.split("/").pop()
@@ -488,9 +512,15 @@ const main = async () => {
   const places = readJson(placesPath)
   const contents = readJson(contentsPath)
 
-  const targetSources = onlySourceId
-    ? sources.filter((s) => s.id === onlySourceId)
-    : sources
+  // disabled: 巡回停止(既存記事の出典表示用に残す)。feed_url: 巡回時の取得先(url は出典表示用)。{year} は今年に置換
+  const year = String(new Date().getFullYear())
+  const targetSources = (
+    onlySourceId
+      ? sources.filter((s) => s.id === onlySourceId)
+      : sources.filter((s) => !s.disabled)
+  ).map((s) =>
+    s.feed_url ? { ...s, url: s.feed_url.replaceAll("{year}", year) } : s
+  )
   if (targetSources.length === 0) {
     console.error(`source not found: ${onlySourceId}`)
     process.exit(1)
@@ -622,6 +652,7 @@ const main = async () => {
     try {
       html = await fetchHtml(source.url)
       if (/^\s*(<\?xml[^>]*>\s*)?<rss/.test(html)) html = rssToHtml(html)
+      else if (/^\s*\[/.test(html)) html = jsonToHtml(html)
       summary.fetched++
     } catch (err) {
       console.warn(`  [SKIP] 取得失敗: ${err.message}`)
