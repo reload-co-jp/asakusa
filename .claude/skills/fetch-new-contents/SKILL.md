@@ -1,6 +1,23 @@
 ---
 name: fetch-new-contents
 description: 取得元サイトから新着記事を取得し、翻訳・画像保存・検証のうえ main にコミットして push する。「新規記事取得」「記事取得」「新着記事を取って」などと頼まれたときに使う。
+argument-hint: "[--source=<id>] [--dry-run]"
+allowed-tools:
+  - Bash(git checkout:*)
+  - Bash(git pull:*)
+  - Bash(git status:*)
+  - Bash(git clean -fdq public/images/contents)
+  - Bash(git add data public/images/contents)
+  - Bash(git commit:*)
+  - Bash(git push origin main)
+  - Bash(git log:*)
+  - Bash(pnpm install --frozen-lockfile)
+  - Bash(pnpm fetch-contents:*)
+  - Bash(pnpm -s test)
+  - Bash(node scripts/translate-contents.mjs:*)
+  - Bash(node -e:*)
+  - Bash(grep:*)
+  - Bash(tail:*)
 ---
 
 # 新規記事取得
@@ -36,8 +53,10 @@ git checkout main && git pull origin main
 ログはスクラッチパッドに保存する。
 
 ```bash
-pnpm fetch-contents > <scratchpad>/fetch.log 2>&1
+pnpm fetch-contents $ARGUMENTS > <scratchpad>/fetch.log 2>&1
 ```
+
+`/fetch-new-contents --source=<id>` のように引数を付けて呼ばれた場合、`$ARGUMENTS` にその引数が入る。`--dry-run` のときは手順 5 以降（検証・コミット・push）を行わず、ログの結果だけ報告する。
 
 - Bash の `run_in_background` で実行し、完了通知を待つ。`sleep` によるポーリングはしない。
 - 取得 → 抽出 → 重複照合（`[dedupe]`）→ `data/contents.json` 書き込み → 翻訳（`translate-contents.mjs`）まで自動で続く。
