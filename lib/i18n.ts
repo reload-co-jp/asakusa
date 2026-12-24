@@ -187,6 +187,12 @@ const ja = {
     categoryLink: (category: string) => `浅草の${category}情報一覧 →`,
     official: "公式情報を見る →",
     related: "関連する浅草の情報",
+    share: {
+      label: "この記事をシェア",
+      copy: "リンクをコピー",
+      copied: "コピーしました",
+      copyFailed: "コピーできませんでした",
+    },
   },
   place: {
     listTitle: "浅草の観光スポット・施設情報｜寺社・劇場・商業施設｜浅草ライブ",
@@ -427,6 +433,12 @@ const en: Dictionary = {
     categoryLink: (category) => `All ${category} in Asakusa →`,
     official: "Official information →",
     related: "Related in Asakusa",
+    share: {
+      label: "Share this article",
+      copy: "Copy link",
+      copied: "Copied",
+      copyFailed: "Could not copy",
+    },
   },
   place: {
     listTitle:
@@ -736,6 +748,12 @@ const zh: Dictionary = {
     categoryLink: (category) => `浅草${category}信息一览 →`,
     official: "查看官方信息 →",
     related: "浅草相关信息",
+    share: {
+      label: "分享本文",
+      copy: "复制链接",
+      copied: "已复制",
+      copyFailed: "复制失败",
+    },
   },
   place: {
     listTitle: "浅草观光景点・设施信息｜寺社・剧场・商业设施｜浅草Live",
