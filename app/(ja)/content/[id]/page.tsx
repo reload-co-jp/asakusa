@@ -15,6 +15,7 @@ import {
   localized,
   Section,
 } from "@/components/elements/content"
+import { ShareButtons } from "@/components/elements/share-buttons"
 import {
   contents,
   getContent,
@@ -303,6 +304,12 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             </a>
           </p>
         ))}
+        <ShareButtons
+          contentId={content.id}
+          labels={t.content.share}
+          title={content.title}
+          url={url}
+        />
       </article>
       {related.length > 0 && (
         <div style={{ margin: "4rem 0 0" }}>
