@@ -4885,6 +4885,1035 @@
       "address": "东京都台东区浅草1-39-7",
       "opening_hours": null,
       "area": "Hoppy通"
+    },
+    "tadim": {
+      "name": "土耳其烧烤餐厅 TADIM",
+      "description": "位于千束的土耳其菜与烤肉餐厅。",
+      "address": "东京都台东区千束3-30-11",
+      "opening_hours": null,
+      "area": "千束"
+    },
+    "kissa-634": {
+      "name": "咖啡馆634",
+      "description": "位于千束的咖啡馆。",
+      "address": "东京都台东区千束4丁目",
+      "opening_hours": null,
+      "area": "千束"
+    },
+    "fuku-cafe": {
+      "name": "福咖啡 fuku-cafe",
+      "description": "位于千束的咖啡馆。",
+      "address": "东京都台东区千束3-23-10",
+      "opening_hours": null,
+      "area": "千束"
+    },
+    "sompoon": {
+      "name": "Sompoon",
+      "description": "位于浅草的泰国菜餐厅。",
+      "address": "东京都台东区浅草5丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "nakajima": {
+      "name": "食堂 中岛",
+      "description": "位于浅草的日式食堂。",
+      "address": "东京都台东区浅草5丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "kazunoya-oiwake": {
+      "name": "和之家 追分",
+      "description": "位于浅草的可欣赏日本民谣的酒馆。",
+      "address": "东京都台东区浅草5-37-7",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "cafe-reise": {
+      "name": "Reise",
+      "description": "位于观音里一带的咖啡馆。",
+      "address": "东京都台东区浅草4丁目",
+      "opening_hours": null,
+      "area": "观音里"
+    },
+    "yorozu-cafe-444": {
+      "name": "Asakusa Yorozu Cafe 444 Fruits Parlor",
+      "description": "位于观音里一带的供应松饼和水果的咖啡馆。",
+      "address": "东京都台东区浅草4丁目",
+      "opening_hours": null,
+      "area": "观音里"
+    },
+    "gyumon-asakusa": {
+      "name": "牛门清真拉面 浅草",
+      "description": "位于浅草的清真拉面店。",
+      "address": "东京都台东区浅草6丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "image-french": {
+      "name": "Image 葡萄酒与法餐",
+      "description": "位于西浅草的葡萄酒与法国菜餐厅。",
+      "address": "东京都台东区西浅草3丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "veganic-monkey-magic": {
+      "name": "Veganic Monkey Magic",
+      "description": "位于浅草2丁目的纯素餐厅。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "eloises-cafe-asakusa": {
+      "name": "ELOISE's Café",
+      "description": "位于浅草2丁目的咖啡馆。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "february-coffee-roastery": {
+      "name": "February Coffee Roastery",
+      "description": "位于浅草2丁目的咖啡烘焙店。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "andesu-matoba": {
+      "name": "Andesu Matoba",
+      "description": "位于观音里一带的由制馅厂“的场制馅所”经营的面包店。",
+      "address": "东京都台东区浅草3-3-2",
+      "opening_hours": null,
+      "area": "观音里"
+    },
+    "febs-coffee-scone": {
+      "name": "feb's coffee & scone",
+      "description": "位于观音里一带的咖啡与司康店。",
+      "address": "东京都台东区浅草3丁目",
+      "opening_hours": null,
+      "area": "观音里"
+    },
+    "the-shokupan-bakery": {
+      "name": "The Shokupan Bakery",
+      "description": "位于西浅草的面包店。",
+      "address": "东京都台东区西浅草3丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "shogun-burger-asakusa": {
+      "name": "Shogun Burger Asakusa",
+      "description": "位于浅草2丁目的汉堡店。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "matchamon": {
+      "name": "MATCHAMON",
+      "description": "位于浅草2丁目的抹茶咖啡馆。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "imoyasu": {
+      "name": "芋安",
+      "description": "位于浅草2丁目的小吃甜品店。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "kagetsudo-honten": {
+      "name": "浅草花月堂 总店",
+      "description": "位于浅草2丁目的以“巨型菠萝包”闻名的店铺。",
+      "address": "东京都台东区浅草2-7-13",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "february-kitchen": {
+      "name": "February Kitchen",
+      "description": "位于浅草2丁目的可享用早餐的咖啡馆。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "blacali": {
+      "name": "BLACALI",
+      "description": "位于花川户的意大利菜餐厅。",
+      "address": "东京都台东区花川户2丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "fukujuya": {
+      "name": "浅草 福寿家",
+      "description": "位于花川户的稻荷寿司专卖店。",
+      "address": "东京都台东区花川户2丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "asakusa-sumo-stable": {
+      "name": "浅草相扑部屋",
+      "description": "位于浅草2丁目的相扑主题餐厅。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "edo-taiyaki": {
+      "name": "江户鲷鱼烧",
+      "description": "位于浅草2丁目的鲷鱼烧店。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "fuglen-asakusa": {
+      "name": "Fuglen Asakusa",
+      "description": "位于浅草2丁目的源自挪威奥斯陆的咖啡吧。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "takesaburo": {
+      "name": "浓厚豚骨拉面 竹三郎",
+      "description": "位于花川户的豚骨拉面店。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "food-sample-cafe": {
+      "name": "食品模型制作体验咖啡馆",
+      "description": "位于花川户的可体验制作食品模型的咖啡馆。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "shochikuen-cafe": {
+      "name": "松竹圆咖啡馆",
+      "description": "位于西浅草的咖啡馆。",
+      "address": "东京都台东区西浅草2-7-6",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "dumbos-bar": {
+      "name": "Dumbo's Bar",
+      "description": "位于西浅草的酒吧。",
+      "address": "东京都台东区西浅草2丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "dochaku": {
+      "name": "Dochaku",
+      "description": "位于西浅草的意大利菜餐厅。",
+      "address": "东京都台东区西浅草2丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "shanghai-shokudo": {
+      "name": "上海食堂",
+      "description": "位于西浅草的中餐馆。",
+      "address": "东京都台东区西浅草2丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "hiton-17": {
+      "name": "飞豚17",
+      "description": "位于西浅草的韩国菜餐厅。",
+      "address": "东京都台东区西浅草2丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "bar-marusu": {
+      "name": "Marusu",
+      "description": "位于西浅草的酒吧。",
+      "address": "东京都台东区西浅草2丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "royal-coffee": {
+      "name": "Royal Coffee",
+      "description": "位于浅草的咖啡馆。",
+      "address": "东京都台东区浅草1丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "monja-monroe": {
+      "name": "浅草文字烧 Monroe",
+      "description": "位于浅草的文字烧与大阪烧餐厅。",
+      "address": "东京都台东区浅草1丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "milk-no-ki": {
+      "name": "Milk no Ki 牛奶之树",
+      "description": "位于浅草的西点店。",
+      "address": "东京都台东区浅草1-40-5",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "asakusa-menchi": {
+      "name": "浅草炸肉饼",
+      "description": "位于浅草2丁目的炸肉饼专卖店。",
+      "address": "东京都台东区浅草2-3-3",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "hatoya-ice": {
+      "name": "鸠家",
+      "description": "位于浅草2丁目的冰淇淋店。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "chochin-monaka": {
+      "name": "浅草灯笼最中",
+      "description": "位于浅草2丁目的冰淇淋最中店。",
+      "address": "东京都台东区浅草2-3-1",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "sawawa-asakusa": {
+      "name": "Sawawa",
+      "description": "位于浅草2丁目的抹茶咖啡馆。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "omiya-asakusa": {
+      "name": "大宫西餐厅 浅草总店",
+      "description": "位于浅草2丁目的1982年开业的西餐厅。",
+      "address": "东京都台东区浅草2-1-3",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "vegan-churros-gday": {
+      "name": "Vegan Churros G'DAY",
+      "description": "位于浅草2丁目的无麸质纯素吉事果专卖店。",
+      "address": "东京都台东区浅草2-22-8",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "tonkatsu-toyama": {
+      "name": "炸猪排 Toyama",
+      "description": "位于花川户的炸猪排专门店。",
+      "address": "东京都台东区花川户1-6-8",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "chotto-matcha": {
+      "name": "Chotto Matcha Asakusa",
+      "description": "位于花川户的抹茶咖啡馆。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "soultrane": {
+      "name": "Jazz Bar SOULTRANE",
+      "description": "位于花川户的有现场演出的爵士酒吧。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "cafe-okaoka": {
+      "name": "CAFE Okaoka",
+      "description": "位于花川户的咖啡馆。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "yooli-cafe": {
+      "name": "YOOLI CAFE",
+      "description": "位于西浅草的咖啡馆。",
+      "address": "东京都台东区西浅草1丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "fujifuku": {
+      "name": "Fujifuku",
+      "description": "位于西浅草的日本料理店。",
+      "address": "东京都台东区西浅草2丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "tsuruya-nishiasakusa": {
+      "name": "鹤屋（西浅草）",
+      "description": "位于西浅草的荞麦面店。",
+      "address": "东京都台东区西浅草2-1-2",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "bar-flamingo": {
+      "name": "Flamingo",
+      "description": "位于西浅草的酒吧。",
+      "address": "东京都台东区西浅草2丁目",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "takaraya-asakusa": {
+      "name": "多から家",
+      "description": "位于浅草的日本料理店。",
+      "address": "东京都台东区浅草1-11-6",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "nagaura": {
+      "name": "寺方荞麦 长浦",
+      "description": "位于浅草的荞麦面店。",
+      "address": "东京都台东区浅草1-13-1",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "mimatsu": {
+      "name": "江户前 三松",
+      "description": "位于浅草的寿司店。",
+      "address": "东京都台东区浅草1-6-5",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "sushi-tsuruoka": {
+      "name": "寿司 鹤冈",
+      "description": "位于浅草的寿司店。",
+      "address": "东京都台东区浅草1-6-5",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "tonkatsu-yutaka": {
+      "name": "炸猪排 Yutaka",
+      "description": "位于浅草的创业于1945年的炸猪排店。",
+      "address": "东京都台东区浅草1-15-9",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "mont-blanc-asakusa": {
+      "name": "Mont Blanc 浅草店",
+      "description": "位于浅草的创业于1979年的手工汉堡肉排专门店。",
+      "address": "东京都台东区浅草1-8-6",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "toriyoshi": {
+      "name": "鸡吉",
+      "description": "位于浅草的鸡肉水炊锅与炭火烧烤店。",
+      "address": "东京都台东区浅草1-8-2",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "asakusa-tokiwa": {
+      "name": "浅草常盘食堂",
+      "description": "位于浅草的日式食堂。",
+      "address": "东京都台东区浅草1-3-3",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "naruto-taiyaki-asakusa": {
+      "name": "鸣门鲷鱼烧本铺",
+      "description": "位于浅草的鲷鱼烧店。",
+      "address": "东京都台东区浅草1丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "saizan": {
+      "name": "菜山",
+      "description": "位于浅草的日本料理店。",
+      "address": "东京都台东区浅草1-21-3",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "tokyo-curry-pan": {
+      "name": "Tokyo Curry Pan",
+      "description": "位于浅草的咖喱面包店。",
+      "address": "东京都台东区浅草1丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "the-new-normal": {
+      "name": "The New Normal",
+      "description": "位于浅草的咖啡馆。",
+      "address": "东京都台东区浅草1丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "yuzu-lab": {
+      "name": "Yuzu Lab.",
+      "description": "位于浅草的面馆。",
+      "address": "东京都台东区浅草1丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "harry-asakusa": {
+      "name": "水獭咖啡馆 HARRY 浅草",
+      "description": "位于浅草的可与水獭互动的咖啡馆。",
+      "address": "东京都台东区浅草1-1-17",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "masudaen": {
+      "name": "增田园 总店",
+      "description": "位于浅草的日本茶店。",
+      "address": "东京都台东区浅草1-1-17",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "monju-asakusa": {
+      "name": "文殊",
+      "description": "位于花川户的荞麦面店。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "yakiniku-tatsujin": {
+      "name": "烤肉达人",
+      "description": "位于花川户的日式烤肉店。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "unatetsu": {
+      "name": "鳗铁",
+      "description": "位于花川户的鳗鱼料理店。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "gyukou": {
+      "name": "牛光",
+      "description": "位于花川户的日本料理店。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "marugoto-vegan": {
+      "name": "Marugoto Vegan Dining 浅草",
+      "description": "位于花川户的纯素餐厅。",
+      "address": "东京都台东区花川户1-3-13",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "suke6-diner": {
+      "name": "SUKE6 DINER",
+      "description": "位于花川户的咖啡馆。",
+      "address": "东京都台东区花川户1丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "baiyan": {
+      "name": "白燕",
+      "description": "位于元浅草的中餐馆。",
+      "address": "东京都台东区元浅草2丁目",
+      "opening_hours": null,
+      "area": "元浅草"
+    },
+    "ichie": {
+      "name": "荞麦与日本酒 Ichie",
+      "description": "位于松谷的荞麦面与日本酒餐厅。",
+      "address": "东京都台东区松谷1-3-15",
+      "opening_hours": null,
+      "area": "松谷"
+    },
+    "jiryu-asakusa": {
+      "name": "浅草 时流",
+      "description": "位于雷门的日式烤肉店。",
+      "address": "东京都台东区雷门1丁目",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "sukiyaki-kawashina": {
+      "name": "寿喜烧 川品",
+      "description": "位于雷门的和牛涮锅与寿喜烧餐厅。",
+      "address": "东京都台东区雷门1-16-9",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "carbo-kaminarimon": {
+      "name": "Carbo（雷门）",
+      "description": "位于雷门的意大利菜餐厅。",
+      "address": "东京都台东区雷门1丁目",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "azumaya": {
+      "name": "吾妻屋",
+      "description": "位于雷门的居酒屋。",
+      "address": "东京都台东区雷门1丁目",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "wagamama-shabu": {
+      "name": "Wagamama 涮涮锅 TOKYO",
+      "description": "位于雷门的涮涮锅餐厅。",
+      "address": "东京都台东区雷门2-16-9 8F",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "oimoyasan-kaminarimon": {
+      "name": "Oimoyasan（雷门）",
+      "description": "位于雷门的红薯点心店。",
+      "address": "东京都台东区雷门2丁目",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "oimoyasan-nakamise": {
+      "name": "Oimoyasan 兴伸（仲见世）",
+      "description": "位于浅草的红薯点心店。",
+      "address": "东京都台东区浅草1-36-6",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "kanmi-nishimura": {
+      "name": "甜品店 西村",
+      "description": "位于雷门的日式甜品店。",
+      "address": "东京都台东区雷门2丁目",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "gonpachi-asakusa": {
+      "name": "权八 浅草",
+      "description": "位于雷门的日本料理店。",
+      "address": "东京都台东区雷门2-1-15",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "matcha-times": {
+      "name": "Matcha Times",
+      "description": "位于雷门的抹茶咖啡馆。",
+      "address": "东京都台东区雷门1丁目",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "ortiga": {
+      "name": "Ortiga",
+      "description": "位于雷门的咖啡馆。",
+      "address": "东京都台东区雷门2丁目",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "enshuya": {
+      "name": "浅草鱼料理 远州屋",
+      "description": "位于田原町的鱼料理店。",
+      "address": "东京都台东区寿2-2-7",
+      "opening_hours": null,
+      "area": "田原町"
+    },
+    "arabian-kebab": {
+      "name": "Arabian Kebab",
+      "description": "位于吾妻桥的土耳其烤肉店。",
+      "address": "东京都墨田区吾妻桥1丁目",
+      "opening_hours": null,
+      "area": "吾妻桥"
+    },
+    "bats-man": {
+      "name": "Bat's Man",
+      "description": "位于田原町的酒吧。",
+      "address": "东京都台东区寿3丁目",
+      "opening_hours": null,
+      "area": "田原町"
+    },
+    "february-cafe": {
+      "name": "February Café",
+      "description": "位于驹形的咖啡馆。",
+      "address": "东京都台东区驹形1丁目",
+      "opening_hours": null,
+      "area": "驹形"
+    },
+    "mocca-coffee-asakusa": {
+      "name": "Mocca Coffee Asakusa",
+      "description": "位于驹形的咖啡馆。",
+      "address": "东京都台东区驹形1丁目",
+      "opening_hours": null,
+      "area": "驹形"
+    },
+    "testa-rossa-cafe": {
+      "name": "Testa Rossa Cafe",
+      "description": "位于驹形的咖啡馆。",
+      "address": "东京都台东区驹形2丁目",
+      "opening_hours": null,
+      "area": "驹形"
+    },
+    "ethical-spirits": {
+      "name": "The Ethical Spirits",
+      "description": "位于藏前的酒吧。",
+      "address": "东京都台东区藏前3丁目",
+      "opening_hours": null,
+      "area": "藏前"
+    },
+    "cafe-bark": {
+      "name": "Bark",
+      "description": "位于藏前的咖啡馆。",
+      "address": "东京都台东区藏前3丁目",
+      "opening_hours": null,
+      "area": "藏前"
+    },
+    "pivot-cafe": {
+      "name": "Pivot",
+      "description": "位于驹形的咖啡馆。",
+      "address": "东京都台东区驹形1丁目",
+      "opening_hours": null,
+      "area": "驹形"
+    },
+    "hamburger-steak-bar": {
+      "name": "Hamburger Steak Bar",
+      "description": "位于驹形的汉堡肉排店。",
+      "address": "东京都台东区驹形2丁目",
+      "opening_hours": null,
+      "area": "驹形"
+    },
+    "mclean": {
+      "name": "McLEAN -old burger stand-",
+      "description": "位于驹形的汉堡店。",
+      "address": "东京都台东区驹形2丁目",
+      "opening_hours": null,
+      "area": "驹形"
+    },
+    "leaves-coffee": {
+      "name": "Leaves Coffee",
+      "description": "位于驹形的咖啡馆。",
+      "address": "东京都台东区驹形2丁目",
+      "opening_hours": null,
+      "area": "驹形"
+    },
+    "atomiyosowaka-kuramae": {
+      "name": "Atomiyosowaka 藏前",
+      "description": "位于藏前的咖啡馆。",
+      "address": "东京都台东区藏前4丁目",
+      "opening_hours": null,
+      "area": "藏前"
+    },
+    "genraku-kuramae": {
+      "name": "藏前元乐 总店",
+      "description": "位于藏前的拉面店。",
+      "address": "东京都台东区藏前2-12-3",
+      "opening_hours": null,
+      "area": "藏前"
+    },
+    "gatsun-kuramae": {
+      "name": "博多拉面 Gatsun 藏前店",
+      "description": "位于本所的豚骨拉面店。",
+      "address": "东京都墨田区本所1丁目",
+      "opening_hours": null,
+      "area": "本所"
+    },
+    "sundae-apart": {
+      "name": "Sundae Apart",
+      "description": "位于藏前的咖啡馆。",
+      "address": "东京都台东区藏前2丁目",
+      "opening_hours": null,
+      "area": "藏前"
+    },
+    "hausbrot": {
+      "name": "Hausbrot",
+      "description": "位于浅草桥的咖啡馆。",
+      "address": "东京都台东区浅草桥3丁目",
+      "opening_hours": null,
+      "area": "浅草桥"
+    },
+    "noodle-bozu": {
+      "name": "Noodle Bozu n坊",
+      "description": "位于浅草桥的面馆。",
+      "address": "东京都台东区浅草桥1丁目",
+      "opening_hours": null,
+      "area": "浅草桥"
+    },
+    "yumeya-asakusabashi": {
+      "name": "梦矢",
+      "description": "位于浅草桥的居酒屋。",
+      "address": "东京都台东区浅草桥2丁目",
+      "opening_hours": null,
+      "area": "浅草桥"
+    },
+    "cafe-di-espresso-asakusabashi": {
+      "name": "Cafe di Espresso",
+      "description": "位于浅草桥的咖啡馆。",
+      "address": "东京都台东区浅草桥2丁目",
+      "opening_hours": null,
+      "area": "浅草桥"
+    },
+    "cafe-tarot": {
+      "name": "CAFÉ Tarot",
+      "description": "位于浅草桥的咖啡馆。",
+      "address": "东京都台东区浅草桥1丁目",
+      "opening_hours": null,
+      "area": "浅草桥"
+    },
+    "tomoyasu-cafe": {
+      "name": "友安制作所Cafe 浅草桥",
+      "description": "位于浅草桥的咖啡馆。",
+      "address": "东京都台东区浅草桥1-7-2",
+      "opening_hours": null,
+      "area": "浅草桥"
+    },
+    "nano-coffee-roaster": {
+      "name": "nano coffee roaster",
+      "description": "位于浅草桥的咖啡烘焙店。",
+      "address": "东京都台东区浅草桥1-17-4",
+      "opening_hours": null,
+      "area": "浅草桥"
+    },
+    "kurashi-to-coffee": {
+      "name": "生活与咖啡 东京",
+      "description": "位于柳桥的咖啡馆。",
+      "address": "东京都台东区柳桥1丁目",
+      "opening_hours": null,
+      "area": "柳桥"
+    },
+    "akarenga-mukojima": {
+      "name": "赤炼瓦",
+      "description": "位于向岛的日式烤肉店。",
+      "address": "东京都墨田区向岛4丁目",
+      "opening_hours": null,
+      "area": "向岛"
+    },
+    "sushi-kansuke": {
+      "name": "寿司 勘助",
+      "description": "位于向岛的寿司店。",
+      "address": "东京都墨田区向岛4丁目",
+      "opening_hours": null,
+      "area": "向岛"
+    },
+    "fujitoraya": {
+      "name": "富士虎屋",
+      "description": "位于花川户的拉面店。",
+      "address": "东京都台东区花川户2丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "dattebayo-ramen": {
+      "name": "Halal and Vegan Ramen Dattebayo!",
+      "description": "位于花川户的清真拉面店。",
+      "address": "东京都台东区花川户2丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "kielo-coffee": {
+      "name": "Kielo Coffee",
+      "description": "位于浅草的咖啡馆。",
+      "address": "东京都台东区浅草7丁目",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "kotakino": {
+      "name": "小泷野",
+      "description": "位于花川户的日式烤肉店。",
+      "address": "东京都台东区花川户2丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "grab-and-go-goodies": {
+      "name": "Grab and Go Goodies",
+      "description": "位于向岛的美式餐厅。",
+      "address": "东京都墨田区向岛3丁目",
+      "opening_hours": null,
+      "area": "向岛"
+    },
+    "cappiness-oshiage": {
+      "name": "CAPPINESS Oshiage 水豚咖啡馆",
+      "description": "位于向岛的可与水豚互动的咖啡馆。",
+      "address": "东京都墨田区向岛3-43-10",
+      "opening_hours": null,
+      "area": "向岛"
+    },
+    "kakukichi": {
+      "name": "烤内脏 角吉",
+      "description": "位于押上的烤内脏居酒屋。",
+      "address": "东京都墨田区押上2丁目",
+      "opening_hours": null,
+      "area": "押上"
+    },
+    "omiga": {
+      "name": "韩国料理 OMIGA",
+      "description": "位于押上的韩国菜餐厅。",
+      "address": "东京都墨田区押上2丁目",
+      "opening_hours": null,
+      "area": "押上"
+    },
+    "asahi-sky-room": {
+      "name": "朝日天空酒廊 Asahi Sky Room",
+      "description": "位于吾妻桥的位于朝日集团总部大楼的观景酒廊。",
+      "address": "东京都墨田区吾妻桥1-23-1",
+      "opening_hours": null,
+      "area": "吾妻桥"
+    },
+    "jasmine-thai-soramachi": {
+      "name": "Jasmine Thai",
+      "description": "位于押上的泰国菜餐厅。",
+      "address": "东京都墨田区押上1丁目",
+      "opening_hours": null,
+      "area": "押上"
+    },
+    "toriasa-soramachi": {
+      "name": "鸟麻 东京晴空街道",
+      "description": "位于押上的鸡肉料理店。",
+      "address": "东京都墨田区押上1丁目",
+      "opening_hours": null,
+      "area": "押上"
+    },
+    "toriton-soramachi": {
+      "name": "回转寿司 Toriton 晴空街道店",
+      "description": "位于押上的回转寿司店。",
+      "address": "东京都墨田区押上1-1-2",
+      "opening_hours": null,
+      "area": "押上"
+    },
+    "kirby-cafe": {
+      "name": "星之卡比咖啡馆 东京",
+      "description": "位于押上的以游戏《星之卡比》为主题的咖啡馆。",
+      "address": "东京都墨田区押上1-1-2",
+      "opening_hours": null,
+      "area": "押上"
+    },
+    "hirai-azumabashi": {
+      "name": "平井",
+      "description": "位于吾妻桥的日本料理店。",
+      "address": "东京都墨田区吾妻桥1丁目",
+      "opening_hours": null,
+      "area": "吾妻桥"
+    },
+    "es-feuilletage": {
+      "name": "es feuilletage",
+      "description": "位于业平的面包店。",
+      "address": "东京都墨田区业平1丁目",
+      "opening_hours": null,
+      "area": "业平"
+    },
+    "okusako": {
+      "name": "Okusako",
+      "description": "位于吾妻桥的日式烤肉店。",
+      "address": "东京都墨田区吾妻桥2丁目",
+      "opening_hours": null,
+      "area": "吾妻桥"
+    },
+    "nomad-coffee-tokyo": {
+      "name": "NOMAD COFFEE TOKYO",
+      "description": "位于业平的咖啡馆。",
+      "address": "东京都墨田区业平1-14-9",
+      "opening_hours": null,
+      "area": "业平"
+    },
+    "unlimited-coffee-bar": {
+      "name": "Unlimited Coffee Bar 东京",
+      "description": "位于业平的精品咖啡吧。",
+      "address": "东京都墨田区业平1-18-2",
+      "opening_hours": null,
+      "area": "业平"
+    },
+    "land-a": {
+      "name": "LAND_A",
+      "description": "位于向岛的位于东京水街的咖啡餐厅。",
+      "address": "东京都墨田区向岛1-2-4",
+      "opening_hours": null,
+      "area": "向岛"
+    },
+    "benkei-asakusa": {
+      "name": "拉面 弁庆 浅草总店",
+      "description": "位于花川户的以浓郁猪背脂汤底闻名的拉面店。",
+      "address": "东京都台东区花川户2-17-9",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "gyoza-no-osama": {
+      "name": "饺子之王",
+      "description": "位于浅草的以煎饺闻名的街坊中餐馆。",
+      "address": "东京都台东区浅草1-30-8",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "bazoku": {
+      "name": "马贼 浅草总店",
+      "description": "位于雷门的以手工拉制面条闻名的拉面与担担面店。",
+      "address": "东京都台东区雷门2-7-6 丰田大厦1F",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "onigiri-yadoroku": {
+      "name": "饭团 浅草宿六",
+      "description": "位于观音里一带的创业于昭和20年代的饭团专门店。",
+      "address": "东京都台东区浅草3-9-10",
+      "opening_hours": null,
+      "area": "观音里"
+    },
+    "dozeu-iidaya": {
+      "name": "泥鳅 饭田屋",
+      "description": "位于西浅草的以泥鳅锅闻名的泥鳅料理店。",
+      "address": "东京都台东区西浅草3-3-2",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "kamameshi-haru": {
+      "name": "元祖釜饭 春 浅草总店",
+      "description": "位于浅草的创业于大正时代的釜饭店。",
+      "address": "东京都台东区浅草1-14-9",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "coffee-hatoya": {
+      "name": "咖啡 Hatoya",
+      "description": "创业于1927年的咖啡馆，位于新仲见世商店街内。",
+      "address": "东京都台东区浅草1-23-8",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "ginza-brazil-asakusa": {
+      "name": "银座Brazil 浅草店",
+      "description": "位于浅草的创业于1948年的咖啡馆。",
+      "address": "东京都台东区浅草1-28-2 2F",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "yoroiya": {
+      "name": "浅草名代拉面 与吕井屋",
+      "description": "位于浅草的酱油拉面店。",
+      "address": "东京都台东区浅草1-36-7",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "denkiya-hall": {
+      "name": "Denkiya Hall",
+      "description": "位于观音里一带的创业于1902年的咖啡馆，招牌是蛋皮包炒面“Omu-maki”。",
+      "address": "东京都台东区浅草4-20-3",
+      "opening_hours": null,
+      "area": "观音里"
+    },
+    "asakusa-mizuguchi": {
+      "name": "食堂酒肴 浅草 水口",
+      "description": "位于浅草2丁目的日式食堂。",
+      "address": "东京都台东区浅草2-4-9",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "otafuku-oden": {
+      "name": "浅草关东煮 大多福",
+      "description": "位于千束的创业于1915年的关东煮店。",
+      "address": "东京都台东区千束1-6-2",
+      "opening_hours": null,
+      "area": "千束"
+    },
+    "hatsuogawa": {
+      "name": "鳗鱼 初小川",
+      "description": "位于雷门的鳗鱼料理店。",
+      "address": "东京都台东区雷门2-8-4",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "hogeisen": {
+      "name": "捕鲸船",
+      "description": "位于浅草2丁目的以鲸鱼料理和炖煮闻名的居酒屋。",
+      "address": "东京都台东区浅草2-4-3",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "honto-saya": {
+      "name": "烤肉 本Tosaya",
+      "description": "位于西浅草的日式烤肉店。",
+      "address": "东京都台东区西浅草3-1-9",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "kaminarimon-maruka": {
+      "name": "雷门 满留贺",
+      "description": "位于浅草的荞麦面店。",
+      "address": "东京都台东区浅草1-1-5",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "asakusa-miuraya": {
+      "name": "浅草 三浦屋",
+      "description": "位于浅草2丁目的河豚料理店。",
+      "address": "东京都台东区浅草2-19-9",
+      "opening_hours": null,
+      "area": "浅草寺周边"
     }
   }
 }

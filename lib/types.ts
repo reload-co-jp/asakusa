@@ -116,6 +116,8 @@ export const GOURMET_GENRES = {
   ramen: "ラーメン",
   yoshoku: "洋食",
   okonomiyaki: "お好み焼・焼きそば",
+  yakiniku: "焼肉",
+  world: "中華・各国料理",
   sweets: "甘味・和菓子",
   cafe: "喫茶・カフェ・パン",
   bar: "居酒屋・バー",

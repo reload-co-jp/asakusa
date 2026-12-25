@@ -239,6 +239,19 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             title={t.place.map(place.name)}
           />
         )}
+        {/* OpenStreetMap由来のデータはライセンス(ODbL)上、出典表示が必要 */}
+        {place.source_id === "openstreetmap" && (
+          <p style={{ fontSize: ".75rem", margin: ".5rem 0 0" }}>
+            <a
+              href="https://www.openstreetmap.org/copyright"
+              rel="noreferrer"
+              style={{ color: "var(--muted)" }}
+              target="_blank"
+            >
+              {t.place.osmCredit}
+            </a>
+          </p>
+        )}
         {RAKUTEN_AFFILIATE_ID && (
           <>
             {hotels.length > 0 && (
