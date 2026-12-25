@@ -4885,6 +4885,1035 @@
       "address": "1-39-7 Asakusa, Taito-ku, Tokyo",
       "opening_hours": null,
       "area": "Hoppy-dori"
+    },
+    "tadim": {
+      "name": "Tadım Turkish Restaurant & Halal Kebab",
+      "description": "A Turkish and kebab restaurant in Senzoku.",
+      "address": "3-30-11 Senzoku, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Senzoku"
+    },
+    "kissa-634": {
+      "name": "Kissa 634",
+      "description": "A coffee shop in Senzoku.",
+      "address": "Senzoku 4-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Senzoku"
+    },
+    "fuku-cafe": {
+      "name": "fuku-cafe",
+      "description": "A café in Senzoku.",
+      "address": "3-23-10 Senzoku, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Senzoku"
+    },
+    "sompoon": {
+      "name": "Sompoon",
+      "description": "A Thai restaurant in Asakusa.",
+      "address": "Asakusa 5-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "nakajima": {
+      "name": "Oshokujidokoro Nakajima",
+      "description": "A traditional Japanese diner in Asakusa.",
+      "address": "Asakusa 5-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "kazunoya-oiwake": {
+      "name": "Kazunoya Oiwake",
+      "description": "An izakaya with live Japanese folk music (minyo). Located in Asakusa.",
+      "address": "5-37-7 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "cafe-reise": {
+      "name": "Reise",
+      "description": "A café in the Kannon-ura area.",
+      "address": "Asakusa 4-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kannon-ura"
+    },
+    "yorozu-cafe-444": {
+      "name": "Asakusa Yorozu Cafe 444 Fruits Parlor",
+      "description": "A café serving pancakes and fruit in the Kannon-ura area.",
+      "address": "Asakusa 4-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kannon-ura"
+    },
+    "gyumon-asakusa": {
+      "name": "Gyumon Halal Ramen Asakusa",
+      "description": "A halal ramen shop in Asakusa.",
+      "address": "Asakusa 6-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "image-french": {
+      "name": "Image (Wine & French)",
+      "description": "A wine and French restaurant in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 3-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "veganic-monkey-magic": {
+      "name": "Veganic Monkey Magic",
+      "description": "A vegan restaurant in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "eloises-cafe-asakusa": {
+      "name": "ELOISE's Café",
+      "description": "A café in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "february-coffee-roastery": {
+      "name": "February Coffee Roastery",
+      "description": "A coffee roastery in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "andesu-matoba": {
+      "name": "Andesu Matoba",
+      "description": "A bakery run by bean-paste maker Matoba Seian in the Kannon-ura area.",
+      "address": "3-3-2 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kannon-ura"
+    },
+    "febs-coffee-scone": {
+      "name": "feb's coffee & scone",
+      "description": "A coffee and scone shop in the Kannon-ura area.",
+      "address": "Asakusa 3-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kannon-ura"
+    },
+    "the-shokupan-bakery": {
+      "name": "The Shokupan Bakery",
+      "description": "A bakery in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 3-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "shogun-burger-asakusa": {
+      "name": "Shogun Burger Asakusa",
+      "description": "A hamburger restaurant in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "matchamon": {
+      "name": "MATCHAMON",
+      "description": "A matcha café in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "imoyasu": {
+      "name": "Imoyasu",
+      "description": "A snack and sweets shop in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "kagetsudo-honten": {
+      "name": "Asakusa Kagetsudo Main Store",
+      "description": "A shop known for its jumbo melonpan in Asakusa 2-chome.",
+      "address": "2-7-13 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "february-kitchen": {
+      "name": "February Kitchen",
+      "description": "A café that also serves breakfast in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "blacali": {
+      "name": "BLACALI",
+      "description": "An Italian restaurant in Hanakawado.",
+      "address": "Hanakawado 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "fukujuya": {
+      "name": "Asakusa Fukujuya",
+      "description": "An inari sushi specialty shop in Hanakawado.",
+      "address": "Hanakawado 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "asakusa-sumo-stable": {
+      "name": "Asakusa Sumo Stable",
+      "description": "A sumo-themed restaurant in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "edo-taiyaki": {
+      "name": "Edo Taiyaki",
+      "description": "A taiyaki (fish-shaped cake) shop in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "fuglen-asakusa": {
+      "name": "Fuglen Asakusa",
+      "description": "A coffee bar originally from Oslo, Norway. Located in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "takesaburo": {
+      "name": "Tonkotsu Ramen Takesaburo",
+      "description": "A tonkotsu ramen shop in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "food-sample-cafe": {
+      "name": "Food Sample Making Cafe",
+      "description": "A café where you can make replica food samples. Located in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "shochikuen-cafe": {
+      "name": "Shochikuen Cafe",
+      "description": "A café in Nishi-Asakusa.",
+      "address": "2-7-6 Nishi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "dumbos-bar": {
+      "name": "Dumbo's Bar",
+      "description": "A bar in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "dochaku": {
+      "name": "Dochaku",
+      "description": "An Italian restaurant in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "shanghai-shokudo": {
+      "name": "Shanghai Shokudo",
+      "description": "A Chinese restaurant in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "hiton-17": {
+      "name": "Hiton 17",
+      "description": "A Korean restaurant in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "bar-marusu": {
+      "name": "Marusu",
+      "description": "A bar in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "royal-coffee": {
+      "name": "Royal Coffee",
+      "description": "A café in Asakusa.",
+      "address": "Asakusa 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "monja-monroe": {
+      "name": "Asakusa Monja Monroe",
+      "description": "A monjayaki and okonomiyaki restaurant in Asakusa.",
+      "address": "Asakusa 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "milk-no-ki": {
+      "name": "Milk no Ki",
+      "description": "A Western-style confectionery in Asakusa.",
+      "address": "1-40-5 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "asakusa-menchi": {
+      "name": "Asakusa Menchi",
+      "description": "A shop specializing in menchi-katsu (fried minced-meat cutlets) in Asakusa 2-chome.",
+      "address": "2-3-3 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "hatoya-ice": {
+      "name": "Hatoya",
+      "description": "An ice cream shop in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "chochin-monaka": {
+      "name": "Asakusa Chochin Monaka",
+      "description": "A shop selling ice cream monaka wafers in Asakusa 2-chome.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "sawawa-asakusa": {
+      "name": "Sawawa",
+      "description": "A matcha café in Asakusa 2-chome.",
+      "address": "Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "omiya-asakusa": {
+      "name": "Restaurant Omiya Asakusa",
+      "description": "A Western-style restaurant opened in 1982 in Asakusa 2-chome.",
+      "address": "2-1-3 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "vegan-churros-gday": {
+      "name": "Vegan Churros G'DAY",
+      "description": "A gluten-free, vegan churro shop. Located in Asakusa 2-chome.",
+      "address": "2-22-8 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "tonkatsu-toyama": {
+      "name": "Tonkatsu Toyama",
+      "description": "A tonkatsu (pork cutlet) restaurant in Hanakawado.",
+      "address": "1-6-8 Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "chotto-matcha": {
+      "name": "Chotto Matcha Asakusa",
+      "description": "A matcha café in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "soultrane": {
+      "name": "Jazz Bar Soultrane",
+      "description": "A jazz bar with live performances. Located in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "cafe-okaoka": {
+      "name": "CAFE Okaoka",
+      "description": "A café in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "yooli-cafe": {
+      "name": "YOOLI CAFE",
+      "description": "A café in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "fujifuku": {
+      "name": "Fujifuku",
+      "description": "A Japanese restaurant in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "tsuruya-nishiasakusa": {
+      "name": "Tsuruya (Nishi-Asakusa)",
+      "description": "A soba restaurant in Nishi-Asakusa.",
+      "address": "2-1-2 Nishi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "bar-flamingo": {
+      "name": "Flamingo",
+      "description": "A bar in Nishi-Asakusa.",
+      "address": "Nishi-Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "takaraya-asakusa": {
+      "name": "Takaraya",
+      "description": "A Japanese restaurant in Asakusa.",
+      "address": "1-11-6 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "nagaura": {
+      "name": "Teragata Soba Nagaura",
+      "description": "A soba restaurant in Asakusa.",
+      "address": "1-13-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "mimatsu": {
+      "name": "Edomae Mimatsu",
+      "description": "A sushi restaurant in Asakusa.",
+      "address": "1-6-5 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "sushi-tsuruoka": {
+      "name": "Sushi Tsuruoka",
+      "description": "A sushi restaurant in Asakusa.",
+      "address": "1-6-5 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "tonkatsu-yutaka": {
+      "name": "Tonkatsu Yutaka",
+      "description": "A tonkatsu restaurant founded in 1945 in Asakusa.",
+      "address": "1-15-9 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "mont-blanc-asakusa": {
+      "name": "Mont Blanc Asakusa",
+      "description": "A handmade hamburg steak restaurant founded in 1979 in Asakusa.",
+      "address": "1-8-6 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "toriyoshi": {
+      "name": "Toriyoshi",
+      "description": "A restaurant serving mizutaki chicken hot pot and charcoal-grilled dishes in Asakusa.",
+      "address": "1-8-2 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "asakusa-tokiwa": {
+      "name": "Asakusa Tokiwa Shokudo",
+      "description": "A traditional Japanese diner in Asakusa.",
+      "address": "1-3-3 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "naruto-taiyaki-asakusa": {
+      "name": "Naruto Taiyaki Hompo",
+      "description": "A taiyaki (fish-shaped cake) shop in Asakusa.",
+      "address": "Asakusa 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "saizan": {
+      "name": "Saizan",
+      "description": "A Japanese restaurant in Asakusa.",
+      "address": "1-21-3 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "tokyo-curry-pan": {
+      "name": "Tokyo Curry Pan",
+      "description": "A curry bread shop in Asakusa.",
+      "address": "Asakusa 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "the-new-normal": {
+      "name": "The New Normal",
+      "description": "A café in Asakusa.",
+      "address": "Asakusa 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "yuzu-lab": {
+      "name": "Yuzu Lab.",
+      "description": "A noodle shop in Asakusa.",
+      "address": "Asakusa 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "harry-asakusa": {
+      "name": "Otter Cafe HARRY Asakusa",
+      "description": "An otter café in Asakusa.",
+      "address": "1-1-17 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "masudaen": {
+      "name": "Masudaen Main Store",
+      "description": "A Japanese tea shop in Asakusa.",
+      "address": "1-1-17 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "monju-asakusa": {
+      "name": "Monju",
+      "description": "A soba restaurant in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "yakiniku-tatsujin": {
+      "name": "Yakiniku no Tatsujin",
+      "description": "A yakiniku (Japanese barbecue) restaurant in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "unatetsu": {
+      "name": "Unatetsu",
+      "description": "An eel restaurant in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "gyukou": {
+      "name": "Gyukou",
+      "description": "A Japanese restaurant in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "marugoto-vegan": {
+      "name": "Marugoto Vegan Dining Asakusa",
+      "description": "A vegan restaurant in Hanakawado.",
+      "address": "1-3-13 Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "suke6-diner": {
+      "name": "SUKE6 DINER",
+      "description": "A café in Hanakawado.",
+      "address": "Hanakawado 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "baiyan": {
+      "name": "Baiyan",
+      "description": "A Chinese restaurant in Moto-Asakusa.",
+      "address": "Moto-Asakusa 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Moto-Asakusa"
+    },
+    "ichie": {
+      "name": "Soba and Sake Ichie",
+      "description": "A soba and sake restaurant in Matsugaya.",
+      "address": "1-3-15 Matsugaya, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Matsugaya"
+    },
+    "jiryu-asakusa": {
+      "name": "Asakusa Jiryu",
+      "description": "A yakiniku (Japanese barbecue) restaurant in Kaminarimon.",
+      "address": "Kaminarimon 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "sukiyaki-kawashina": {
+      "name": "Sukiyaki KAWASHINA",
+      "description": "A wagyu shabu-shabu and sukiyaki restaurant in Kaminarimon.",
+      "address": "1-16-9 Kaminarimon, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "carbo-kaminarimon": {
+      "name": "Carbo (Kaminarimon)",
+      "description": "An Italian restaurant in Kaminarimon.",
+      "address": "Kaminarimon 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "azumaya": {
+      "name": "Azumaya",
+      "description": "An izakaya in Kaminarimon.",
+      "address": "Kaminarimon 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "wagamama-shabu": {
+      "name": "Wagamama Shabu-shabu TOKYO",
+      "description": "A shabu-shabu restaurant in Kaminarimon.",
+      "address": "8F, 2-16-9 Kaminarimon, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "oimoyasan-kaminarimon": {
+      "name": "Oimoyasan (Kaminarimon)",
+      "description": "A sweet potato confectionery in Kaminarimon.",
+      "address": "Kaminarimon 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "oimoyasan-nakamise": {
+      "name": "Oimoyasan Koshin (Nakamise)",
+      "description": "A sweet potato confectionery in Asakusa.",
+      "address": "1-36-6 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "kanmi-nishimura": {
+      "name": "Kanmidokoro Nishimura",
+      "description": "A Japanese sweets parlor in Kaminarimon.",
+      "address": "Kaminarimon 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "gonpachi-asakusa": {
+      "name": "Gonpachi Asakusa",
+      "description": "A Japanese restaurant in Kaminarimon.",
+      "address": "2-1-15 Kaminarimon, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "matcha-times": {
+      "name": "Matcha Times",
+      "description": "A matcha café in Kaminarimon.",
+      "address": "Kaminarimon 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "ortiga": {
+      "name": "Ortiga",
+      "description": "A café in Kaminarimon.",
+      "address": "Kaminarimon 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "enshuya": {
+      "name": "Asakusa Enshuya",
+      "description": "A seafood restaurant in Tawaramachi.",
+      "address": "2-2-7 Kotobuki, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Tawaramachi"
+    },
+    "arabian-kebab": {
+      "name": "Arabian Kebab",
+      "description": "A kebab shop in Azumabashi.",
+      "address": "Azumabashi 1-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Azumabashi"
+    },
+    "bats-man": {
+      "name": "Bat's Man",
+      "description": "A bar in Tawaramachi.",
+      "address": "Kotobuki 3-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Tawaramachi"
+    },
+    "february-cafe": {
+      "name": "February Café",
+      "description": "A café in Komagata.",
+      "address": "Komagata 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Komagata"
+    },
+    "mocca-coffee-asakusa": {
+      "name": "Mocca Coffee Asakusa",
+      "description": "A café in Komagata.",
+      "address": "Komagata 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Komagata"
+    },
+    "testa-rossa-cafe": {
+      "name": "Testa Rossa Cafe",
+      "description": "A café in Komagata.",
+      "address": "Komagata 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Komagata"
+    },
+    "ethical-spirits": {
+      "name": "The Ethical Spirits",
+      "description": "A bar in Kuramae.",
+      "address": "Kuramae 3-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "cafe-bark": {
+      "name": "Bark",
+      "description": "A café in Kuramae.",
+      "address": "Kuramae 3-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "pivot-cafe": {
+      "name": "Pivot",
+      "description": "A café in Komagata.",
+      "address": "Komagata 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Komagata"
+    },
+    "hamburger-steak-bar": {
+      "name": "Hamburger Steak Bar",
+      "description": "A hamburg steak restaurant in Komagata.",
+      "address": "Komagata 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Komagata"
+    },
+    "mclean": {
+      "name": "McLEAN -old burger stand-",
+      "description": "A hamburger restaurant in Komagata.",
+      "address": "Komagata 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Komagata"
+    },
+    "leaves-coffee": {
+      "name": "Leaves Coffee",
+      "description": "A café in Komagata.",
+      "address": "Komagata 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Komagata"
+    },
+    "atomiyosowaka-kuramae": {
+      "name": "Atomiyosowaka Kuramae",
+      "description": "A café in Kuramae.",
+      "address": "Kuramae 4-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "genraku-kuramae": {
+      "name": "Kuramae Genraku Main Store",
+      "description": "A ramen shop in Kuramae.",
+      "address": "2-12-3 Kuramae, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "gatsun-kuramae": {
+      "name": "Hakata Ramen Gatsun Kuramae",
+      "description": "A tonkotsu ramen shop in Honjo.",
+      "address": "Honjo 1-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Honjo"
+    },
+    "sundae-apart": {
+      "name": "Sundae Apart",
+      "description": "A café in Kuramae.",
+      "address": "Kuramae 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "hausbrot": {
+      "name": "Hausbrot",
+      "description": "A café in Asakusabashi.",
+      "address": "Asakusabashi 3-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusabashi"
+    },
+    "noodle-bozu": {
+      "name": "Noodle Bozu n-bo",
+      "description": "A noodle shop in Asakusabashi.",
+      "address": "Asakusabashi 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusabashi"
+    },
+    "yumeya-asakusabashi": {
+      "name": "Yumeya",
+      "description": "An izakaya in Asakusabashi.",
+      "address": "Asakusabashi 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusabashi"
+    },
+    "cafe-di-espresso-asakusabashi": {
+      "name": "Cafe di Espresso",
+      "description": "A café in Asakusabashi.",
+      "address": "Asakusabashi 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusabashi"
+    },
+    "cafe-tarot": {
+      "name": "CAFÉ Tarot",
+      "description": "A café in Asakusabashi.",
+      "address": "Asakusabashi 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusabashi"
+    },
+    "tomoyasu-cafe": {
+      "name": "Tomoyasu Seisakusho Cafe Asakusabashi",
+      "description": "A café in Asakusabashi.",
+      "address": "1-7-2 Asakusabashi, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusabashi"
+    },
+    "nano-coffee-roaster": {
+      "name": "nano coffee roaster",
+      "description": "A coffee roastery in Asakusabashi.",
+      "address": "1-17-4 Asakusabashi, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusabashi"
+    },
+    "kurashi-to-coffee": {
+      "name": "Life and Coffee TOKYO",
+      "description": "A café in Yanagibashi.",
+      "address": "Yanagibashi 1-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Yanagibashi"
+    },
+    "akarenga-mukojima": {
+      "name": "Akarenga",
+      "description": "A yakiniku (Japanese barbecue) restaurant in Mukojima.",
+      "address": "Mukojima 4-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "sushi-kansuke": {
+      "name": "Sushi Kansuke",
+      "description": "A sushi restaurant in Mukojima.",
+      "address": "Mukojima 4-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "fujitoraya": {
+      "name": "Fujitoraya",
+      "description": "A ramen shop in Hanakawado.",
+      "address": "Hanakawado 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "dattebayo-ramen": {
+      "name": "Halal and Vegan Ramen Dattebayo!",
+      "description": "A halal ramen shop in Hanakawado.",
+      "address": "Hanakawado 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "kielo-coffee": {
+      "name": "Kielo Coffee",
+      "description": "A café in Asakusa.",
+      "address": "Asakusa 7-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "kotakino": {
+      "name": "Kotakino",
+      "description": "A yakiniku (Japanese barbecue) restaurant in Hanakawado.",
+      "address": "Hanakawado 2-chome, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "grab-and-go-goodies": {
+      "name": "Grab and Go Goodies",
+      "description": "An American restaurant in Mukojima.",
+      "address": "Mukojima 3-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "cappiness-oshiage": {
+      "name": "CAPPINESS Oshiage Capybara Cafe",
+      "description": "A capybara café in Mukojima.",
+      "address": "3-43-10 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "kakukichi": {
+      "name": "Motsuyaki Kakukichi",
+      "description": "An izakaya specializing in grilled offal in Oshiage.",
+      "address": "Oshiage 2-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Oshiage"
+    },
+    "omiga": {
+      "name": "OMIGA Korean Cuisine",
+      "description": "A Korean restaurant in Oshiage.",
+      "address": "Oshiage 2-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Oshiage"
+    },
+    "asahi-sky-room": {
+      "name": "Asahi Sky Room",
+      "description": "A lounge with a view in the Asahi Group head office building. Located in Azumabashi.",
+      "address": "1-23-1 Azumabashi, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Azumabashi"
+    },
+    "jasmine-thai-soramachi": {
+      "name": "Jasmine Thai",
+      "description": "A Thai restaurant in Oshiage.",
+      "address": "Oshiage 1-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Oshiage"
+    },
+    "toriasa-soramachi": {
+      "name": "Toriasa Tokyo Soramachi",
+      "description": "A chicken restaurant in Oshiage.",
+      "address": "Oshiage 1-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Oshiage"
+    },
+    "toriton-soramachi": {
+      "name": "Toriton Skytree Town Soramachi",
+      "description": "A conveyor-belt sushi restaurant in Oshiage.",
+      "address": "1-1-2 Oshiage, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Oshiage"
+    },
+    "kirby-cafe": {
+      "name": "KIRBY CAFÉ TOKYO",
+      "description": "A café themed on the Kirby video games in Oshiage.",
+      "address": "1-1-2 Oshiage, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Oshiage"
+    },
+    "hirai-azumabashi": {
+      "name": "Hirai",
+      "description": "A Japanese restaurant in Azumabashi.",
+      "address": "Azumabashi 1-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Azumabashi"
+    },
+    "es-feuilletage": {
+      "name": "es feuilletage",
+      "description": "A bakery in Narihira.",
+      "address": "Narihira 1-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Narihira"
+    },
+    "okusako": {
+      "name": "Okusako",
+      "description": "A yakiniku (Japanese barbecue) restaurant in Azumabashi.",
+      "address": "Azumabashi 2-chome, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Azumabashi"
+    },
+    "nomad-coffee-tokyo": {
+      "name": "NOMAD COFFEE TOKYO",
+      "description": "A café in Narihira.",
+      "address": "1-14-9 Narihira, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Narihira"
+    },
+    "unlimited-coffee-bar": {
+      "name": "Unlimited Coffee Bar Tokyo",
+      "description": "A specialty coffee bar in Narihira.",
+      "address": "1-18-2 Narihira, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Narihira"
+    },
+    "land-a": {
+      "name": "LAND_A",
+      "description": "A café-dining restaurant in Tokyo Mizumachi in Mukojima.",
+      "address": "1-2-4 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "benkei-asakusa": {
+      "name": "Ramen Benkei Asakusa",
+      "description": "A ramen shop known for its rich back-fat broth in Hanakawado.",
+      "address": "2-17-9 Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "gyoza-no-osama": {
+      "name": "Gyoza no Osama",
+      "description": "A local Chinese diner known for its gyoza in Asakusa.",
+      "address": "1-30-8 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "bazoku": {
+      "name": "Bazoku Asakusa",
+      "description": "A ramen and dandan noodle shop known for its hand-pulled noodles in Kaminarimon.",
+      "address": "Toyota Bldg. 1F, 2-7-6 Kaminarimon, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "onigiri-yadoroku": {
+      "name": "Onigiri Asakusa Yadoroku",
+      "description": "An onigiri specialty restaurant dating back to the early postwar years in the Kannon-ura area.",
+      "address": "3-9-10 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kannon-ura"
+    },
+    "dozeu-iidaya": {
+      "name": "Dozeu Iidaya",
+      "description": "A loach restaurant known for its dozeu hot pot in Nishi-Asakusa.",
+      "address": "3-3-2 Nishi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "kamameshi-haru": {
+      "name": "Ganso Kamameshi Haru",
+      "description": "A kamameshi (kettle rice) restaurant founded in the Taisho era in Asakusa.",
+      "address": "1-14-9 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "coffee-hatoya": {
+      "name": "Coffee Hatoya",
+      "description": "A coffee shop founded in 1927, inside the Shin-Nakamise arcade.",
+      "address": "1-23-8 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "ginza-brazil-asakusa": {
+      "name": "Ginza Brazil Asakusa",
+      "description": "A coffee shop founded in 1948 in Asakusa.",
+      "address": "2F, 1-28-2 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "yoroiya": {
+      "name": "Yoroiya",
+      "description": "A soy sauce ramen shop in Asakusa.",
+      "address": "1-36-7 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "denkiya-hall": {
+      "name": "Denkiya Hall",
+      "description": "A coffee shop founded in 1902, known for omu-maki (fried noodles wrapped in egg). Located in the Kannon-ura area.",
+      "address": "4-20-3 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kannon-ura"
+    },
+    "asakusa-mizuguchi": {
+      "name": "Asakusa Mizuguchi",
+      "description": "A traditional Japanese diner in Asakusa 2-chome.",
+      "address": "2-4-9 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "otafuku-oden": {
+      "name": "Asakusa Oden Otafuku",
+      "description": "An oden restaurant founded in 1915 in Senzoku.",
+      "address": "1-6-2 Senzoku, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Senzoku"
+    },
+    "hatsuogawa": {
+      "name": "Hatsuogawa",
+      "description": "An eel restaurant in Kaminarimon.",
+      "address": "2-8-4 Kaminarimon, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "hogeisen": {
+      "name": "Hogeisen",
+      "description": "An izakaya known for whale dishes and stew in Asakusa 2-chome.",
+      "address": "2-4-3 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "honto-saya": {
+      "name": "Yakiniku Honto Saya",
+      "description": "A yakiniku (Japanese barbecue) restaurant in Nishi-Asakusa.",
+      "address": "3-1-9 Nishi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "kaminarimon-maruka": {
+      "name": "Kaminarimon Maruka",
+      "description": "A soba restaurant in Asakusa.",
+      "address": "1-1-5 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "asakusa-miuraya": {
+      "name": "Asakusa Miuraya",
+      "description": "A pufferfish (fugu) restaurant in Asakusa 2-chome.",
+      "address": "2-19-9 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
     }
   }
 }

@@ -289,5 +289,13 @@
     "source_type": "web_media",
     "priority": 4,
     "disabled": true
+  },
+  {
+    "id": "openstreetmap",
+    "name": "OpenStreetMap",
+    "url": "https://www.openstreetmap.org/copyright",
+    "source_type": "web_media",
+    "priority": 7,
+    "disabled": true
   }
 ]
