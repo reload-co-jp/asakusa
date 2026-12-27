@@ -5,6 +5,9 @@ import { Content } from "./types"
 // 毎年12月に season と各セクションの ids を差し替える。
 export const NEW_YEAR_SEASON = { from: "2026-12-26", to: "2027-01-15" }
 
+// 見出し用の年表記(例: 2026-2027)
+export const NEW_YEAR_YEARS = `${NEW_YEAR_SEASON.from.slice(0, 4)}-${NEW_YEAR_SEASON.to.slice(0, 4)}`
+
 export const NEW_YEAR_SECTIONS = [
   // 大晦日・年越し
   { key: "eve", ids: [26, 991, 817, 678, 673, 886] },
@@ -38,3 +41,9 @@ export const getNewYearSections = (
       )
       .sort((a, b) => (a.start_at ?? "").localeCompare(b.start_at ?? "")),
   })).filter((section) => section.contents.length > 0)
+
+// トップページ用: 各セクションの先頭記事を1件ずつ
+export const getNewYearPicks = (now = new Date(), limit = 7): Content[] =>
+  getNewYearSections(now)
+    .map((section) => section.contents[0])
+    .slice(0, limit)

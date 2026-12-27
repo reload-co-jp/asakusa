@@ -25,6 +25,7 @@ import { formatShortDate, jstDateString } from "@/lib/date"
 import { alternates, getDictionary, HTML_LANG, localePath } from "@/lib/i18n"
 import { isLargeImage } from "@/lib/image-size"
 import { SITE_URL } from "@/lib/json-ld"
+import { getNewYearPicks, NEW_YEAR_YEARS } from "@/lib/new-year"
 import { Category, GOURMET_GENRES, GourmetGenre } from "@/lib/types"
 
 export const generateMetadata = async (): Promise<Metadata> => {
@@ -59,6 +60,7 @@ const Page: FC = async () => {
   const { locale, t } = await getDictionary()
   const href = (path: string) => localePath(locale, path)
   const today = getTodayEvents()
+  const newYearPicks = getNewYearPicks()
   const featured = getLatestContents().find((content) =>
     isLargeImage(content.image_url)
   )
@@ -108,6 +110,20 @@ const Page: FC = async () => {
       >
         <EventList contents={today.slice(0, 8)} />
       </Section>
+
+      {/* 年末年始特集。シーズン外(掲載0件)は表示しない */}
+      {newYearPicks.length > 0 && (
+        <div className="band band--paper">
+          <Section
+            description={t.newYear.homeLead}
+            eyebrow="NEW YEAR"
+            more={{ href: href("/new-year/"), label: t.newYear.viewAll }}
+            title={t.newYear.heading(NEW_YEAR_YEARS)}
+          >
+            <ContentList contents={newYearPicks} />
+          </Section>
+        </div>
+      )}
 
       <div className="band band--gray">
         <Section

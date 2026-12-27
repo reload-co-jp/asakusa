@@ -8,11 +8,9 @@ import {
 } from "@/components/elements/event-hub"
 import { jstDateString } from "@/lib/date"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
-import { getNewYearSections, NEW_YEAR_SEASON } from "@/lib/new-year"
+import { getNewYearSections, NEW_YEAR_YEARS as years } from "@/lib/new-year"
 
 const path = "/new-year/"
-
-const years = `${NEW_YEAR_SEASON.from.slice(0, 4)}-${NEW_YEAR_SEASON.to.slice(0, 4)}`
 
 export const generateMetadata = async (): Promise<Metadata> => {
   const { locale, t } = await getDictionary()

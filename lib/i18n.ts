@@ -174,6 +174,9 @@ const ja = {
   },
   newYear: {
     label: "年末年始特集",
+    homeLead:
+      "除夜の鐘・初詣・初席・初売りなど、編集部おすすめの年末年始イベント。",
+    viewAll: "年末年始特集を見る",
     title: (years: string) =>
       `浅草の年末年始おすすめイベント${years}｜除夜の鐘・初詣・初席・初売り`,
     heading: (years: string) => `浅草の年末年始おすすめイベント${years}`,
@@ -461,6 +464,9 @@ const en: Dictionary = {
   },
   newYear: {
     label: "New Year Guide",
+    homeLead:
+      "Our picks for the holidays: New Year's Eve bells, hatsumode, New Year shows and sales.",
+    viewAll: "See the New Year guide",
     title: (years) =>
       `Best Year-End & New Year Events in Asakusa ${years}: Joya no Kane, Hatsumode & More`,
     heading: (years) => `Year-End & New Year Events in Asakusa ${years}`,
@@ -826,6 +832,9 @@ const zh: Dictionary = {
   },
   newYear: {
     label: "年末年初特辑",
+    homeLead:
+      "除夜钟声、新年参拜、新春演出、新年促销等编辑部推荐的年末年初活动。",
+    viewAll: "查看年末年初特辑",
     title: (years) =>
       `浅草年末年初推荐活动${years}｜除夕钟声・新年参拜・新春演出・新年促销`,
     heading: (years) => `浅草年末年初推荐活动${years}`,
