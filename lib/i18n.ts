@@ -172,6 +172,46 @@ const ja = {
     month: (month: number) => `${month}月`,
     next: "次回",
   },
+  newYear: {
+    label: "年末年始特集",
+    title: (years: string) =>
+      `浅草の年末年始おすすめイベント${years}｜除夜の鐘・初詣・初席・初売り`,
+    heading: (years: string) => `浅草の年末年始おすすめイベント${years}`,
+    description:
+      "大晦日の除夜の鐘やカウントダウン、浅草寺・浅草神社の初詣、寄席の初席や新春浅草歌舞伎、初売り・福袋まで、浅草ライブ編集部が選んだ年末年始のおすすめイベントをまとめています。",
+    lead: (updated: string) =>
+      `終了したイベントは順次掲載を終了します（${updated}更新）。日時・内容は各記事の出典で最新情報をご確認ください。`,
+    sections: {
+      eve: {
+        title: "大晦日・年越し",
+        description: "除夜の鐘や年越の大祓、カウントダウンなど大晦日の行事。",
+      },
+      hatsumode: {
+        title: "初詣・正月行事",
+        description: "浅草寺・浅草神社の初詣と、新年の法要・祈禱。",
+      },
+      events: {
+        title: "お正月イベント",
+        description: "初日の出や獅子舞、遊園地のお正月企画など。",
+      },
+      stage: {
+        title: "寄席・新春公演",
+        description: "年末の特別寄席から初席、新春浅草歌舞伎まで。",
+      },
+      workshop: {
+        title: "年末年始の体験",
+        description: "餅つきや門松づくり、書き初め、かるた取りなど。",
+      },
+      shopping: {
+        title: "初売り・福袋・お年賀",
+        description: "初売りや福袋、年末の食品催事、お年賀向けの銘菓。",
+      },
+      info: {
+        title: "営業時間・交通情報",
+        description: "年末年始の営業時間や初詣に伴う交通規制・迂回運行。",
+      },
+    },
+  },
   category: {
     description: (base: string, count: number) =>
       `${base}。掲載${count}件を開催日・公開日順に紹介。`,
@@ -418,6 +458,53 @@ const en: Dictionary = {
         timeZone: "UTC",
       }),
     next: "Next",
+  },
+  newYear: {
+    label: "New Year Guide",
+    title: (years) =>
+      `Best Year-End & New Year Events in Asakusa ${years}: Joya no Kane, Hatsumode & More`,
+    heading: (years) => `Year-End & New Year Events in Asakusa ${years}`,
+    description:
+      "Our picks for the year-end and New Year holidays in Asakusa: New Year's Eve bell ringing and countdowns, the first shrine and temple visit (hatsumode) at Senso-ji and Asakusa Shrine, New Year rakugo shows and Shinshun Asakusa Kabuki, and New Year sales and lucky bags.",
+    lead: (updated) =>
+      `Events are removed once they end (updated ${updated}). Please check each article's source for the latest dates and details.`,
+    sections: {
+      eve: {
+        title: "New Year's Eve",
+        description:
+          "Bell ringing, year-end purification rites and countdowns on December 31.",
+      },
+      hatsumode: {
+        title: "Hatsumode & New Year Rites",
+        description:
+          "First visits and New Year prayer services at Senso-ji and Asakusa Shrine.",
+      },
+      events: {
+        title: "New Year Events",
+        description:
+          "First sunrise viewings, lion dances and New Year specials at amusement spots.",
+      },
+      stage: {
+        title: "Rakugo & New Year Shows",
+        description:
+          "Special year-end shows, New Year opening programs and Shinshun Asakusa Kabuki.",
+      },
+      workshop: {
+        title: "Seasonal Experiences",
+        description:
+          "Mochi pounding, kadomatsu making, New Year calligraphy and karuta.",
+      },
+      shopping: {
+        title: "New Year Sales & Gifts",
+        description:
+          "New Year sales, lucky bags, year-end food fairs and New Year gift sweets.",
+      },
+      info: {
+        title: "Opening Hours & Transport",
+        description:
+          "Holiday opening hours, hatsumode traffic restrictions and bus detours.",
+      },
+    },
   },
   category: {
     description: (base, count) =>
@@ -736,6 +823,46 @@ const zh: Dictionary = {
     lead: "日期为往年的大致时间。已公布举办日期的活动可通过「下次」查看详情。",
     month: (month) => `${month}月`,
     next: "下次",
+  },
+  newYear: {
+    label: "年末年初特辑",
+    title: (years) =>
+      `浅草年末年初推荐活动${years}｜除夕钟声・新年参拜・新春演出・新年促销`,
+    heading: (years) => `浅草年末年初推荐活动${years}`,
+    description:
+      "浅草Live编辑部精选的年末年初推荐活动：除夕的除夜钟声与跨年倒数、浅草寺・浅草神社的新年参拜、寄席新春公演与新春浅草歌舞伎、新年促销与福袋等。",
+    lead: (updated) =>
+      `已结束的活动将陆续下架（${updated}更新）。日期与内容请以各文章的信息来源为准。`,
+    sections: {
+      eve: {
+        title: "除夕・跨年",
+        description: "除夜钟声、年终大祓、跨年倒数等除夕活动。",
+      },
+      hatsumode: {
+        title: "新年参拜・正月仪式",
+        description: "浅草寺・浅草神社的新年参拜与新春法会、祈祷。",
+      },
+      events: {
+        title: "新年活动",
+        description: "新年日出、舞狮、游乐园的新年企划等。",
+      },
+      stage: {
+        title: "寄席・新春公演",
+        description: "从年末特别寄席到新春初席、新春浅草歌舞伎。",
+      },
+      workshop: {
+        title: "年末年初体验",
+        description: "捣年糕、制作门松、新春书法、百人一首纸牌等。",
+      },
+      shopping: {
+        title: "新年促销・福袋・新年礼品",
+        description: "新年首卖、福袋、年末食品市集与新年伴手礼点心。",
+      },
+      info: {
+        title: "营业时间・交通信息",
+        description: "年末年初营业时间、新年参拜交通管制与绕行信息。",
+      },
+    },
   },
   category: {
     description: (base, count) =>

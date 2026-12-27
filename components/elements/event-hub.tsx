@@ -29,6 +29,7 @@ import {
   localePath,
 } from "@/lib/i18n"
 import { SITE_URL } from "@/lib/json-ld"
+import { getNewYearSections } from "@/lib/new-year"
 import { Category, Content, Theme, THEMES } from "@/lib/types"
 
 type PeriodKey = "today" | "thisWeek" | "weekend" | "nextWeek" | "thisMonth"
@@ -201,6 +202,11 @@ export const EventNavigation: FC<{ current?: string }> = async ({
               current === "/festivals/"
                 ? []
                 : [{ name: t.festivals.label, href: "/festivals/" }]
+            )
+            .concat(
+              current === "/new-year/" || getNewYearSections().length === 0
+                ? []
+                : [{ name: t.newYear.label, href: "/new-year/" }]
             )}
         />
       </Section>

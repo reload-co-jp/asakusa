@@ -15,6 +15,7 @@ import {
 } from "@/lib/data"
 import { HTML_LANG, Locale, LOCALES, localePath } from "@/lib/i18n-config"
 import { SITE_URL } from "@/lib/json-ld"
+import { getNewYearSections } from "@/lib/new-year"
 import {
   AREAS,
   Area,
@@ -62,6 +63,9 @@ const pages = (): Page[] => [
   ...(Object.keys(THEMES) as Theme[])
     .filter((theme) => getThemeEvents(theme).length > 0)
     .map((theme) => ({ url: `/theme/${theme}/`, lastModified: buildTime })),
+  ...(getNewYearSections().length > 0
+    ? [{ url: "/new-year/", lastModified: buildTime }]
+    : []),
   ...getArchiveMonths().map(({ year, month }) => ({
     url: `/events/${year}/${month}/`,
   })),

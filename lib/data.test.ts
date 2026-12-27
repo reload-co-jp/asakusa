@@ -121,3 +121,22 @@ describe("data", () => {
     }
   })
 })
+
+describe("new-year", () => {
+  it("年末年始特集の記事IDはすべて存在する", async () => {
+    const { NEW_YEAR_SECTIONS } = await import("./new-year")
+    const ids = new Set(contents.map((content) => content.id))
+    for (const section of NEW_YEAR_SECTIONS)
+      for (const id of section.ids) expect(ids.has(id), `id ${id}`).toBe(true)
+  })
+
+  it("getNewYearSections は終了した記事を除く", async () => {
+    const { getNewYearSections } = await import("./new-year")
+    const now = new Date("2027-01-02T12:00:00+09:00")
+    const sections = getNewYearSections(now)
+    expect(sections.length).toBeGreaterThan(0)
+    for (const section of sections)
+      for (const content of section.contents)
+        expect((content.end_at ?? content.start_at)! >= "2027-01-02").toBe(true)
+  })
+})
