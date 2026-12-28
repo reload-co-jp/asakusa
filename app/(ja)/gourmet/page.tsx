@@ -1,9 +1,15 @@
 import { Metadata } from "next"
 import { FC } from "react"
-import { Breadcrumbs } from "@/components/elements/breadcrumbs"
+import { Breadcrumbs, LinkList } from "@/components/elements/breadcrumbs"
 import { Section } from "@/components/elements/content"
 import { PlaceList } from "@/components/elements/place-list"
-import { getGourmetPlaces, places } from "@/lib/data"
+import {
+  getGourmetPlaces,
+  getGourmetPlacesByArea,
+  gourmetAreas,
+  localizePlace,
+  places,
+} from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { GOURMET_GENRES, GourmetGenre } from "@/lib/types"
 
@@ -39,6 +45,14 @@ const Page: FC = async () => {
         level={1}
         title={t.gourmet.listHeading}
       >
+        <Section title={t.gourmet.byArea}>
+          <LinkList
+            links={gourmetAreas.map((area) => ({
+              name: localizePlace(getGourmetPlacesByArea(area)[0], locale).area,
+              href: `/gourmet/area/${area}/`,
+            }))}
+          />
+        </Section>
         {GENRES.map((genre) => (
           <Section
             id={genre}

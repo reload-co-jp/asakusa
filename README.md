@@ -293,6 +293,9 @@ Content
 - 浅草の新店舗
 - 現在開催中のイベント
 - 現在開催中のセール
+- 祭り・年中行事の個別ページ（`/festivals/[slug]/`、`data/festivals.json` の `guide` があるもの）
+- エリア別グルメ（`/gourmet/area/[area]/`、掲載5店舗以上のエリア）
+- ホテル・旅館（`/hotels/`、`/hotels/[theme]/`）
 
 ## 10. DB
 

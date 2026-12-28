@@ -1,5 +1,6 @@
 import { Metadata } from "next"
 import Image from "next/image"
+import Link from "next/link"
 import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad"
@@ -9,17 +10,19 @@ import {
   LinkList,
 } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
+import { HotelList } from "@/components/elements/hotel-list"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
   getNearbyHotels,
   getPlace,
   getPlaceContents,
+  gourmetAreas,
   localizePlace,
   places,
 } from "@/lib/data"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { SITE_URL } from "@/lib/json-ld"
-import { PlaceType } from "@/lib/types"
+import { GOURMET_AREAS, PlaceType } from "@/lib/types"
 
 // 施設種別ごとのSchema.org型。汎用施設(商業施設・遊園地等)は種別から判別できないためPlace
 const SCHEMA_TYPES: Record<PlaceType, string> = {
@@ -106,6 +109,9 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     place.latitude ?? 35.7111,
     place.longitude ?? 139.7963
   )
+  const gourmetArea = original.genre
+    ? gourmetAreas.find((area) => GOURMET_AREAS[area] === original.area)
+    : undefined
   const { latitude, longitude } = place
   const mapUrl =
     latitude != null && longitude != null
@@ -219,6 +225,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           {place.phone && <InfoRow label={t.place.phone} value={place.phone} />}
           <InfoRow label={t.place.updated} value={place.updated_at} />
         </ul>
+        {gourmetArea && (
+          <p style={{ fontSize: ".85rem", margin: "1.5rem 0 0" }}>
+            <Link
+              href={localePath(locale, `/gourmet/area/${gourmetArea}/`)}
+              style={{ color: "var(--accent)" }}
+            >
+              {t.gourmet.areaLink(place.area)}
+            </Link>
+          </p>
+        )}
         {place.url && (
           <p style={{ fontSize: ".85rem", margin: "1.5rem 0 0" }}>
             <a
@@ -259,59 +275,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
                 <h2 style={{ fontSize: "1rem", margin: "1.5rem 0 .5rem" }}>
                   {t.place.nearbyHotels(place.name)}
                 </h2>
-                <ul
-                  style={{
-                    display: "grid",
-                    gap: ".75rem",
-                    listStyle: "none",
-                    margin: 0,
-                    padding: 0,
-                  }}
-                >
-                  {hotels.map((hotel) => (
-                    <li key={hotel.id}>
-                      <a
-                        href={hotel.url}
-                        rel="sponsored noreferrer"
-                        style={{
-                          color: "var(--ink)",
-                          display: "flex",
-                          gap: ".75rem",
-                          textDecoration: "none",
-                        }}
-                        target="_blank"
-                      >
-                        {hotel.image_url && (
-                          // 楽天の画像をそのまま表示する(静的exportのため最適化なし)
-                          <img
-                            alt=""
-                            height={60}
-                            loading="lazy"
-                            src={hotel.image_url}
-                            style={{ flexShrink: 0, objectFit: "cover" }}
-                            width={80}
-                          />
-                        )}
-                        <span style={{ fontSize: ".85rem" }}>
-                          <strong style={{ display: "block" }}>
-                            {hotel.name}
-                          </strong>
-                          <span style={{ color: "var(--muted)" }}>
-                            {[
-                              hotel.nearest_station,
-                              hotel.review_average &&
-                                `★${hotel.review_average}`,
-                              hotel.min_charge &&
-                                t.place.minCharge(hotel.min_charge),
-                            ]
-                              .filter(Boolean)
-                              .join(" / ")}
-                          </span>
-                        </span>
-                      </a>
-                    </li>
-                  ))}
-                </ul>
+                <HotelList hotels={hotels} />
               </>
             )}
             <p style={{ fontSize: ".85rem", margin: ".5rem 0 0" }}>
@@ -323,6 +287,14 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
               >
                 {t.place.hotels}
               </a>
+            </p>
+            <p style={{ fontSize: ".85rem", margin: ".5rem 0 0" }}>
+              <Link
+                href={localePath(locale, "/hotels/")}
+                style={{ color: "var(--accent)" }}
+              >
+                {t.hotels.viewAll} →
+              </Link>
             </p>
           </>
         )}

@@ -7,7 +7,11 @@
       "en": "New Year Prayer Services",
       "zh": "修正会・新年大祈祷会"
     },
-    "date": { "ja": "1月1日〜7日", "en": "Jan 1–7", "zh": "1月1日〜7日" },
+    "date": {
+      "ja": "1月1日〜7日",
+      "en": "Jan 1–7",
+      "zh": "1月1日〜7日"
+    },
     "venue": {
       "ja": "浅草寺 本堂",
       "en": "Senso-ji Main Hall",
@@ -32,11 +36,45 @@
       "en": "Feb 3 (Setsubun)",
       "zh": "2月3日（节分）"
     },
-    "venue": { "ja": "浅草寺", "en": "Senso-ji", "zh": "浅草寺" },
+    "venue": {
+      "ja": "浅草寺",
+      "en": "Senso-ji",
+      "zh": "浅草寺"
+    },
     "description": {
       "ja": "本堂東側の特設舞台で年男・文化人による豆まきが行われ、奉演舞「福聚の舞」も披露される。",
       "en": "Celebrities and people born in the zodiac year throw beans from a stage beside the Main Hall, with the Fukuju-no-Mai dance.",
       "zh": "在本堂东侧的特设舞台上由本命年人士及文化名人撒豆，并表演奉纳舞「福聚之舞」。"
+    },
+    "guide": {
+      "slug": "setsubun",
+      "latitude": 35.7148,
+      "longitude": 139.7967,
+      "rule": {
+        "type": "setsubun"
+      },
+      "highlights": [
+        {
+          "ja": "豆まきの掛け声は「千秋万歳 福は内」。観音さまの前に鬼はいないとされ、「鬼は外」とは言わないのが浅草寺の習わし。",
+          "en": "The chant at Senso-ji is “Senshu banzai, fuku wa uchi” (good fortune in). “Demons out” is left unsaid, as no demons are believed to exist before Kannon.",
+          "zh": "浅草寺撒豆时喊的是「千秋万岁、福在内」。相传观音菩萨面前没有鬼，因此不喊「鬼在外」。"
+        },
+        {
+          "ja": "年男に加え、浅草にゆかりのある文化人・芸能人による豆まきも行われる。",
+          "en": "Beans are thrown by men born in the year's zodiac sign, and by entertainers and cultural figures with ties to Asakusa.",
+          "zh": "除本命年的「年男」外，与浅草有缘的文化界、演艺界人士也会参加撒豆。"
+        },
+        {
+          "ja": "七福神が舞う寺舞「福聚の舞」が奉演される。",
+          "en": "The temple dance Fukuju-no-Mai, featuring the Seven Lucky Gods, is performed.",
+          "zh": "还会奉演七福神起舞的寺舞「福聚之舞」。"
+        }
+      ],
+      "access": {
+        "ja": "東京メトロ銀座線・東武スカイツリーライン・都営浅草線・つくばエクスプレスの各「浅草駅」から徒歩圏内。",
+        "en": "Within walking distance of Asakusa Station (Tokyo Metro Ginza, Tobu Skytree, Toei Asakusa and Tsukuba Express lines).",
+        "zh": "从东京地铁银座线、东武晴空塔线、都营浅草线、筑波快线的各「浅草站」步行可达。"
+      }
     }
   },
   {
@@ -47,7 +85,11 @@
       "en": "Hari-kuyo (Needle Memorial)",
       "zh": "针供养会"
     },
-    "date": { "ja": "2月8日", "en": "Feb 8", "zh": "2月8日" },
+    "date": {
+      "ja": "2月8日",
+      "en": "Feb 8",
+      "zh": "2月8日"
+    },
     "venue": {
       "ja": "浅草寺 淡島堂",
       "en": "Awashima-do, Senso-ji",
@@ -67,8 +109,16 @@
       "en": "Honzon Jigen-e & Golden Dragon Dance",
       "zh": "本尊示现会・金龙之舞"
     },
-    "date": { "ja": "3月18日", "en": "Mar 18", "zh": "3月18日" },
-    "venue": { "ja": "浅草寺", "en": "Senso-ji", "zh": "浅草寺" },
+    "date": {
+      "ja": "3月18日",
+      "en": "Mar 18",
+      "zh": "3月18日"
+    },
+    "venue": {
+      "ja": "浅草寺",
+      "en": "Senso-ji",
+      "zh": "浅草寺"
+    },
     "description": {
       "ja": "ご本尊が隅田川から示現した日を祝う法会。境内では金色の龍が舞う「金龍の舞」が奉演される。",
       "en": "Marks the day Senso-ji's principal image appeared from the Sumida River, celebrated with the Golden Dragon Dance.",
@@ -83,8 +133,16 @@
       "en": "Hana Matsuri (Buddha's Birthday)",
       "zh": "佛生会（花祭）"
     },
-    "date": { "ja": "4月8日", "en": "Apr 8", "zh": "4月8日" },
-    "venue": { "ja": "浅草寺", "en": "Senso-ji", "zh": "浅草寺" },
+    "date": {
+      "ja": "4月8日",
+      "en": "Apr 8",
+      "zh": "4月8日"
+    },
+    "venue": {
+      "ja": "浅草寺",
+      "en": "Senso-ji",
+      "zh": "浅草寺"
+    },
     "description": {
       "ja": "お釈迦さまの誕生を祝い、花御堂の誕生仏に甘茶をかけてお参りする。",
       "en": "Celebrates the birth of the Buddha; visitors pour sweet hydrangea tea over a statue of the infant Buddha.",
@@ -128,11 +186,42 @@
       "en": "A Saturday in mid-April",
       "zh": "4月中旬的星期六"
     },
-    "venue": { "ja": "隅田公園", "en": "Sumida Park", "zh": "隅田公园" },
+    "venue": {
+      "ja": "隅田公園",
+      "en": "Sumida Park",
+      "zh": "隅田公园"
+    },
     "description": {
       "ja": "鎌倉時代の装束をまとった射手が、疾走する馬上から的を射る。同日に草鹿も行われる。",
       "en": "Archers in Kamakura-period costume shoot targets from galloping horses, alongside the Kusajishi archery ritual.",
       "zh": "身着镰仓时代服饰的射手在疾驰的马上射靶，同日还举行草鹿射箭仪式。"
+    },
+    "guide": {
+      "slug": "yabusame",
+      "latitude": 35.7165,
+      "longitude": 139.8035,
+      "highlights": [
+        {
+          "ja": "流鏑馬は、狩装束の射手が疾走する馬の上から三つの的を次々に射る伝統の弓馬術。",
+          "en": "In yabusame, archers in traditional hunting dress shoot at three targets in turn from a galloping horse.",
+          "zh": "流镝马是身着狩猎装束的射手在疾驰的马上依次射击三个箭靶的传统弓马术。"
+        },
+        {
+          "ja": "鹿の形をした的を歩射で狙う「草鹿」も同じ日に行われる。",
+          "en": "On the same day, kusajishi archers shoot on foot at a deer-shaped target.",
+          "zh": "同日还会举行步射鹿形箭靶的「草鹿」。"
+        },
+        {
+          "ja": "もとは浅草神社の正月行事で、現在は春の隅田公園で開催されている。",
+          "en": "Originally a New Year event of Asakusa Shrine, it is now held in Sumida Park in spring.",
+          "zh": "原为浅草神社的正月活动，如今于春季在隅田公园举行。"
+        }
+      ],
+      "access": {
+        "ja": "各線「浅草駅」から隅田公園へ徒歩圏内。馬場と草鹿の会場は離れているため、当日の案内を確認してください。",
+        "en": "Sumida Park is within walking distance of Asakusa Station. The riding track and the kusajishi venue are apart, so check the event map.",
+        "zh": "从各线「浅草站」步行可达隅田公园。马场与草鹿会场不在同一处，请确认当日指引。"
+      }
     }
   },
   {
@@ -143,7 +232,11 @@
       "en": "Takara-no-Mai (Treasure Dance)",
       "zh": "宝之舞"
     },
-    "date": { "ja": "5月5日", "en": "May 5", "zh": "5月5日" },
+    "date": {
+      "ja": "5月5日",
+      "en": "May 5",
+      "zh": "5月5日"
+    },
     "venue": {
       "ja": "浅草寺 境内",
       "en": "Senso-ji grounds",
@@ -158,7 +251,11 @@
   {
     "month": 5,
     "keyword": "三社祭",
-    "name": { "ja": "三社祭", "en": "Sanja Matsuri", "zh": "三社祭" },
+    "name": {
+      "ja": "三社祭",
+      "en": "Sanja Matsuri",
+      "zh": "三社祭"
+    },
     "date": {
       "ja": "5月第3土曜日を挟む金・土・日",
       "en": "Fri–Sun around the 3rd Saturday of May",
@@ -173,6 +270,41 @@
       "ja": "浅草神社の例大祭。大行列やびんざさら舞に続き、町内神輿約100基の連合渡御、最終日には本社神輿3基の宮出し・宮入りが行われる。",
       "en": "The grand festival of Asakusa Shrine: a procession, about 100 neighborhood mikoshi, and the three main shrine mikoshi on the final day.",
       "zh": "浅草神社的例大祭。继大游行与板簓舞之后，约100座町内神轿联合巡游，最后一天举行本社3座神轿的出宫与入宫。"
+    },
+    "guide": {
+      "slug": "sanja-matsuri",
+      "latitude": 35.71496,
+      "longitude": 139.79759,
+      "rule": {
+        "type": "weekday",
+        "month": 5,
+        "weekday": 6,
+        "nth": 3,
+        "before": 1,
+        "after": 1
+      },
+      "highlights": [
+        {
+          "ja": "初日(金曜)は、お囃子屋台や芸妓などが練り歩く大行列と、五穀豊穣を願う「びんざさら舞」の奉納。",
+          "en": "Friday: the Grand Procession of musicians, geisha and dancers, followed by the Binzasara dance, a prayer for good harvests.",
+          "zh": "首日（周五）：由囃子花车、艺伎等组成的大行列，以及祈求五谷丰登的「编木舞」奉纳。"
+        },
+        {
+          "ja": "2日目(土曜)は、氏子各町の神輿約100基が集まる町内神輿連合渡御。",
+          "en": "Saturday: around 100 neighborhood mikoshi (portable shrines) gather for the joint parade.",
+          "zh": "第二天（周六）：约100座各町神舆齐聚的町内神舆联合巡游。"
+        },
+        {
+          "ja": "最終日(日曜)は、早朝の宮出しから夜の宮入りまで、本社神輿3基が各町を巡る。",
+          "en": "Sunday: the shrine's three main mikoshi leave early in the morning, tour the neighborhoods and return at night.",
+          "zh": "最后一天（周日）：三座本社神舆从清晨出宫到夜间回宫，巡游各町。"
+        }
+      ],
+      "access": {
+        "ja": "東京メトロ銀座線・東武スカイツリーライン・都営浅草線・つくばエクスプレスの各「浅草駅」から徒歩圏内。",
+        "en": "Within walking distance of Asakusa Station (Tokyo Metro Ginza, Tobu Skytree, Toei Asakusa and Tsukuba Express lines).",
+        "zh": "从东京地铁银座线、东武晴空塔线、都营浅草线、筑波快线的各「浅草站」步行可达。"
+      }
     }
   },
   {
@@ -183,7 +315,11 @@
       "en": "Shiman Rokusen-nichi & Hozuki Market",
       "zh": "四万六千日・酸浆市"
     },
-    "date": { "ja": "7月9日・10日", "en": "Jul 9–10", "zh": "7月9日・10日" },
+    "date": {
+      "ja": "7月9日・10日",
+      "en": "Jul 9–10",
+      "zh": "7月9日・10日"
+    },
     "venue": {
       "ja": "浅草寺 境内",
       "en": "Senso-ji grounds",
@@ -193,6 +329,39 @@
       "ja": "この日に参拝すると46,000日分の功徳があるとされる縁日。境内にほおずきの屋台がずらりと並ぶ。",
       "en": "A visit on these days is said to equal 46,000 days of worship. The grounds fill with stalls selling potted ground cherries.",
       "zh": "据说在这两天参拜可获得46,000天的功德。寺内摆满出售酸浆的摊位。"
+    },
+    "guide": {
+      "slug": "hozuki-market",
+      "latitude": 35.7148,
+      "longitude": 139.7967,
+      "rule": {
+        "type": "fixed",
+        "month": 7,
+        "day": 9,
+        "days": 2
+      },
+      "highlights": [
+        {
+          "ja": "7月10日は、この日の参拝で46,000日分の功徳を得られるとされる「四万六千日」。",
+          "en": "July 10 is Shiman Rokusen-nichi, when one visit is said to earn the merit of 46,000 days of prayer.",
+          "zh": "7月10日为「四万六千日」，相传这天参拜可获得46,000天的功德。"
+        },
+        {
+          "ja": "10日を待ちきれず前日から参拝する人が増えたため、9日・10日の両日が縁日になった。",
+          "en": "So many worshippers came a day early that both the 9th and 10th became festival days.",
+          "zh": "因许多人等不及而提前一天前来参拜，9日与10日两天便都成了庙会日。"
+        },
+        {
+          "ja": "境内にほおずきの露店が並び、風鈴の音とともに夏の訪れを感じられる。",
+          "en": "Stalls of bright orange lantern plants fill the grounds, with wind chimes adding to the summer mood.",
+          "zh": "寺内摆满酸浆摊位，伴随风铃声，让人感受到夏天的到来。"
+        }
+      ],
+      "access": {
+        "ja": "東京メトロ銀座線・東武スカイツリーライン・都営浅草線・つくばエクスプレスの各「浅草駅」から徒歩圏内。",
+        "en": "Within walking distance of Asakusa Station (Tokyo Metro Ginza, Tobu Skytree, Toei Asakusa and Tsukuba Express lines).",
+        "zh": "从东京地铁银座线、东武晴空塔线、都营浅草线、筑波快线的各「浅草站」步行可达。"
+      }
     }
   },
   {
@@ -217,6 +386,41 @@
       "ja": "江戸時代の「両国の川開き」を起源とする花火大会。2会場から約2万発が打ち上げられる。",
       "en": "Dating back to Edo-period river festivals, about 20,000 fireworks are launched from two sites.",
       "zh": "起源于江户时代「两国川开」的烟花大会，从两个会场燃放约2万发烟花。"
+    },
+    "guide": {
+      "slug": "sumida-river-fireworks",
+      "latitude": 35.7125,
+      "longitude": 139.8005,
+      "rule": {
+        "type": "weekday",
+        "month": 7,
+        "weekday": 6,
+        "nth": -1,
+        "before": 0,
+        "after": 0
+      },
+      "highlights": [
+        {
+          "ja": "第一会場は桜橋下流〜言問橋上流、第二会場は駒形橋下流〜厩橋上流の2か所。",
+          "en": "There are two launch sites: between Sakurabashi and Kototoibashi bridges, and between Komagatabashi and Umayabashi bridges.",
+          "zh": "共有两个会场：第一会场为樱桥下游至言问桥上游，第二会场为驹形桥下游至厩桥上游。"
+        },
+        {
+          "ja": "2026年は第一会場が19時、第二会場が19時30分に打ち上げを開始し、20時30分に終了。",
+          "en": "In 2026 the first site started at 7:00 pm and the second at 7:30 pm, finishing at 8:30 pm.",
+          "zh": "2026年第一会场19:00、第二会场19:30开始燃放，20:30结束。"
+        },
+        {
+          "ja": "当日は会場周辺で大規模な交通規制が行われる。荒天時は中止になることがある。",
+          "en": "Large-scale traffic restrictions are in place around the venues, and the event may be cancelled in bad weather.",
+          "zh": "当天会场周边将实施大规模交通管制，天气恶劣时可能取消。"
+        }
+      ],
+      "access": {
+        "ja": "第一会場は各線「浅草駅」、第二会場は「浅草駅」または都営浅草線「蔵前駅」が最寄り。終了後は駅が大変混雑します。",
+        "en": "Use Asakusa Station for the first site, and Asakusa or Kuramae Station (Toei Asakusa Line) for the second. Stations get extremely crowded afterwards.",
+        "zh": "第一会场最近车站为各线「浅草站」，第二会场为「浅草站」或都营浅草线「藏前站」。结束后车站非常拥挤。"
+      }
     }
   },
   {
@@ -227,7 +431,11 @@
       "en": "Manrei Toro Kuyo-e (Lantern Memorial)",
       "zh": "万灵灯笼供养会"
     },
-    "date": { "ja": "8月15日", "en": "Aug 15", "zh": "8月15日" },
+    "date": {
+      "ja": "8月15日",
+      "en": "Aug 15",
+      "zh": "8月15日"
+    },
     "venue": {
       "ja": "浅草寺 本堂",
       "en": "Senso-ji Main Hall",
@@ -261,6 +469,41 @@
       "ja": "1981年に始まった浅草の夏の風物詩。サンバチームがパレードコンテストで華やかな衣装とダンスを競う。",
       "en": "A summer tradition since 1981: samba teams compete in a parade contest with dazzling costumes and dance.",
       "zh": "始于1981年的浅草夏日风物诗。桑巴队伍以华丽服装与舞蹈参加游行比赛。"
+    },
+    "guide": {
+      "slug": "samba-carnival",
+      "latitude": 35.7111,
+      "longitude": 139.7968,
+      "rule": {
+        "type": "weekday",
+        "month": 8,
+        "weekday": 6,
+        "nth": -1,
+        "before": 0,
+        "after": 0
+      },
+      "highlights": [
+        {
+          "ja": "メインはサンバチームによるパレードコンテスト。衣装・音楽・山車を組み合わせたパレードで競い合う。",
+          "en": "The main event is the parade contest, where samba teams compete with costumes, music and floats.",
+          "zh": "重头戏是桑巴队伍的巡游比赛，各队以服装、音乐和花车一较高下。"
+        },
+        {
+          "ja": "コースは馬道通りから雷門通り。沿道から無料で観覧できる。",
+          "en": "The route runs from Umamichi-dori to Kaminarimon-dori, and watching from the roadside is free.",
+          "zh": "路线从马道通到雷门通，可在沿途免费观看。"
+        },
+        {
+          "ja": "2026年は8月29日(土)の13時〜18時に開催。日中の開催のため、暑さ対策が必要。",
+          "en": "The 2026 parade was scheduled for Saturday, August 29, 1–6 pm. It is held in the daytime, so prepare for the heat.",
+          "zh": "2026年的举办时间为8月29日（周六）13:00〜18:00。活动在白天举行，请做好防暑准备。"
+        }
+      ],
+      "access": {
+        "ja": "東京メトロ銀座線・東武スカイツリーライン・都営浅草線・つくばエクスプレスの各「浅草駅」から徒歩圏内。",
+        "en": "Within walking distance of Asakusa Station (Tokyo Metro Ginza, Tobu Skytree, Toei Asakusa and Tsukuba Express lines).",
+        "zh": "从东京地铁银座线、东武晴空塔线、都营浅草线、筑波快线的各「浅草站」步行可达。"
+      }
     }
   },
   {
@@ -285,6 +528,33 @@
       "ja": "調理器具・食器の専門店街が一斉にセールを行う。プロ向けの道具を手頃に買えるチャンス。",
       "en": "Kitchenware and tableware shops along the street hold sales — a chance to buy professional tools at good prices.",
       "zh": "厨具、餐具专卖店街同时举行促销，是以实惠价格购买专业工具的好机会。"
+    },
+    "guide": {
+      "slug": "kappabashi-tool-festival",
+      "latitude": 35.7135,
+      "longitude": 139.7885,
+      "highlights": [
+        {
+          "ja": "調理器具・食器・包丁・食品サンプルなどの専門店が並ぶ、かっぱ橋道具街の秋の恒例行事。",
+          "en": "The annual autumn event of Kappabashi, a street of shops specializing in cookware, tableware, knives and food samples.",
+          "zh": "合羽桥道具街的秋季例行活动，街上汇集了厨具、餐具、刀具、食品模型等专卖店。"
+        },
+        {
+          "ja": "期間中は各店のセールに加え、イベントも行われる。",
+          "en": "Shops hold sales, and events take place throughout the festival.",
+          "zh": "期间除各店促销外，还会举办各种活动。"
+        },
+        {
+          "ja": "2026年の第41回は10月6日〜12日に開催された。",
+          "en": "The 41st festival took place on October 6–12, 2026.",
+          "zh": "2026年第41届于10月6日至12日举行。"
+        }
+      ],
+      "access": {
+        "ja": "東京メトロ銀座線「田原町駅」、つくばエクスプレス「浅草駅」から徒歩圏内。",
+        "en": "Within walking distance of Tawaramachi Station (Ginza Line) and Asakusa Station (Tsukuba Express).",
+        "zh": "从东京地铁银座线「田原町站」、筑波快线「浅草站」步行可达。"
+      }
     }
   },
   {
@@ -295,8 +565,16 @@
       "en": "Kiku Kuyo-e (Chrysanthemum Offering)",
       "zh": "菊供养会・金龙之舞"
     },
-    "date": { "ja": "10月18日", "en": "Oct 18", "zh": "10月18日" },
-    "venue": { "ja": "浅草寺", "en": "Senso-ji", "zh": "浅草寺" },
+    "date": {
+      "ja": "10月18日",
+      "en": "Oct 18",
+      "zh": "10月18日"
+    },
+    "venue": {
+      "ja": "浅草寺",
+      "en": "Senso-ji",
+      "zh": "浅草寺"
+    },
     "description": {
       "ja": "参拝者が菊の花を供え、代わりに供えられた菊を「菊のお守り」として持ち帰る。金龍の舞も奉演される。",
       "en": "Visitors offer chrysanthemums and take home blessed ones as charms. The Golden Dragon Dance is also performed.",
@@ -330,7 +608,11 @@
   {
     "month": 11,
     "keyword": "酉の市",
-    "name": { "ja": "酉の市", "en": "Tori-no-Ichi Fair", "zh": "酉之市" },
+    "name": {
+      "ja": "酉の市",
+      "en": "Tori-no-Ichi Fair",
+      "zh": "酉之市"
+    },
     "date": {
       "ja": "11月の酉の日",
       "en": "Rooster days in November",
@@ -345,6 +627,36 @@
       "ja": "開運・商売繁盛を願い、縁起熊手を求める参拝者でにぎわう。年により二の酉・三の酉まである。",
       "en": "Crowds buy lucky bamboo rakes (kumade) for fortune and business success. Held on two or three days depending on the year.",
       "zh": "祈求开运与生意兴隆，购买吉祥熊手的参拜者络绎不绝。依年份有二酉或三酉。"
+    },
+    "guide": {
+      "slug": "tori-no-ichi",
+      "latitude": 35.7222,
+      "longitude": 139.7917,
+      "rule": {
+        "type": "tori"
+      },
+      "highlights": [
+        {
+          "ja": "鷲神社と隣接する長國寺の境内や周辺の通りに、縁起熊手を売る店が並ぶ。",
+          "en": "Stalls selling lucky rakes line the grounds of Otori Shrine, neighboring Chokoku-ji temple and nearby streets.",
+          "zh": "鹫神社与相邻的长国寺境内及周边街道上，售卖吉祥熊手的店铺鳞次栉比。"
+        },
+        {
+          "ja": "酉の日の午前0時に打ち鳴らされる一番太鼓が、市の始まりの合図。",
+          "en": "The fair opens with the first drum at midnight as the Day of the Rooster begins.",
+          "zh": "酉日凌晨0点敲响的第一通鼓宣告市集开始。"
+        },
+        {
+          "ja": "熊手が売れると、店の人と客が声をそろえて手締めを行う。",
+          "en": "When a rake is sold, the stall staff and buyer clap together in a rhythmic ceremony.",
+          "zh": "熊手成交时，店家与客人会齐声击掌庆贺。"
+        }
+      ],
+      "access": {
+        "ja": "東京メトロ日比谷線「入谷駅」、つくばエクスプレス「浅草駅」から徒歩圏内。",
+        "en": "Within walking distance of Iriya Station (Hibiya Line) and Asakusa Station (Tsukuba Express).",
+        "zh": "从东京地铁日比谷线「入谷站」、筑波快线「浅草站」步行可达。"
+      }
     }
   },
   {
@@ -393,6 +705,39 @@
       "ja": "納めの観音ご縁日にあわせた歳の市。華やかな押絵羽子板を売る露店が境内に並ぶ。",
       "en": "The year-end fair for Kannon's last fete day, with stalls selling ornate decorated battledores.",
       "zh": "配合观音年末缘日的岁末市集，寺内摆满出售华丽押绘羽子板的摊位。"
+    },
+    "guide": {
+      "slug": "hagoita-ichi",
+      "latitude": 35.7148,
+      "longitude": 139.7967,
+      "rule": {
+        "type": "fixed",
+        "month": 12,
+        "day": 17,
+        "days": 3
+      },
+      "highlights": [
+        {
+          "ja": "境内に数十軒の羽子板の露店が並び、歌舞伎の役者絵などの押絵羽子板が売られる。",
+          "en": "Dozens of stalls sell decorative battledores, including padded-fabric portraits of kabuki actors.",
+          "zh": "寺内有数十家羽子板摊位，出售歌舞伎演员肖像等押绘羽子板。"
+        },
+        {
+          "ja": "12月18日は一年最後の観音さまの縁日「納めの観音」で、特に参拝者が多い。",
+          "en": "December 18, the year's last Kannon festival day, draws the largest crowds.",
+          "zh": "12月18日是一年中最后的观音庙会日「纳观音」，参拜者尤其多。"
+        },
+        {
+          "ja": "江戸時代に正月用品を売った「歳の市」が起源で、江戸末期頃から羽子板の店が増えた。",
+          "en": "It grew out of an Edo-period year-end market for New Year goods; battledore stalls increased toward the end of the era.",
+          "zh": "起源于江户时代售卖新年用品的「岁之市」，江户末期起羽子板摊位逐渐增多。"
+        }
+      ],
+      "access": {
+        "ja": "東京メトロ銀座線・東武スカイツリーライン・都営浅草線・つくばエクスプレスの各「浅草駅」から徒歩圏内。",
+        "en": "Within walking distance of Asakusa Station (Tokyo Metro Ginza, Tobu Skytree, Toei Asakusa and Tsukuba Express lines).",
+        "zh": "从东京地铁银座线、东武晴空塔线、都营浅草线、筑波快线的各「浅草站」步行可达。"
+      }
     }
   },
   {
@@ -403,7 +748,11 @@
       "en": "Hoshi Kuyo-e (Star Festival)",
       "zh": "星供养会（星祭）"
     },
-    "date": { "ja": "冬至", "en": "Winter solstice", "zh": "冬至" },
+    "date": {
+      "ja": "冬至",
+      "en": "Winter solstice",
+      "zh": "冬至"
+    },
     "venue": {
       "ja": "浅草寺 本堂",
       "en": "Senso-ji Main Hall",
@@ -418,8 +767,16 @@
   {
     "month": 12,
     "keyword": "除夜の鐘",
-    "name": { "ja": "除夜の鐘", "en": "New Year's Eve Bell", "zh": "除夜钟声" },
-    "date": { "ja": "12月31日", "en": "Dec 31", "zh": "12月31日" },
+    "name": {
+      "ja": "除夜の鐘",
+      "en": "New Year's Eve Bell",
+      "zh": "除夜钟声"
+    },
+    "date": {
+      "ja": "12月31日",
+      "en": "Dec 31",
+      "zh": "12月31日"
+    },
     "venue": {
       "ja": "浅草寺 弁天山",
       "en": "Bentenyama, Senso-ji",
@@ -429,6 +786,39 @@
       "ja": "江戸の「時の鐘」として知られる弁天山の鐘で、百八の煩悩を払う除夜の鐘が撞かれる。",
       "en": "The historic Edo time bell on Bentenyama is struck 108 times to dispel worldly desires.",
       "zh": "以江户「报时钟」闻名的弁天山大钟敲响108下，驱除烦恼。"
+    },
+    "guide": {
+      "slug": "new-years-eve-bell",
+      "latitude": 35.7132,
+      "longitude": 139.7974,
+      "rule": {
+        "type": "fixed",
+        "month": 12,
+        "day": 31,
+        "days": 1
+      },
+      "highlights": [
+        {
+          "ja": "鐘が打たれるのは、境内南東の弁天山にある「時の鐘」。",
+          "en": "The bell is the historic “Bell of Time” on Bentenyama, in the southeast of the temple grounds.",
+          "zh": "敲响的是位于寺内东南侧弁天山的「时之钟」。"
+        },
+        {
+          "ja": "午前0時から「百八会」の会員が108回の鐘を打つ。所要はおよそ40分。",
+          "en": "From midnight, members of the Hyakuhachi-kai strike the bell 108 times over about 40 minutes.",
+          "zh": "凌晨0点起，由「百八会」成员敲钟108下，约需40分钟。"
+        },
+        {
+          "ja": "年明けは本堂への初詣客で境内が混み合う。",
+          "en": "After midnight the grounds are packed with people making their first prayers of the year.",
+          "zh": "跨年后，前往本堂新年参拜的人潮会使寺内十分拥挤。"
+        }
+      ],
+      "access": {
+        "ja": "東京メトロ銀座線・東武スカイツリーライン・都営浅草線・つくばエクスプレスの各「浅草駅」から徒歩圏内。",
+        "en": "Within walking distance of Asakusa Station (Tokyo Metro Ginza, Tobu Skytree, Toei Asakusa and Tsukuba Express lines).",
+        "zh": "从东京地铁银座线、东武晴空塔线、都营浅草线、筑波快线的各「浅草站」步行可达。"
+      }
     }
   }
 ]

@@ -70,6 +70,18 @@ const Page: FC = async () => {
                           <span>{festival.venue[locale]}</span>
                         </p>
                         <p>{festival.description[locale]}</p>
+                        {festival.guide && (
+                          <p className="event-row__info">
+                            <Link
+                              href={localePath(
+                                locale,
+                                `/festivals/${festival.guide.slug}/`
+                              )}
+                            >
+                              {t.festivals.detail.more(festival.name[locale])}
+                            </Link>
+                          </p>
+                        )}
                         {next && (
                           <p className="event-row__info">
                             <Link
