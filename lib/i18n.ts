@@ -7,10 +7,13 @@ import {
   CATEGORY_TITLES,
   Category,
   GOURMET_GENRES,
+  GourmetArea,
   GourmetGenre,
+  HotelTheme,
   PLACE_TYPES,
   PlaceType,
 } from "./types"
+import { CHEAP_MAX, HIGH_RATED_MIN, NEAR_METERS } from "./hotels"
 import { Locale } from "./i18n-config"
 
 export * from "./i18n-config"
@@ -171,6 +174,72 @@ const ja = {
     lead: "日程は例年の目安です。開催予定が発表済みの行事は「次回」から詳細を確認できます。",
     month: (month: number) => `${month}月`,
     next: "次回",
+    detail: {
+      title: (name: string, year: string) =>
+        `${name}${year && ` ${year}年`}の日程・見どころ・アクセス`,
+      description: (name: string, date: string, venue: string) =>
+        `${name}の日程（${date}）、会場（${venue}）、見どころ、アクセスを紹介。関連する浅草の最新情報や周辺のグルメ・ホテルも掲載。`,
+      usual: "例年の時期",
+      announced: "次回の日程",
+      expected: "次回の日程（見込み）",
+      expectedNote:
+        "見込みの日程は例年の決まり方から算出したもので、公式発表ではありません。お出かけ前に主催者の最新情報をご確認ください。",
+      venue: "会場",
+      highlights: "見どころ",
+      access: "アクセス",
+      news: (name: string) => `${name}の関連記事`,
+      gourmet: "会場周辺のグルメ",
+      hotels: "会場周辺のホテル",
+      others: "浅草のほかの祭り・年中行事",
+      more: (name: string) => `${name}の日程・見どころを見る →`,
+    },
+  },
+  hotels: {
+    label: "ホテル・旅館",
+    title: (count: number) => `浅草のホテル・旅館${count}軒｜雷門・浅草寺周辺`,
+    description: (count: number) =>
+      `浅草のホテル・旅館・ゲストハウス${count}軒を一覧で紹介。最低料金の目安、レビュー評価、最寄り駅、雷門からの距離を比較できます。`,
+    note: "このページは楽天トラベルのアフィリエイト広告（PR）を含みます。料金と評価は情報取得時点の目安で、日程・人数により変わります。最新情報はリンク先でご確認ください。",
+    byTheme: "条件からホテルを探す",
+    viewAll: "浅草のホテル・旅館をすべて見る",
+    distance: (meters: number) => `雷門から直線で約${meters}m`,
+    themes: {
+      cheap: {
+        label: "安いホテル",
+        title: "浅草の安いホテル・ゲストハウス",
+        description: `最低料金の目安が${CHEAP_MAX.toLocaleString("en")}円以下の浅草のホテル・ゲストハウスを、料金の安い順に掲載。`,
+      },
+      "high-rated": {
+        label: "高評価のホテル",
+        title: "浅草の高評価ホテル・旅館",
+        description: `楽天トラベルのレビュー平均が${HIGH_RATED_MIN}以上の浅草のホテル・旅館を、評価の高い順に掲載。`,
+      },
+      ryokan: {
+        label: "旅館",
+        title: "浅草の旅館",
+        description:
+          "名称に「旅館」を掲げる浅草の宿をまとめて掲載。下町らしい和の滞在先を探す方に。",
+      },
+      kaminarimon: {
+        label: "雷門周辺",
+        title: "雷門周辺のホテル・旅館",
+        description: `雷門から直線距離${NEAR_METERS}m以内のホテル・旅館を、近い順に掲載。仲見世や浅草駅へ歩いて行ける立地です。`,
+      },
+      sensoji: {
+        label: "浅草寺周辺",
+        title: "浅草寺周辺のホテル・旅館",
+        description: `浅草寺本堂から直線距離${NEAR_METERS}m以内のホテル・旅館を、近い順に掲載。早朝や夜の参拝にも便利な立地です。`,
+      },
+      tawaramachi: {
+        label: "田原町駅周辺",
+        title: "田原町駅周辺のホテル・旅館",
+        description:
+          "銀座線の田原町駅を最寄りとするホテル・旅館を掲載。浅草の中心部にも、かっぱ橋道具街にも歩いて行けるエリアです。",
+      },
+    } as Record<
+      HotelTheme,
+      { label: string; title: string; description: string }
+    >,
   },
   newYear: {
     label: "年末年始特集",
@@ -287,6 +356,42 @@ const ja = {
     viewAll: "グルメ一覧",
     placeTitle: (name: string, genre: string, area: string) =>
       `${name}｜浅草の${genre}の名店（${area}）｜浅草ライブ`,
+    byArea: "エリアからグルメを探す",
+    areaTitle: (area: string, count: number) =>
+      `${area}のグルメ・飲食店${count}選`,
+    areaDescription: (area: string, count: number, genres: string) =>
+      `${area}の飲食店・食品店${count}件を、${genres}などのジャンル別に紹介。住所・電話番号などの基本情報を掲載しています。`,
+    areaLink: (area: string) => `${area}のグルメ一覧 →`,
+    areaIntros: {
+      kaminarimon:
+        "浅草の玄関口、雷門の周辺エリア。浅草駅からすぐで、観光の前後に立ち寄りやすい立地です。",
+      "hoppy-street":
+        "浅草寺の西側に大衆酒場が並ぶ通り。店先に席を出す店も多く、煮込みとホッピーで昼から飲める場所として知られます。",
+      "hisago-street":
+        "浅草六区の北側から言問通りへ抜けるアーケード商店街。老舗から気軽な店までが並びます。",
+      "sensoji-area":
+        "浅草寺の境内を囲むエリア。参拝とあわせて食事や甘味を楽しめます。",
+      "asakusa-rokku":
+        "演芸場や劇場が集まる興行街。寄席や公演の前後の食事に便利なエリアです。",
+      "hatsune-koji":
+        "藤棚のある細い路地に小さな飲み屋が集まる一角。昔ながらの横丁の雰囲気が残ります。",
+      kannonura:
+        "浅草寺の北、言問通りの向こう側に広がるエリア。観光客の多い表側に比べて落ち着いた街並みに飲食店が点在します。",
+      hanakawado:
+        "浅草駅の北側、隅田川沿いのエリア。隅田公園の散策とあわせて利用できます。",
+      "nishi-asakusa":
+        "国際通りの西側、かっぱ橋道具街にもほど近いエリア。道具街での買い物とあわせて立ち寄れます。",
+      komagata:
+        "雷門の南、隅田川にかかる駒形橋のたもとに広がるエリア。浅草駅と蔵前の間に位置します。",
+      kuramae:
+        "浅草の南、隅田川沿いのエリア。ものづくりの街として知られ、カフェや雑貨店も集まります。",
+      asakusabashi:
+        "人形や手芸材料の問屋で知られる街。JR総武線と都営浅草線が利用できます。",
+      mukojima:
+        "隅田川の東岸、花街としての歴史を持つエリア。桜の季節には墨堤の花見客でにぎわいます。",
+      oshiage:
+        "東京スカイツリーのお膝元。浅草からは隅田川を渡って東側に位置します。",
+    } as Record<GourmetArea, string>,
     sameGenre: (genre: string) => `浅草のほかの${genre}の名店`,
   },
   areas: AREAS as Record<Area, string>,
@@ -461,6 +566,69 @@ const en: Dictionary = {
         timeZone: "UTC",
       }),
     next: "Next",
+    detail: {
+      title: (name, year) =>
+        `${name}${year && ` ${year}`}: Dates, Highlights & Access`,
+      description: (name, date, venue) =>
+        `${name} in Asakusa, Tokyo: dates (${date}), venue (${venue}), highlights and access, plus related news and nearby food and hotels.`,
+      usual: "Usual dates",
+      announced: "Next dates",
+      expected: "Next dates (expected)",
+      expectedNote:
+        "Expected dates are calculated from the usual pattern and are not an official announcement. Please check with the organizer before you go.",
+      venue: "Venue",
+      highlights: "Highlights",
+      access: "Access",
+      news: (name) => `Articles about ${name}`,
+      gourmet: "Food near the Venue",
+      hotels: "Hotels near the Venue",
+      others: "Other Festivals & Annual Events in Asakusa",
+      more: (name) => `${name}: dates and highlights →`,
+    },
+  },
+  hotels: {
+    label: "Hotels",
+    title: (count) => `${count} Hotels & Ryokan in Asakusa, Tokyo`,
+    description: (count) =>
+      `Compare ${count} hotels, ryokan and guesthouses in Asakusa by lowest price, review score, nearest station and distance from Kaminarimon Gate.`,
+    note: "This page contains Rakuten Travel affiliate links (advertising). Prices and ratings are a guide as of when the data was collected and vary by date and number of guests. Check the linked page for current details.",
+    byTheme: "Find Hotels by Type",
+    viewAll: "See all hotels in Asakusa",
+    distance: (meters) => `About ${meters} m from Kaminarimon (straight line)`,
+    themes: {
+      cheap: {
+        label: "Budget Hotels",
+        title: "Budget Hotels & Guesthouses in Asakusa",
+        description: `Asakusa hotels and guesthouses with lowest prices of ¥${CHEAP_MAX.toLocaleString("en")} or less, cheapest first.`,
+      },
+      "high-rated": {
+        label: "Top-Rated Hotels",
+        title: "Top-Rated Hotels & Ryokan in Asakusa",
+        description: `Asakusa hotels and ryokan with an average Rakuten Travel review score of ${HIGH_RATED_MIN} or higher, best first.`,
+      },
+      ryokan: {
+        label: "Ryokan",
+        title: "Ryokan in Asakusa",
+        description:
+          "Places to stay in Asakusa that go by the name ryokan, for travelers looking for a Japanese-style stay in Tokyo's old downtown.",
+      },
+      kaminarimon: {
+        label: "Near Kaminarimon",
+        title: "Hotels near Kaminarimon Gate",
+        description: `Hotels and ryokan within ${NEAR_METERS} m (straight line) of Kaminarimon, nearest first, all walkable to Nakamise and Asakusa Station.`,
+      },
+      sensoji: {
+        label: "Near Senso-ji",
+        title: "Hotels near Senso-ji Temple",
+        description: `Hotels and ryokan within ${NEAR_METERS} m (straight line) of Senso-ji's Main Hall, nearest first. Handy for early-morning or evening visits.`,
+      },
+      tawaramachi: {
+        label: "Near Tawaramachi Station",
+        title: "Hotels near Tawaramachi Station",
+        description:
+          "Hotels and ryokan whose nearest station is Tawaramachi on the Ginza Line, within walking distance of central Asakusa and Kappabashi kitchenware street.",
+      },
+    },
   },
   newYear: {
     label: "New Year Guide",
@@ -647,6 +815,41 @@ const en: Dictionary = {
     viewAll: "All food spots",
     placeTitle: (name, genre, area) =>
       `${name} | Famous ${genre} in Asakusa (${area}) | Asakusa Live`,
+    byArea: "Find Food by Area",
+    areaTitle: (area, count) => `${area} Food Guide: ${count} Places to Eat`,
+    areaDescription: (area, count, genres) =>
+      `${area}, Tokyo: ${count} restaurants and food shops by genre — ${genres} and more, with addresses, phone numbers and basic information.`,
+    areaLink: (area) => `${area} food guide →`,
+    areaIntros: {
+      kaminarimon:
+        "The area around Kaminarimon Gate, the entrance to Asakusa. It is steps from Asakusa Station and easy to visit before or after sightseeing.",
+      "hoppy-street":
+        "A street of casual taverns west of Senso-ji. Many put seats outside, and it is known for daytime drinking with stew and Hoppy, a beer-like mixer.",
+      "hisago-street":
+        "A covered shopping arcade running from the north side of Asakusa Rokku to Kototoi-dori, with both long-established and casual shops.",
+      "sensoji-area":
+        "The area surrounding the grounds of Senso-ji, handy for a meal or something sweet along with a temple visit.",
+      "asakusa-rokku":
+        "The entertainment district of variety halls and theaters, convenient for a meal before or after a show.",
+      "hatsune-koji":
+        "Small bars packed into narrow alleys under a wisteria trellis, keeping the feel of an old-time drinking lane.",
+      kannonura:
+        "The area north of Senso-ji, across Kototoi-dori. Restaurants are scattered through streets quieter than the tourist side.",
+      hanakawado:
+        "The area north of Asakusa Station along the Sumida River, easily combined with a stroll in Sumida Park.",
+      "nishi-asakusa":
+        "West of Kokusai-dori and close to Kappabashi kitchenware street, handy for a stop while shopping there.",
+      komagata:
+        "South of Kaminarimon by Komagatabashi Bridge on the Sumida River, between Asakusa Station and Kuramae.",
+      kuramae:
+        "A riverside area south of Asakusa, known for craftsmanship and home to many cafés and design shops.",
+      asakusabashi:
+        "A district known for wholesalers of dolls and craft supplies, served by the JR Sobu and Toei Asakusa lines.",
+      mukojima:
+        "On the east bank of the Sumida River, with a history as a geisha district. Crowds come for the riverside cherry blossoms in spring.",
+      oshiage:
+        "The neighborhood at the foot of Tokyo Skytree, across the Sumida River to the east of Asakusa.",
+    },
     sameGenre: (genre) => `More ${genre} in Asakusa`,
   },
   areas: {
@@ -829,6 +1032,68 @@ const zh: Dictionary = {
     lead: "日期为往年的大致时间。已公布举办日期的活动可通过「下次」查看详情。",
     month: (month) => `${month}月`,
     next: "下次",
+    detail: {
+      title: (name, year) => `${name}${year && ` ${year}年`}日期・看点・交通`,
+      description: (name, date, venue) =>
+        `介绍${name}的日期（${date}）、会场（${venue}）、看点与交通，并汇总浅草相关资讯及周边美食・酒店。`,
+      usual: "往年时间",
+      announced: "下次日期",
+      expected: "下次日期（预计）",
+      expectedNote:
+        "预计日期根据往年惯例推算，并非官方公布。出行前请确认主办方的最新信息。",
+      venue: "会场",
+      highlights: "看点",
+      access: "交通",
+      news: (name) => `${name}相关文章`,
+      gourmet: "会场周边美食",
+      hotels: "会场周边酒店",
+      others: "浅草的其他祭典・年度活动",
+      more: (name) => `查看${name}的日期・看点 →`,
+    },
+  },
+  hotels: {
+    label: "酒店・旅馆",
+    title: (count) => `浅草酒店・旅馆${count}家｜雷门・浅草寺周边`,
+    description: (count) =>
+      `汇总浅草的酒店、旅馆、民宿共${count}家，可比较最低价格、评分、最近车站及与雷门的距离。`,
+    note: "本页包含乐天旅游的联盟广告（PR）。价格与评分为获取信息时的参考，会因日期和人数而变化，最新信息请在链接页面确认。",
+    byTheme: "按条件查找酒店",
+    viewAll: "查看浅草全部酒店・旅馆",
+    distance: (meters) => `距雷门直线约${meters}米`,
+    themes: {
+      cheap: {
+        label: "平价酒店",
+        title: "浅草平价酒店・旅舍",
+        description: `最低价格在${CHEAP_MAX.toLocaleString("en")}日元以下的浅草酒店・旅舍，按价格从低到高排列。`,
+      },
+      "high-rated": {
+        label: "高评分酒店",
+        title: "浅草高评分酒店・旅馆",
+        description: `乐天旅游平均评分${HIGH_RATED_MIN}以上的浅草酒店・旅馆，按评分从高到低排列。`,
+      },
+      ryokan: {
+        label: "日式旅馆",
+        title: "浅草的日式旅馆",
+        description:
+          "汇总名称中带有「旅馆」的浅草住宿，适合想在东京下町体验和风住宿的旅客。",
+      },
+      kaminarimon: {
+        label: "雷门周边",
+        title: "雷门周边的酒店・旅馆",
+        description: `距雷门直线${NEAR_METERS}米以内的酒店・旅馆，由近到远排列，步行即可前往仲见世与浅草站。`,
+      },
+      sensoji: {
+        label: "浅草寺周边",
+        title: "浅草寺周边的酒店・旅馆",
+        description: `距浅草寺本堂直线${NEAR_METERS}米以内的酒店・旅馆，由近到远排列，方便清晨或夜间参拜。`,
+      },
+      tawaramachi: {
+        label: "田原町站周边",
+        title: "田原町站周边的酒店・旅馆",
+        description:
+          "最近车站为银座线田原町站的酒店・旅馆，步行即可前往浅草中心区与合羽桥道具街。",
+      },
+    },
   },
   newYear: {
     label: "年末年初特辑",
@@ -1006,6 +1271,35 @@ const zh: Dictionary = {
     viewAll: "美食一览",
     placeTitle: (name, genre, area) =>
       `${name}｜浅草${genre}名店（${area}）｜浅草Live`,
+    byArea: "按区域查找美食",
+    areaTitle: (area, count) => `${area}美食・餐饮店${count}选`,
+    areaDescription: (area, count, genres) =>
+      `按${genres}等类别介绍${area}的餐饮店・食品店共${count}家，提供地址、电话等基本信息。`,
+    areaLink: (area) => `${area}美食一览 →`,
+    areaIntros: {
+      kaminarimon: "浅草的门户——雷门周边区域。紧邻浅草站，观光前后都方便前往。",
+      "hoppy-street":
+        "位于浅草寺西侧、大众酒馆林立的街道。许多店在门前设座，以白天就能配着炖煮小菜喝Hoppy而闻名。",
+      "hisago-street":
+        "从浅草六区北侧通往言问通的拱廊商店街，老字号与平价小店并存。",
+      "sensoji-area": "环绕浅草寺的区域，可在参拜的同时享用餐点与甜品。",
+      "asakusa-rokku": "演艺场与剧场聚集的娱乐街区，方便在观看演出前后用餐。",
+      "hatsune-koji":
+        "紫藤架下的狭窄小巷中聚集着小酒馆，保留着昔日横丁的氛围。",
+      kannonura:
+        "位于浅草寺北侧、言问通对面的区域。与游客众多的一侧相比更为幽静，餐饮店散布其间。",
+      hanakawado:
+        "位于浅草站北侧、隅田川沿岸的区域，可与隅田公园散步一同安排。",
+      "nishi-asakusa": "位于国际通西侧，靠近合羽桥道具街，购物途中可顺道前往。",
+      komagata: "位于雷门以南、隅田川驹形桥畔的区域，介于浅草站与藏前之间。",
+      kuramae:
+        "位于浅草以南的隅田川沿岸，以手工制作之街闻名，也聚集了咖啡馆与杂货店。",
+      asakusabashi:
+        "以人偶和手工材料批发商闻名的街区，可搭乘JR总武线与都营浅草线。",
+      mukojima:
+        "位于隅田川东岸，有着花街历史的区域。樱花季节墨堤赏花游客众多。",
+      oshiage: "东京晴空塔脚下的区域，从浅草渡过隅田川即到东侧。",
+    },
     sameGenre: (genre) => `浅草的其他${genre}名店`,
   },
   areas: {

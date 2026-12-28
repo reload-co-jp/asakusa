@@ -13,13 +13,16 @@ import {
   upcomingDaysPeriod,
   weekendPeriod,
 } from "./date"
+import { distanceMeters } from "./distance"
 import type { Locale } from "./i18n-config"
-import { GOURMET_GENRES, PLACE_TYPES } from "./types"
+import { GOURMET_AREAS, GOURMET_GENRES, PLACE_TYPES } from "./types"
 import type {
   Area,
   Category,
   Content,
   Festival,
+  FestivalGuide,
+  GourmetArea,
   GourmetGenre,
   Hotel,
   Place,
@@ -34,24 +37,47 @@ export const sources = sourcesJson as Source[]
 export const festivals = festivalsJson as Festival[]
 export const hotels = hotelsJson as Hotel[]
 
-// 浅草周辺の狭い範囲なので緯度経度の差の二乗和で近似して並べる
 export const getNearbyHotels = (
   latitude: number,
   longitude: number,
   limit = 3
-): Hotel[] =>
-  hotels
-    .map((hotel) => ({
-      hotel,
-      distance:
-        (hotel.latitude - latitude) ** 2 +
-        ((hotel.longitude - longitude) *
-          Math.cos((latitude * Math.PI) / 180)) **
-          2,
-    }))
-    .sort((a, b) => a.distance - b.distance)
+): Hotel[] => {
+  const origin = { latitude, longitude }
+  return [...hotels]
+    .sort((a, b) => distanceMeters(origin, a) - distanceMeters(origin, b))
     .slice(0, limit)
-    .map(({ hotel }) => hotel)
+}
+
+export const getNearbyGourmet = (
+  latitude: number,
+  longitude: number,
+  limit = 6
+): Place[] => {
+  const origin = { latitude, longitude }
+  const distance = (place: Place): number =>
+    place.latitude == null || place.longitude == null
+      ? Infinity
+      : distanceMeters(origin, {
+          latitude: place.latitude,
+          longitude: place.longitude,
+        })
+  return places
+    .filter((place) => place.genre)
+    .sort((a, b) => distance(a) - distance(b))
+    .slice(0, limit)
+}
+
+export const getGourmetPlacesByArea = (area: GourmetArea): Place[] =>
+  places.filter((place) => place.genre && place.area === GOURMET_AREAS[area])
+
+// 薄いページを作らないため、掲載店舗数がしきい値以上のエリアのみ
+export const GOURMET_AREA_MIN_PLACES = 5
+
+export const gourmetAreas = (
+  Object.keys(GOURMET_AREAS) as GourmetArea[]
+).filter(
+  (area) => getGourmetPlacesByArea(area).length >= GOURMET_AREA_MIN_PLACES
+)
 
 export const getGourmetPlaces = (genre: GourmetGenre): Place[] =>
   places.filter((place) => place.genre === genre)
@@ -179,9 +205,23 @@ export const getUpcomingEvents = (now = new Date()): Content[] =>
 export const getNextFestivalEvent = (
   festival: Festival,
   now = new Date()
-): Content | undefined =>
-  getUpcomingEvents(now).find((content) =>
+): Content | undefined => {
+  const events = getUpcomingEvents(now).filter((content) =>
     content.title.includes(festival.keyword)
+  )
+  // 祭りに便乗した関連イベントより、祭り本体の記事を優先する
+  return events.find((content) => content.category === "festival") ?? events[0]
+}
+
+// 個別ページのある行事
+export const guidedFestivals = festivals.filter(
+  (festival): festival is Festival & { guide: FestivalGuide } =>
+    festival.guide !== undefined
+)
+
+export const getFestivalContents = (festival: Festival): Content[] =>
+  sortByLatest(
+    contents.filter((content) => content.title.includes(festival.keyword))
   )
 
 // 開催中・開催予定のイベントのうちテーマに該当するもの

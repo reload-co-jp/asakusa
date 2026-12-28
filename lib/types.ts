@@ -123,6 +123,38 @@ export const GOURMET_GENRES = {
   bar: "居酒屋・バー",
 } as const
 
+// グルメのエリア別ページ(/gourmet/area/〇〇/)。値は places.json の area
+export const GOURMET_AREAS = {
+  kaminarimon: "雷門",
+  "hoppy-street": "ホッピー通り",
+  "hisago-street": "ひさご通り",
+  "sensoji-area": "浅草寺周辺",
+  "asakusa-rokku": "浅草六区",
+  "hatsune-koji": "初音小路",
+  kannonura: "観音裏",
+  hanakawado: "花川戸",
+  "nishi-asakusa": "西浅草",
+  komagata: "駒形",
+  kuramae: "蔵前",
+  asakusabashi: "浅草橋",
+  mukojima: "向島",
+  oshiage: "押上",
+} as const
+
+export type GourmetArea = keyof typeof GOURMET_AREAS
+
+// ホテルの条件別ページ(/hotels/〇〇/)。判定は lib/hotels.ts
+export const HOTEL_THEMES = [
+  "cheap",
+  "high-rated",
+  "ryokan",
+  "kaminarimon",
+  "sensoji",
+  "tawaramachi",
+] as const
+
+export type HotelTheme = (typeof HOTEL_THEMES)[number]
+
 export type GourmetGenre = keyof typeof GOURMET_GENRES
 
 export type Place = {
@@ -204,6 +236,30 @@ export type Source = {
 
 type Localized = Record<"ja" | "en" | "zh", string>
 
+// 例年の開催日の決まり方。weekday は 0=日曜、nth は第n(-1は最終)、before/after はその日の前後日数
+export type FestivalRule =
+  | { type: "fixed"; month: number; day: number; days: number }
+  | {
+      type: "weekday"
+      month: number
+      weekday: number
+      nth: number
+      before: number
+      after: number
+    }
+  | { type: "tori" }
+  | { type: "setsubun" }
+
+export type FestivalGuide = {
+  slug: string
+  latitude: number
+  longitude: number
+  // 日付を計算で求められない行事は省略
+  rule?: FestivalRule
+  highlights: Localized[]
+  access: Localized
+}
+
 // 祭り年間カレンダー(/festivals/)の例年の行事。keyword を含むタイトルの開催予定記事を「次回」としてリンク
 export type Festival = {
   month: number
@@ -212,4 +268,6 @@ export type Festival = {
   date: Localized
   venue: Localized
   description: Localized
+  // 検索需要の大きい行事のみ。個別ページ(/festivals/〇〇/)を作る
+  guide?: FestivalGuide
 }
