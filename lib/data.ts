@@ -101,6 +101,31 @@ export const getNearbySpots = (
     longitude
   ).slice(0, limit)
 
+// 同じ種別(グルメは同じジャンル)の施設を近い順に返す。周辺スポット・周辺グルメに出ているものは除く
+export const getSimilarPlaces = (place: Place, limit = 12): Place[] => {
+  const { latitude, longitude } = place
+  const hasLocation = latitude != null && longitude != null
+  const nearby = hasLocation
+    ? [
+        ...getNearbySpots(latitude, longitude, place.id),
+        ...getNearbyGourmet(latitude, longitude, 8, place.id),
+      ]
+    : []
+  const shown = new Set([place, ...nearby].map(({ id }) => id))
+  return sortByDistance(
+    places.filter(
+      (other) =>
+        !shown.has(other.id) &&
+        (place.genre
+          ? other.genre === place.genre
+          : !other.genre && other.type === place.type)
+    ),
+    // 緯度経度未設定の施設は雷門基準
+    latitude ?? 35.7111,
+    longitude ?? 139.7963
+  ).slice(0, limit)
+}
+
 export const getGourmetPlacesByArea = (area: GourmetArea): Place[] =>
   places.filter((place) => place.genre && place.area === GOURMET_AREAS[area])
 

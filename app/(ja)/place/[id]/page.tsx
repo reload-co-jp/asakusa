@@ -17,6 +17,7 @@ import {
   getNearbyHotels,
   getPlace,
   getPlaceContents,
+  getSimilarPlaces,
   gourmetAreas,
   localizePlace,
   places,
@@ -105,6 +106,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { locale, t } = await getDictionary()
   const place = localizePlace(original, locale)
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
+  const similar = getSimilarPlaces(original)
   // 緯度経度未設定の施設は雷門基準
   const hotels = getNearbyHotels(
     place.latitude ?? 35.7111,
@@ -327,30 +329,32 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         </Section>
       )}
       <NearbyPlaces place={original} />
-      <Section
-        more={
-          place.genre && {
-            href: localePath(locale, "/gourmet/"),
-            label: t.gourmet.viewAll,
+      {similar.length > 0 && (
+        <Section
+          more={{
+            href: localePath(
+              locale,
+              place.genre
+                ? `/gourmet/${place.genre}/`
+                : `/place/type/${place.type}/`
+            ),
+            label: t.home.viewAll,
+          }}
+          title={
+            place.genre
+              ? t.gourmet.sameGenre(t.gourmetGenres[place.genre])
+              : t.place.otherPlaces(t.placeTypes[place.type])
           }
-        }
-        title={
-          place.genre
-            ? t.gourmet.sameGenre(t.gourmetGenres[place.genre])
-            : t.place.otherPlaces
-        }
-      >
-        <LinkList
-          links={places
-            .filter(
-              (other) => other.id !== place.id && other.genre === place.genre
-            )
-            .map((other) => ({
+          track="similar_places"
+        >
+          <LinkList
+            links={similar.map((other) => ({
               name: localizePlace(other, locale).name,
               href: `/place/${other.id}/`,
             }))}
-        />
-      </Section>
+          />
+        </Section>
+      )}
     </>
   )
 }

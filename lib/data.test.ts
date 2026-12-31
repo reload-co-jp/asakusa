@@ -18,6 +18,9 @@ import {
   getNextFestivalEvent,
   getThemeEvents,
   places,
+  getNearbyGourmet,
+  getNearbySpots,
+  getSimilarPlaces,
 } from "./data"
 
 describe("data", () => {
@@ -143,6 +146,27 @@ describe("data", () => {
     expect(events[0].place_id).toBe("hanagekijo")
     expect(events.some((content) => isEnded(content, now))).toBe(false)
     expect(events.some((content) => content.id === target.id)).toBe(false)
+  })
+
+  it("getSimilarPlaces は同じ種別・ジャンルのみ12件までで、周辺の施設と重複しない", () => {
+    for (const place of places) {
+      const similar = getSimilarPlaces(place)
+      const { latitude, longitude } = place
+      const nearby =
+        latitude != null && longitude != null
+          ? [
+              ...getNearbySpots(latitude, longitude, place.id),
+              ...getNearbyGourmet(latitude, longitude, 8, place.id),
+            ].map(({ id }) => id)
+          : []
+      expect(similar.length).toBeLessThanOrEqual(12)
+      for (const other of similar) {
+        expect(other.id).not.toBe(place.id)
+        expect(nearby).not.toContain(other.id)
+        expect(other.genre).toBe(place.genre)
+        if (!place.genre) expect(other.type).toBe(place.type)
+      }
+    }
   })
 
   it("getArchiveMonths はしきい値以上の月のみ", () => {
