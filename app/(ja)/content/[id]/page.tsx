@@ -4,7 +4,13 @@ import Link from "next/link"
 import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad"
-import { Breadcrumbs, Crumb, JsonLd } from "@/components/elements/breadcrumbs"
+import {
+  Breadcrumbs,
+  Crumb,
+  JsonLd,
+  LinkList,
+} from "@/components/elements/breadcrumbs"
+import { EndedNotice } from "@/components/elements/ended-notice"
 import { NearbyPlaces } from "@/components/elements/nearby-places"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
@@ -19,6 +25,7 @@ import {
 import { ShareButtons } from "@/components/elements/share-buttons"
 import {
   contents,
+  getAlternativeEvents,
   getContent,
   getPlace,
   getRelatedContents,
@@ -113,8 +120,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
     categoryCrumb,
     { name: content.title, href: `/content/${content.id}/` },
   ]
-  const related = getRelatedContents(content)
   const ended = content.start_at !== null && isEnded(content)
+  const alternatives = ended
+    ? getAlternativeEvents(original)
+        .filter((event) => isTranslated(event, locale))
+        .slice(0, 3)
+    : []
+  // 冒頭で案内したイベントは関連記事で繰り返さない
+  const related = getRelatedContents(original, 6 + alternatives.length)
+    .filter((item) => !alternatives.includes(item))
+    .slice(0, 6)
   const operator = {
     "@type": "Organization",
     name: t.footer.operatorName,
@@ -221,8 +236,10 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
         >
           {t.content.published(formatDate(content.published_at, locale))}
         </p>
+        {ended && <EndedNotice events={alternatives} />}
         <div
           className="prose"
+          data-track="body"
           dangerouslySetInnerHTML={{ __html: bodyHtml }}
           style={{
             color: "var(--ink-soft)",
@@ -318,11 +335,22 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       </article>
       {related.length > 0 && (
         <div style={{ margin: "4rem 0 0" }}>
-          <Section title={t.content.related}>
+          <Section title={t.content.related} track="related">
             <ContentList contents={related} />
           </Section>
         </div>
       )}
+      <Section title={t.content.next} track="next_action">
+        <LinkList
+          links={[
+            { name: t.nav.today, href: "/today/" },
+            { name: t.nav.weekend, href: "/weekend/" },
+            { name: t.nav.nextWeek, href: "/next-week/" },
+            { name: t.nav.thisMonth, href: "/this-month/" },
+            { name: t.nav.events, href: "/events/" },
+          ]}
+        />
+      </Section>
       {jaPlace && <NearbyPlaces place={jaPlace} />}
     </>
   )

@@ -290,6 +290,9 @@ const ja = {
   },
   content: {
     ended: "開催終了",
+    endedNotice: "このイベントは終了しました。",
+    endedAlternatives: "開催中・開催予定のイベントはこちら",
+    next: "浅草のイベントを日程から探す",
     published: (date: string) => `${date} 公開`,
     period: "開催期間",
     place: "場所",
@@ -690,6 +693,9 @@ const en: Dictionary = {
   },
   content: {
     ended: "Ended",
+    endedNotice: "This event has ended.",
+    endedAlternatives: "Ongoing and upcoming events:",
+    next: "Find Asakusa Events by Date",
     published: (date) => `Published ${date}`,
     period: "Dates",
     place: "Venue",
@@ -1152,6 +1158,9 @@ const zh: Dictionary = {
   },
   content: {
     ended: "已结束",
+    endedNotice: "本活动已结束。",
+    endedAlternatives: "正在举办及即将举办的活动：",
+    next: "按日期查找浅草活动",
     published: (date) => `${date} 发布`,
     period: "举办期间",
     place: "地点",

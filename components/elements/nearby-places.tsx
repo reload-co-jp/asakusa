@@ -21,6 +21,7 @@ export const NearbyPlaces: FC<{ place: Place }> = async ({ place }) => {
       <Section
         more={{ href: localePath(locale, "/place/"), label: t.place.viewAll }}
         title={t.place.nearbySpots(name)}
+        track="nearby_spots"
       >
         <LinkList
           links={toLinks(getNearbySpots(latitude, longitude, place.id))}
@@ -32,6 +33,7 @@ export const NearbyPlaces: FC<{ place: Place }> = async ({ place }) => {
           label: t.gourmet.viewAll,
         }}
         title={t.place.nearbyGourmet(name)}
+        track="nearby_gourmet"
       >
         <LinkList
           links={toLinks(getNearbyGourmet(latitude, longitude, 8, place.id))}

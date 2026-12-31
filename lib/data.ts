@@ -301,13 +301,24 @@ export const getPlaceContents = (placeId: string, now = new Date()) => {
 export const getCategoryCount = (category: Category): number =>
   contents.filter((content) => content.category === category).length
 
-// 記事詳細の関連コンテンツ。同じ施設 > 同じカテゴリ > 開催時期が近い の順でスコアリング
-export const getRelatedContents = (target: Content, limit = 6): Content[] => {
+// 記事詳細の関連コンテンツ。終了したイベントは後ろに回し、
+// 同じ施設 > 同じカテゴリ > 開催時期が近い の順でスコアリング
+export const getRelatedContents = (
+  target: Content,
+  limit = 6,
+  now = new Date()
+): Content[] => {
+  const today = jstDateString(now)
+  // 開催中のイベントと、終了した記事から見た開催時期は「今日」を基準にする
+  const targetDate =
+    target.start_at && target.start_at < today ? today : target.start_at
   const dayDistance = (content: Content): number => {
-    if (!content.start_at || !target.start_at) return Infinity
-    return Math.abs(
-      (Date.parse(content.start_at) - Date.parse(target.start_at)) / 86400000
-    )
+    if (!content.start_at || !targetDate) return Infinity
+    const start =
+      content.start_at < today && !isEnded(content, now)
+        ? today
+        : content.start_at
+    return Math.abs((Date.parse(start) - Date.parse(targetDate)) / 86400000)
   }
   const score = (content: Content): number => {
     let value = 0
@@ -318,16 +329,38 @@ export const getRelatedContents = (target: Content, limit = 6): Content[] => {
   }
   return contents
     .filter((content) => content.id !== target.id)
-    .map((content) => ({ content, score: score(content) }))
+    .map((content) => ({
+      content,
+      ended: isEnded(content, now),
+      score: score(content),
+    }))
     .filter(({ score }) => score >= 2)
     .sort(
       (a, b) =>
+        Number(a.ended) - Number(b.ended) ||
         b.score - a.score ||
+        // 日付のない記事同士は Infinity の差が NaN になり、公開日順に進む
         dayDistance(a.content) - dayDistance(b.content) ||
         b.content.published_at.localeCompare(a.content.published_at)
     )
     .slice(0, limit)
     .map(({ content }) => content)
+}
+
+// 終了したイベントの代わりに案内する開催中・開催予定のイベント。
+// 同じ施設 > 同じカテゴリ > 同じエリア の順で、同順位は開催が近い順
+export const getAlternativeEvents = (
+  target: Content,
+  now = new Date()
+): Content[] => {
+  const score = (content: Content): number =>
+    (target.place_id && content.place_id === target.place_id ? 4 : 0) +
+    (content.category === target.category ? 2 : 0) +
+    (content.area === target.area ? 1 : 0)
+  // getUpcomingEvents は開催が近い順で、sort は同順位の並びを保つ
+  return getUpcomingEvents(now)
+    .filter((content) => content.id !== target.id)
+    .sort((a, b) => score(b) - score(a))
 }
 
 // 月別アーカイブ。薄いページを作らないためイベント数がしきい値以上の月のみ

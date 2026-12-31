@@ -312,17 +312,17 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       </article>
       <InArticleAd />
       {ongoing.length > 0 && (
-        <Section title={t.place.ongoing(place.name)}>
+        <Section title={t.place.ongoing(place.name)} track="place_events">
           <ContentList contents={ongoing} />
         </Section>
       )}
       {upcoming.length > 0 && (
-        <Section title={t.place.upcoming(place.name)}>
+        <Section title={t.place.upcoming(place.name)} track="place_events">
           <ContentList contents={upcoming} />
         </Section>
       )}
       {others.length > 0 && (
-        <Section title={t.place.others(place.name)}>
+        <Section title={t.place.others(place.name)} track="place_events">
           <ContentList contents={others} />
         </Section>
       )}

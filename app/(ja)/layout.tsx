@@ -3,6 +3,7 @@ import Script from "next/script"
 import { PageAd, TransitionOverlay } from "@/components/elements/ad"
 import { LanguageSwitcher } from "@/components/elements/language-switcher"
 import { Footer, Header, Main, Nav, Title } from "@/components/elements/layout"
+import { LinkTracker } from "@/components/elements/link-tracker"
 import { Logo } from "@/components/elements/logo"
 import { display, serif } from "@/lib/fonts"
 import { getDictionary, HTML_LANG, localePath } from "@/lib/i18n"
@@ -102,6 +103,7 @@ const RootLayout = async ({ children }: { children: React.ReactNode }) => {
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6542845006087970"
           strategy="afterInteractive"
         />
+        <LinkTracker />
         <Header>
           <div className="masthead">
             <p aria-hidden="true" className="masthead__tagline">

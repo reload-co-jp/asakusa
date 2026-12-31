@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest"
 import {
   contents,
+  getAlternativeEvents,
   getArchiveMonths,
   ARCHIVE_MIN_EVENTS,
   getContentsByCategory,
@@ -9,6 +10,7 @@ import {
   getMonthEvents,
   getPlaceContents,
   getRelatedContents,
+  isEnded,
   getLatestContents,
   getOngoingContentsByCategory,
   getPlace,
@@ -107,10 +109,35 @@ describe("data", () => {
 
   it("getRelatedContents は自分を含まず上限以内", () => {
     const target = contents.find((c) => c.place_id === "sensoji")!
-    const related = getRelatedContents(target, 6)
+    const related = getRelatedContents(
+      target,
+      6,
+      new Date("2026-10-17T12:00:00+09:00")
+    )
     expect(related.length).toBeLessThanOrEqual(6)
     expect(related.some((c) => c.id === target.id)).toBe(false)
     expect(related[0]?.place_id).toBe("sensoji")
+  })
+
+  it("getRelatedContents は終了したイベントを後ろに回す", () => {
+    const now = new Date("2026-12-20T12:00:00+09:00")
+    for (const target of contents) {
+      const ended = getRelatedContents(target, 6, now).map((content) =>
+        isEnded(content, now)
+      )
+      expect(ended).toEqual([...ended].sort((a, b) => Number(a) - Number(b)))
+    }
+  })
+
+  it("getAlternativeEvents は終了していないイベントを同じ施設優先で返す", () => {
+    const now = new Date("2026-12-20T12:00:00+09:00")
+    const target = contents.find(
+      (content) => content.place_id === "hanagekijo" && isEnded(content, now)
+    )!
+    const events = getAlternativeEvents(target, now)
+    expect(events[0].place_id).toBe("hanagekijo")
+    expect(events.some((content) => isEnded(content, now))).toBe(false)
+    expect(events.some((content) => content.id === target.id)).toBe(false)
   })
 
   it("getArchiveMonths はしきい値以上の月のみ", () => {

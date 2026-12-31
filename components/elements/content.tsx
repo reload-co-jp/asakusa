@@ -397,11 +397,22 @@ export const Section: FC<{
   id?: string
   // 見出し右の「すべて見る」リンク(言語プレフィックス付きで渡す)
   more?: { href: string; label: string }
+  // クリック計測の枠名(LinkTracker)
+  track?: string
   children: ReactNode
-}> = ({ title, eyebrow, description, level = 2, id, more, children }) => {
+}> = ({
+  title,
+  eyebrow,
+  description,
+  level = 2,
+  id,
+  more,
+  track,
+  children,
+}) => {
   const Heading = level === 1 ? "h1" : "h2"
   return (
-    <section className="section" id={id}>
+    <section className="section" data-track={track} id={id}>
       <header className="section__head">
         {eyebrow && (
           <span aria-hidden="true" className="section__eyebrow">
