@@ -6423,6 +6423,412 @@
       "address": "东京都台东区东浅草2-7至浅草7-11-12",
       "opening_hours": null,
       "area": "今户"
+    },
+    "hanagekijo": {
+      "name": "浅草花剧场",
+      "description": "毗邻浅草花屋敷的演出与戏剧场馆，举办音乐演出、偶像公演、舞台剧和谈话活动等。",
+      "address": "东京都台东区浅草2-28-1",
+      "opening_hours": "因演出而异",
+      "area": "浅草寺周边"
+    },
+    "hulic-hall-asakusabashi": {
+      "name": "浅草桥Hulic Hall",
+      "description": "位于Hulic浅草桥大厦2楼的活动大厅，与3楼会议室一同用于展览、发布会和演出等。距浅草桥站西口步行1分钟。",
+      "address": "东京都台东区浅草桥1-22-16 Hulic浅草桥大厦2楼",
+      "opening_hours": "因活动而异",
+      "area": "浅草桥"
+    },
+    "sanbo-taitokan": {
+      "name": "东京都立产业贸易中心台东馆",
+      "description": "举办展览会、交易会和展销会等的都立展览设施。展厅位于4至7楼，地处二天门路口一角。",
+      "address": "东京都台东区花川户2-6-5",
+      "opening_hours": "因活动而异",
+      "area": "花川户"
+    },
+    "taito-lifelong-learning-center": {
+      "name": "台东区终身学习中心",
+      "description": "设有中央图书馆、约300席的千禧厅和池波正太郎纪念文库等的区立综合设施。经改造后于2026年11月重新开放。",
+      "address": "东京都台东区西浅草3-25-16",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "taito-riverside-sports-center": {
+      "name": "台东河畔体育中心",
+      "description": "位于隅田川沿岸的区立综合体育设施，设有体育馆、健身房、田径场、棒球场、网球场和室外泳池。",
+      "address": "东京都台东区今户1-1-10",
+      "opening_hours": null,
+      "area": "今户"
+    },
+    "asakusa-view-hotel": {
+      "name": "浅草豪景酒店",
+      "description": "位于国际通沿线的高层酒店。26楼的Sky Grill自助餐厅和28楼的酒吧等可欣赏美景的餐厅还会举办季节性活动。",
+      "address": "东京都台东区西浅草3-17-1",
+      "opening_hours": null,
+      "area": "西浅草"
+    },
+    "kaminari-5656": {
+      "name": "雷5656会馆",
+      "description": "可参观浅草名点“雷米花糖”制作过程并亲手体验的设施。5楼的常磐厅也会举办演出和发表会。",
+      "address": "东京都台东区浅草3-6-1",
+      "opening_hours": "9:00～17:30（周一休业）",
+      "area": "观音里"
+    },
+    "tokyo-cruise-asakusa": {
+      "name": "东京都观光汽船 浅草码头",
+      "description": "游览隅田川和东京湾的水上巴士乘船处。除开往滨离宫、台场方向的航班外，还有漫画家松本零士设计的船只。",
+      "address": "东京都台东区花川户1-1-1",
+      "opening_hours": "10:00～17:30（因运航日而异）",
+      "area": "花川户"
+    },
+    "honjo-bosaikan": {
+      "name": "本所防灾馆",
+      "description": "可通过模拟地震、烟雾、火灾和暴风雨体验来学习防灾知识的设施，设有讲解员带领的体验项目。免费入馆。",
+      "address": "东京都墨田区横川4-6-6",
+      "opening_hours": "9:00～17:00（周三及每月第3个周四休馆）",
+      "area": "横川"
+    },
+    "sushiya-dori": {
+      "name": "寿司屋通",
+      "description": "从雷门通通往六区的商店街。因明治时期约100米的街道上曾有18家寿司店而得名，设有全覆盖式拱廊。",
+      "address": "东京都台东区浅草1丁目",
+      "opening_hours": "因店铺而异",
+      "area": "浅草六区"
+    },
+    "hanayashiki-dori": {
+      "name": "花屋敷通",
+      "description": "连接浅草寺境内与六区娱乐街的街道。大正末期至昭和初期游客如织，如今仍有服装店和餐饮店林立，街景别具韵味。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": "因店铺而异",
+      "area": "浅草寺周边"
+    },
+    "satake-shotengai": {
+      "name": "佐竹商店街",
+      "description": "全长约330米的全覆盖式拱廊商店街，据称是日本第二古老的商店街。明治初年，秋田藩宅邸旧址上杂耍棚、寄席和小吃摊林立，由此发展而来。",
+      "address": "东京都台东区台东3-28-4",
+      "opening_hours": "因店铺而异",
+      "area": "台东"
+    },
+    "hanakawado-shoe-street": {
+      "name": "花川户鞋类批发街",
+      "description": "江户通沿线的批发街，汇集70多家经营鞋、包等皮革制品的店铺。",
+      "address": "东京都台东区花川户2-4-15",
+      "opening_hours": "因店铺而异",
+      "area": "花川户"
+    },
+    "asakusabashi-wholesale": {
+      "name": "浅草桥・藏前批发街",
+      "description": "从浅草桥至春日通，江户通两侧玩具和工具材料批发商林立，还有串珠、饰品和手工艺店铺。也以始于1711年的人偶批发街而闻名。",
+      "address": "东京都台东区浅草桥、藏前一带",
+      "opening_hours": "因店铺而异",
+      "area": "浅草桥"
+    },
+    "azumabashi": {
+      "name": "吾妻桥（隅田川）",
+      "description": "距浅草寺最近的隅田川桥梁。1931年建成的红色拱桥，长150米，人行道护栏上饰有雷门标志。",
+      "address": "东京都台东区雷门2丁目",
+      "opening_hours": null,
+      "area": "雷门"
+    },
+    "komagatabashi": {
+      "name": "驹形桥",
+      "description": "1927年建成的蓝色拱桥，长150米，浅草通由此跨越隅田川。桥名据说源自桥畔的驹形堂等。",
+      "address": "东京都台东区雷门2丁目",
+      "opening_hours": null,
+      "area": "驹形"
+    },
+    "umayabashi": {
+      "name": "厩桥",
+      "description": "春日通跨越隅田川的桥梁。因幕府米仓曾饲养运米马匹而得名，桥头柱上嵌有马图案的玻璃工艺。现存桥梁架设于1929年。",
+      "address": "东京都台东区藏前2丁目",
+      "opening_hours": null,
+      "area": "藏前"
+    },
+    "kototoibashi": {
+      "name": "言问桥",
+      "description": "1928年建成，长240米。桥名据说源自“言问渡口”和在原业平的古歌，桥柱路灯为葫芦形，栏杆饰有牵牛花图案。",
+      "address": "东京都台东区花川户2丁目",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "sakurabashi": {
+      "name": "樱桥",
+      "description": "连接台东区今户与墨田区向岛的隅田川步行专用桥，1985年由两区共同架设，可眺望两岸隅田公园的樱花。",
+      "address": "东京都台东区今户1丁目",
+      "opening_hours": null,
+      "area": "今户"
+    },
+    "shirahigebashi": {
+      "name": "白须桥",
+      "description": "因东岸的白须神社而得名的隅田川桥梁。1914年由附近居民集资建造木桥，现存的168米拱桥于1931年竣工。",
+      "address": "东京都台东区桥场2丁目",
+      "opening_hours": null,
+      "area": "桥场"
+    },
+    "yanagibashi": {
+      "name": "柳桥（神田川）",
+      "description": "架于神田川上的桥梁。始建于1698年以取代渡船，关东大地震后于1929年建成现存桥梁。",
+      "address": "东京都台东区柳桥1丁目",
+      "opening_hours": null,
+      "area": "柳桥"
+    },
+    "sensoji-gojunoto": {
+      "name": "浅草寺 五重塔",
+      "description": "高约53米的朱红色宝塔，1973年重建。最上层供奉着来自斯里兰卡伊苏鲁姆尼亚寺的佛舍利。",
+      "address": "东京都台东区浅草2-3-1",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "sensoji-chingodo": {
+      "name": "镇护堂",
+      "description": "始于1883年将狸奉为镇护使者加以供奉。以防火、防盗和技艺精进的福佑闻名，境内有陶制狸像。现存殿堂建于1913年。",
+      "address": "东京都台东区浅草2-3-1",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "sensoji-awashimado": {
+      "name": "淡岛堂",
+      "description": "元禄年间迎请纪伊国加太的淡岛明神而建的女性守护殿堂。东京大空袭烧毁本堂后曾作为临时本堂使用，1994年迁至现址。",
+      "address": "东京都台东区浅草2-3-1",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "sensoji-zenizuka-jizo": {
+      "name": "钱冢地藏堂",
+      "description": "祈求生意兴隆的人们前来参拜的殿堂。安置六地藏尊，据说像下埋有江户时代的货币“宽永通宝”。",
+      "address": "东京都台东区浅草2-3-1",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "sensoji-bentenyama": {
+      "name": "辩天山（时之钟）",
+      "description": "位于浅草寺本堂东南的小丘。有供奉白发弁财天“老女弁天”的弁天堂，以及1692年奉德川纲吉之命重铸的“时之钟”。",
+      "address": "东京都台东区浅草2-3-1",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "denboin-garden": {
+      "name": "传法院庭园",
+      "description": "浅草寺本坊传法院内约3700坪的回游式庭园，相传为宽永年间由小堀远州设计。平时不开放，不定期特别公开。",
+      "address": "东京都台东区浅草2-3-1",
+      "opening_hours": "平时不开放（不定期特别公开）",
+      "area": "浅草寺周边"
+    },
+    "chokokuji": {
+      "name": "长国寺",
+      "description": "以“酉之寺”闻名的寺院。11月的酉日会开帐“鹫妙见大菩萨”，与相邻的鹫神社一同因浅草酉之市而热闹非凡。",
+      "address": "东京都台东区千束3-19-6",
+      "opening_hours": null,
+      "area": "千束"
+    },
+    "kayadera": {
+      "name": "榧寺",
+      "description": "1599年创建的净土宗寺院，本尊为阿弥陀如来。境内的榧木会馆用作展览和发表会场地。",
+      "address": "东京都台东区藏前3-22-9",
+      "opening_hours": null,
+      "area": "藏前"
+    },
+    "chomeiji": {
+      "name": "长命寺",
+      "description": "相传创建于1615年前后的天台宗寺院。据说德川家光腹痛时以寺内井水服药而愈，遂赐此寺号。留有松尾芭蕉句碑等，是隅田川七福神巡礼的一站。",
+      "address": "东京都墨田区向岛5-4-4",
+      "opening_hours": null,
+      "area": "向岛"
+    },
+    "kofukuji-mukojima": {
+      "name": "弘福寺（向岛）",
+      "description": "黄檗宗寺院，山门和本堂屋顶可见唐风建筑样式。以据说能治咳嗽的“咳之爷婆尊”闻名，相传胜海舟年轻时曾在此修行。是隅田川七福神巡礼的一站。",
+      "address": "东京都墨田区向岛5-3-2",
+      "opening_hours": null,
+      "area": "向岛"
+    },
+    "nose-myokendo": {
+      "name": "能势妙见堂",
+      "description": "1774年从能势（大阪府）迎请妙见大菩萨分身安置的殿堂，作为开运除厄之神深受江户人信仰。与胜海舟渊源深厚，立有其晚年胸像。",
+      "address": "东京都墨田区本所4-6-14",
+      "opening_hours": null,
+      "area": "本所"
+    },
+    "asakusa-fuji-sengen-jinja": {
+      "name": "浅草富士浅间神社",
+      "description": "据推测创建于江户时代元禄年间，供无法前往富士山参拜的人们参拜。7月1日举办例大祭，5月和6月的最后一个周末举办植木市。",
+      "address": "东京都台东区浅草5-3-2",
+      "opening_hours": null,
+      "area": "观音里"
+    },
+    "yoshiwara-benzaiten": {
+      "name": "吉原弁财天本宫",
+      "description": "位于旧吉原游廓之地的弁财天，1935年合祀于吉原神社。立有悼念关东大地震时逃入池中遇难者的“吉原观音”和花吉原名残碑。",
+      "address": "东京都台东区千束3-22",
+      "opening_hours": "9:00～16:00（元旦 0:00～18:00，1月2日～7日 9:00～17:00）",
+      "area": "千束"
+    },
+    "ishihama-jinja": {
+      "name": "石滨神社",
+      "description": "位于隅田川西岸的神社，相传创建于724年。《江户名所图会》中亦有描绘，昵称“神明桑”。供奉浅草名所七福神中的寿老神。",
+      "address": "东京都荒川区南千住3-28-58",
+      "opening_hours": "9:00～16:00（受理）",
+      "area": "南千住"
+    },
+    "akiba-jinja": {
+      "name": "秋叶神社（向岛）",
+      "description": "相传创建于1289年。江户时代作为镇火之神受到诸大名和大奥的崇敬。11月18日举办镇火祭，也以赏红叶闻名。",
+      "address": "东京都墨田区向岛4-9-13",
+      "opening_hours": null,
+      "area": "向岛"
+    },
+    "tobiki-inari": {
+      "name": "飞木稻荷神社",
+      "description": "相传暴风雨吹来的银杏枝扎根于此，长成参天大树。树龄约500至600年的大银杏据说是区内最古老的银杏。",
+      "address": "东京都墨田区押上2-39-6",
+      "opening_hours": null,
+      "area": "押上"
+    },
+    "kiwaya-ukulele-museum": {
+      "name": "KIWAYA尤克里里博物馆",
+      "description": "为保存和传承尤克里里文化于2004年创立，收藏展示从历史名琴到稀有型号的乐器。免费入馆，需预约。",
+      "address": "东京都台东区松谷1-3-3 Kiwaya商会内",
+      "opening_hours": "周二至周四 11:30～16:30，周日 12:30～17:30（节假日休馆，需预约）",
+      "area": "松谷"
+    },
+    "fukuromono-museum": {
+      "name": "袋物参考馆",
+      "description": "收藏来自约50个国家的约3000件包袋，常设展出约300件，包括江户时代的烟草袋和印笼等。免费入馆，需提前一天预约。",
+      "address": "东京都台东区浅草桥2-4-1",
+      "opening_hours": "10:00～16:00（周末、节假日、年末年初及盂兰盆节休馆，需预约）",
+      "area": "浅草桥"
+    },
+    "leather-footwear-gallery": {
+      "name": "皮革与鞋履展览室",
+      "description": "位于东京都立皮革技术中心台东分所的展览室，展示世界各国的历史鞋履、鞋类和工具等，还可触摸珍稀皮革。免费入馆。",
+      "address": "东京都台东区花川户1-14-16 3楼",
+      "opening_hours": "9:00～17:00（12:00～13:00、周末、节假日及年末年初除外）",
+      "area": "花川户"
+    },
+    "kimekomi-doll-museum": {
+      "name": "江户木目込人偶博物馆（冢田工房）",
+      "description": "传统工艺品“江户木目込人偶”的博物馆，展示明治时代至今的雏人偶、原型和制作工具等约50件，并可预约体验制作。",
+      "address": "东京都墨田区向岛2-11-7",
+      "opening_hours": "10:00～17:00（周日、节假日及12月15日～3月15日休馆）",
+      "area": "向岛"
+    },
+    "urushi-museum": {
+      "name": "漆工博物馆（安宅漆工店）",
+      "description": "附设于工房的博物馆，展示江户时代至今的漆器、制作工具、材料、制作工序和修复照片等。需预约。",
+      "address": "东京都墨田区向岛3-38-10",
+      "opening_hours": "10:00～16:00（周日及节假日休馆，需预约）",
+      "area": "向岛"
+    },
+    "hanakawado-park": {
+      "name": "花川户公园",
+      "description": "邻近浅草站的区立公园，举办跳蚤市场和物产活动等。园内立有流传鬼婆传说的“姥池”石碑。",
+      "address": "东京都台东区花川户2-4-15",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "old-yasuda-garden": {
+      "name": "旧安田庭园",
+      "description": "相传由笠间藩主本庄氏于元禄年间建造的回游式庭园。昔日引入隅田川潮水，现以水泵再现潮汐涨落。",
+      "address": "东京都墨田区横网1-12-1",
+      "opening_hours": "4～9月 9:00～19:30，10～3月 9:00～18:00（年末年初休园）",
+      "area": "两国"
+    },
+    "yokoamicho-park": {
+      "name": "横网町公园",
+      "description": "1930年开园的都立公园，设有悼念关东大地震和东京大空袭遇难者的东京都慰灵堂，以及复兴纪念馆。",
+      "address": "东京都墨田区横网2-3-25",
+      "opening_hours": null,
+      "area": "两国"
+    },
+    "oyokogawa-shinsui-park": {
+      "name": "大横川亲水公园",
+      "description": "可享受水边漫步的公园。小径旁排列着以当地传说“本所七大不可思议”为主题的浮雕。",
+      "address": "东京都墨田区本所4丁目",
+      "opening_hours": null,
+      "area": "本所"
+    },
+    "ikenami-birthplace": {
+      "name": "池波正太郎诞生地碑",
+      "description": "标示《鬼平犯科帐》作者池波正太郎诞生地的石碑，2007年建于待乳山圣天的公园内。",
+      "address": "东京都台东区浅草7-4-9",
+      "opening_hours": null,
+      "area": "浅草"
+    },
+    "hiraga-gennai-grave": {
+      "name": "平贺源内墓",
+      "description": "江户中期本草学家平贺源内之墓，他以制作静电发生器和温度计等闻名。位于桥场的住宅区内，被指定为国家史迹。",
+      "address": "东京都台东区桥场2-22-2",
+      "opening_hours": "仅开锁时可参观",
+      "area": "桥场"
+    },
+    "asakusa-mitsuke-ato": {
+      "name": "浅草见附遗址碑",
+      "description": "标示1636年为护卫江户城而设的关卡之一“浅草见附”遗址的石碑，立于神田川浅草桥畔。",
+      "address": "东京都台东区浅草桥1-1-15附近",
+      "opening_hours": null,
+      "area": "浅草桥"
+    },
+    "asakusa-okura-ato": {
+      "name": "浅草御藏遗址碑",
+      "description": "标示江户幕府收纳全国直辖领地年贡米的米仓“浅草御藏”遗址的石碑，也是地名“藏前”的由来，1956年建立。",
+      "address": "东京都台东区藏前2-1",
+      "opening_hours": null,
+      "area": "藏前"
+    },
+    "senryu-birthplace": {
+      "name": "川柳发祥地碑",
+      "description": "纪念川柳一词的由来者柄井川柳曾居于此地并首次举办万句合的石碑，2007年川柳发祥250周年时建立。",
+      "address": "东京都台东区藏前4-37-8",
+      "opening_hours": null,
+      "area": "藏前"
+    },
+    "hato-poppo-monument": {
+      "name": "鸽子咕咕歌碑",
+      "description": "童谣《鸽子咕咕》的歌碑。作词家东久米见到孩子们在浅草寺境内与鸽子嬉戏后写下歌词，由泷廉太郎作曲。1962年建立。",
+      "address": "东京都台东区浅草2-3-1（浅草寺境内）",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "saruwakacho-ichimuraza": {
+      "name": "江户猿若町市村座遗址碑",
+      "description": "标示江户歌舞伎剧场街猿若町市村座遗址的石碑。天保末期至明治时期，中村座、市村座和河原崎座在此并立。",
+      "address": "东京都台东区浅草6-18-13",
+      "opening_hours": null,
+      "area": "观音里"
+    },
+    "obake-jizo": {
+      "name": "妖怪地藏",
+      "description": "松吟寺内高约3米的地藏像，建于1721年。关于名称由来有多种传说，如昔日所戴的大斗笠会自行改变方向等。",
+      "address": "东京都台东区桥场2-5-3",
+      "opening_hours": null,
+      "area": "桥场"
+    },
+    "hanashizuka": {
+      "name": "落语冢",
+      "description": "位于本法寺，1941年为悼念战时被禁演的《明乌》等落语作品及历代前辈落语家而建。外墙上刻有历代落语家的名字。",
+      "address": "东京都台东区寿2-9-7",
+      "opening_hours": null,
+      "area": "寿"
+    },
+    "tozenji-jizo": {
+      "name": "东禅寺江户六地藏",
+      "description": "1710年为祈求奥州街道旅人平安而建于东禅寺的地藏像，是设于江户各街道入口等处的“江户六地藏”之一。",
+      "address": "东京都台东区东浅草2-12-13",
+      "opening_hours": null,
+      "area": "东浅草"
+    },
+    "myokizuka": {
+      "name": "妙龟冢",
+      "description": "与谣曲《隅田川》梅若传说中的妙龟尼有关的土冢。相传她寻找被人贩子拐走的儿子来到此地，并在此结庵。为东京都旧迹。",
+      "address": "东京都台东区桥场1-28-3",
+      "opening_hours": null,
+      "area": "桥场"
+    },
+    "katsu-kaishu-statue": {
+      "name": "胜海舟铜像",
+      "description": "立于墨田区政府旁的胜海舟铜像，他生于今墨田区。像高2.5米，连同基座5.5米，表现其壮年时期志在远赴美国的身姿。2003年建立。",
+      "address": "东京都墨田区吾妻桥1-23",
+      "opening_hours": null,
+      "area": "吾妻桥"
     }
   }
 }

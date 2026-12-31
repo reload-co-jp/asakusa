@@ -6423,6 +6423,412 @@
       "address": "From 2-7 Higashi-Asakusa to 7-11-12 Asakusa, Taito-ku, Tokyo",
       "opening_hours": null,
       "area": "Imado"
+    },
+    "hanagekijo": {
+      "name": "Asakusa Kagekijo",
+      "description": "A live venue and theater next to Asakusa Hanayashiki, hosting concerts, idol shows, plays and talk events.",
+      "address": "2-28-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "Varies by show",
+      "area": "Around Senso-ji"
+    },
+    "hulic-hall-asakusabashi": {
+      "name": "Asakusabashi Hulic Hall",
+      "description": "An event hall on the 2nd floor of the Hulic Asakusabashi Building. Together with the conference rooms on the 3rd floor, it hosts exhibitions, presentations and live events, 1 minute on foot from Asakusabashi Station's west exit.",
+      "address": "2F Hulic Asakusabashi Bldg., 1-22-16 Asakusabashi, Taito-ku, Tokyo",
+      "opening_hours": "Varies by event",
+      "area": "Asakusabashi"
+    },
+    "sanbo-taitokan": {
+      "name": "Tokyo Metropolitan Industrial Trade Center Taito-kan",
+      "description": "A metropolitan exhibition facility hosting trade shows, exhibitions and sales fairs. Its exhibition rooms are on the 4th to 7th floors, at the corner of the Nitenmon intersection.",
+      "address": "2-6-5 Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": "Varies by event",
+      "area": "Hanakawado"
+    },
+    "taito-lifelong-learning-center": {
+      "name": "Taito City Lifelong Learning Center",
+      "description": "A municipal complex housing the Central Library, the roughly 300-seat Millennium Hall and the Ikenami Shotaro Memorial Library. It reopened in November 2026 after renovation.",
+      "address": "3-25-16 Nishi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "taito-riverside-sports-center": {
+      "name": "Taito Riverside Sports Center",
+      "description": "A municipal sports complex along the Sumida River with a gymnasium, training room, athletics track, baseball fields, tennis courts and an outdoor pool.",
+      "address": "1-1-10 Imado, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Imado"
+    },
+    "asakusa-view-hotel": {
+      "name": "Asakusa View Hotel",
+      "description": "A high-rise hotel on Kokusai-dori. Its restaurants with a view, including the 26th-floor Sky Grill Buffet and a bar on the 28th floor, also hold seasonal fairs.",
+      "address": "3-17-1 Nishi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nishi-Asakusa"
+    },
+    "kaminari-5656": {
+      "name": "Kaminari 5656 Kaikan",
+      "description": "A facility where you can watch kaminari-okoshi, Asakusa's famous puffed-rice sweet, being made and try making it yourself. Tokiwa Hall on the 5th floor hosts shows and recitals.",
+      "address": "3-6-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "9:00–17:30 (closed Mondays)",
+      "area": "Kannon-ura"
+    },
+    "tokyo-cruise-asakusa": {
+      "name": "Tokyo Cruise Asakusa Pier",
+      "description": "A boarding pier for water buses on the Sumida River and Tokyo Bay. Boats run toward Hama-rikyu and Odaiba, and the fleet includes vessels designed by manga artist Leiji Matsumoto.",
+      "address": "1-1-1 Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": "10:00–17:30 (varies by day)",
+      "area": "Hanakawado"
+    },
+    "honjo-bosaikan": {
+      "name": "Honjo Life Safety Learning Center",
+      "description": "A hands-on center for learning disaster preparedness through simulated earthquakes, smoke, fires and storms. Instructors lead experience tours. Admission is free.",
+      "address": "4-6-6 Yokokawa, Sumida-ku, Tokyo",
+      "opening_hours": "9:00–17:00 (closed Wednesdays and 3rd Thursdays)",
+      "area": "Yokokawa"
+    },
+    "sushiya-dori": {
+      "name": "Sushiya-dori Street",
+      "description": "A covered shopping arcade linking Kaminarimon-dori with the Rokku district. Its name comes from the Meiji era, when 18 sushi restaurants lined the 100 m street.",
+      "address": "1-chome Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "Varies by store",
+      "area": "Asakusa Rokku"
+    },
+    "hanayashiki-dori": {
+      "name": "Hanayashiki-dori Street",
+      "description": "A street linking the Senso-ji grounds with the Rokku entertainment district. It bustled with sightseers from the late Taisho to early Showa eras, and costume shops and restaurants still line the atmospheric street.",
+      "address": "2-chome Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "Varies by store",
+      "area": "Around Senso-ji"
+    },
+    "satake-shotengai": {
+      "name": "Satake Shopping Street",
+      "description": "A covered arcade about 330 m long, said to be the second-oldest shopping street in Japan. It began in the early Meiji era, when sideshows, variety theaters and food stalls sprang up on the site of the Akita domain's residence.",
+      "address": "3-28-4 Taito, Taito-ku, Tokyo",
+      "opening_hours": "Varies by store",
+      "area": "Taito"
+    },
+    "hanakawado-shoe-street": {
+      "name": "Hanakawado Shoe Wholesale District",
+      "description": "A wholesale district along Edo-dori with more than 70 shops dealing in shoes, bags and other leather goods.",
+      "address": "2-4-15 Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": "Varies by store",
+      "area": "Hanakawado"
+    },
+    "asakusabashi-wholesale": {
+      "name": "Asakusabashi–Kuramae Wholesale District",
+      "description": "Toy and craft-material wholesalers line both sides of Edo-dori from Asakusabashi to Kasuga-dori, joined by shops selling beads, accessories and handicraft supplies. The area is also known for its doll wholesalers, a trade that began here in 1711.",
+      "address": "Asakusabashi and Kuramae area, Taito-ku, Tokyo",
+      "opening_hours": "Varies by store",
+      "area": "Asakusabashi"
+    },
+    "azumabashi": {
+      "name": "Azumabashi Bridge",
+      "description": "The Sumida River bridge closest to Senso-ji. The red arch bridge, 150 m long, was completed in 1931, and the railings beside the walkway carry a Kaminarimon motif.",
+      "address": "2-chome Kaminarimon, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "komagatabashi": {
+      "name": "Komagatabashi Bridge",
+      "description": "A blue arch bridge 150 m long, completed in 1927, carrying Asakusa-dori over the Sumida River. Its name is said to come from the nearby Komagatado Hall, among other sources.",
+      "address": "2-chome Kaminarimon, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Komagata"
+    },
+    "umayabashi": {
+      "name": "Umayabashi Bridge",
+      "description": "The bridge carrying Kasuga-dori over the Sumida River. Its name refers to the stables that kept horses for transporting rice at the shogunate's granaries, and stained glass with horse designs is set into its main pillars. The current bridge dates from 1929.",
+      "address": "2-chome Kuramae, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "kototoibashi": {
+      "name": "Kototoibashi Bridge",
+      "description": "A 240 m bridge completed in 1928. Its name is said to derive from the Kototoi ferry crossing and a poem by Ariwara no Narihira. The street lamps are gourd-shaped, and the railings feature morning glories.",
+      "address": "2-chome Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "sakurabashi": {
+      "name": "Sakurabashi Bridge",
+      "description": "A pedestrian-only bridge over the Sumida River linking Imado in Taito with Mukojima in Sumida. Built jointly by the two cities in 1985, it overlooks the cherry trees of Sumida Park on both banks.",
+      "address": "1-chome Imado, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Imado"
+    },
+    "shirahigebashi": {
+      "name": "Shirahigebashi Bridge",
+      "description": "A Sumida River bridge named after Shirahige Shrine on the east bank. Local residents funded the original wooden bridge in 1914, and the present 168 m arch bridge was completed in 1931.",
+      "address": "2-chome Hashiba, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hashiba"
+    },
+    "yanagibashi": {
+      "name": "Yanagibashi Bridge",
+      "description": "A bridge over the Kanda River. First built in 1698 to replace a ferry, the present bridge was completed in 1929 after the Great Kanto Earthquake.",
+      "address": "1-chome Yanagibashi, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Yanagibashi"
+    },
+    "sensoji-gojunoto": {
+      "name": "Senso-ji Five-Story Pagoda",
+      "description": "A vermilion pagoda about 53 m high, rebuilt in 1973. The top story holds relics of the Buddha received from Isurumuniya Temple in Sri Lanka.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "sensoji-chingodo": {
+      "name": "Chingodo Hall",
+      "description": "Founded in 1883 to honor tanuki raccoon dogs as guardian messengers. It is known for protection against fire and theft and for success in the arts, and ceramic tanuki stand in its grounds. The present hall dates from 1913.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "sensoji-awashimado": {
+      "name": "Awashimado Hall",
+      "description": "A hall for the protection of women, founded in the Genroku era by enshrining Awashima Myojin from Kada in Kii Province. The building served as the temporary main hall after the original burned down in the Tokyo air raids, and was moved to its present site in 1994.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "sensoji-zenizuka-jizo": {
+      "name": "Zenizuka Jizo Hall",
+      "description": "A hall visited by people praying for prosperous business. It houses six Jizo statues, beneath which Edo-period Kan'ei Tsuho coins are said to be buried.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "sensoji-bentenyama": {
+      "name": "Bentenyama and the Bell of Time",
+      "description": "A small hill southeast of Senso-ji's main hall. It has the Bentendo Hall, dedicated to a white-haired Benzaiten, and the Bell of Time, recast in 1692 by order of Tokugawa Tsunayoshi.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "denboin-garden": {
+      "name": "Denboin Garden",
+      "description": "A strolling garden of about 12,000 square meters at Denboin, the main residence of Senso-ji. It is said to have been designed by Kobori Enshu in the Kan'ei era (1624–44). Normally closed, it opens for occasional special viewings.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "Normally closed (occasional special openings)",
+      "area": "Around Senso-ji"
+    },
+    "chokokuji": {
+      "name": "Chokokuji",
+      "description": "Known as the Temple of the Rooster. On the days of the Rooster in November its principal image, Otori-sama (Washi Myoken Daibosatsu), is shown to the public, and the temple bustles with the Asakusa Tori-no-Ichi fair together with neighboring Otori Shrine.",
+      "address": "3-19-6 Senzoku, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Senzoku"
+    },
+    "kayadera": {
+      "name": "Kayadera",
+      "description": "A Jodo-sect temple founded in 1599, with Amida Nyorai as its principal image. Kayanoki Kaikan in its grounds is used for exhibitions and recitals.",
+      "address": "3-22-9 Kuramae, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "chomeiji": {
+      "name": "Chomeiji",
+      "description": "A Tendai temple said to date from around 1615. Its name, meaning long life, was reportedly granted by Tokugawa Iemitsu after his stomach pain was cured by medicine taken with water from its well. The grounds have a Matsuo Basho haiku monument, and it is a stop on the Sumida River Seven Lucky Gods pilgrimage.",
+      "address": "5-4-4 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "kofukuji-mukojima": {
+      "name": "Kofukuji (Mukojima)",
+      "description": "An Obaku Zen temple with Chinese-style architecture in its gate and main hall roof. It is known for the Jijibaba-son statues believed to relieve coughs, and Katsu Kaishu is said to have trained here in his youth. It is a stop on the Sumida River Seven Lucky Gods pilgrimage.",
+      "address": "5-3-2 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "nose-myokendo": {
+      "name": "Nose Myokendo",
+      "description": "A hall established in 1774 with a branch image of Myoken Bodhisattva brought from Nose in present-day Osaka. Edo residents revered it for good fortune and protection from misfortune. It has ties to Katsu Kaishu, and a bust of him in later life stands here.",
+      "address": "4-6-14 Honjo, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Honjo"
+    },
+    "asakusa-fuji-sengen-jinja": {
+      "name": "Asakusa Fuji Sengen Shrine",
+      "description": "A shrine thought to have been founded in the Genroku era for people unable to make the pilgrimage to Mount Fuji. Its annual festival is held on July 1, and plant markets take place on the last weekends of May and June.",
+      "address": "5-3-2 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kannon-ura"
+    },
+    "yoshiwara-benzaiten": {
+      "name": "Yoshiwara Benzaiten",
+      "description": "A Benzaiten sanctuary on the site of the former Yoshiwara pleasure quarter, merged into Yoshiwara Shrine in 1935. The Yoshiwara Kannon statue commemorates those who died in the pond while fleeing the Great Kanto Earthquake, and a monument recalls the old quarter.",
+      "address": "3-22 Senzoku, Taito-ku, Tokyo",
+      "opening_hours": "9:00–16:00 (Jan 1 0:00–18:00, Jan 2–7 9:00–17:00)",
+      "area": "Senzoku"
+    },
+    "ishihama-jinja": {
+      "name": "Ishihama Shrine",
+      "description": "A shrine on the west bank of the Sumida River, said to have been founded in 724. It appears in the Edo Meisho Zue guidebook and was fondly known as Shinmei-san. It enshrines Jurojin, one of the Seven Lucky Gods of Asakusa.",
+      "address": "3-28-58 Minami-Senju, Arakawa-ku, Tokyo",
+      "opening_hours": "9:00–16:00 (reception)",
+      "area": "Minami-Senju"
+    },
+    "akiba-jinja": {
+      "name": "Akiba Shrine (Mukojima)",
+      "description": "A shrine said to have been founded in 1289. In the Edo period it was revered by feudal lords and the ladies of Edo Castle as a protector against fire. A fire-prevention festival is held on November 18, and it is also known for autumn leaves.",
+      "address": "4-9-13 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "tobiki-inari": {
+      "name": "Tobiki Inari Shrine",
+      "description": "A shrine with a legend that a ginkgo branch blown here by a storm took root and grew into a towering tree. The great ginkgo, estimated at 500 to 600 years old, is said to be the oldest tree of its kind in the ward.",
+      "address": "2-39-6 Oshiage, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Oshiage"
+    },
+    "kiwaya-ukulele-museum": {
+      "name": "Kiwaya Ukulele Museum",
+      "description": "A museum founded in 2004 to preserve and pass on ukulele culture, with instruments ranging from historic models to rarities. Admission is free; reservations required.",
+      "address": "Kiwaya, 1-3-3 Matsugaya, Taito-ku, Tokyo",
+      "opening_hours": "Tue–Thu 11:30–16:30, Sun 12:30–17:30 (closed public holidays; reservation required)",
+      "area": "Matsugaya"
+    },
+    "fukuromono-museum": {
+      "name": "Fukuromono Museum (Princess Gallery)",
+      "description": "Holds about 3,000 bags and pouches from some 50 countries, with around 300 on permanent display, including Edo-period tobacco pouches and inro cases. Admission is free; reserve by the day before.",
+      "address": "2-4-1 Asakusabashi, Taito-ku, Tokyo",
+      "opening_hours": "10:00–16:00 (closed weekends, public holidays, New Year and Obon; reservation required)",
+      "area": "Asakusabashi"
+    },
+    "leather-footwear-gallery": {
+      "name": "Leather and Footwear Gallery",
+      "description": "An exhibition room at the Taito branch of the Tokyo Metropolitan Leather Technology Center. It displays historic footwear from around the world, shoes and tools, and visitors can touch unusual leathers. Admission is free.",
+      "address": "3F, 1-14-16 Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": "9:00–17:00 (closed 12:00–13:00, weekends, public holidays and New Year period)",
+      "area": "Hanakawado"
+    },
+    "kimekomi-doll-museum": {
+      "name": "Edo Kimekomi Doll Museum (Tsukada Workshop)",
+      "description": "A museum of Edo kimekomi dolls, a designated traditional craft. About 50 items are on display, including hina dolls from the Meiji era to today, prototypes and tools, and doll-making workshops are available by reservation.",
+      "address": "2-11-7 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": "10:00–17:00 (closed Sundays, public holidays and Dec 15–Mar 15)",
+      "area": "Mukojima"
+    },
+    "urushi-museum": {
+      "name": "Urushi Lacquer Museum (Ataka Lacquer Workshop)",
+      "description": "A museum attached to a workshop, showing lacquerware from the Edo period to today along with tools, materials, production steps and photographs of restoration work. Reservation required.",
+      "address": "3-38-10 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": "10:00–16:00 (closed Sundays and public holidays; reservation required)",
+      "area": "Mukojima"
+    },
+    "hanakawado-park": {
+      "name": "Hanakawado Park",
+      "description": "A municipal park near Asakusa Station that hosts flea markets and regional product fairs. A monument marks the former Ubagaike pond, known for the legend of a murderous old woman.",
+      "address": "2-4-15 Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "old-yasuda-garden": {
+      "name": "Former Yasuda Garden",
+      "description": "A strolling garden said to have been built in the Genroku era by the Honjo family, lords of Kasama. It once drew tidal water from the Sumida River, and pumps now recreate the rise and fall of the tide.",
+      "address": "1-12-1 Yokoami, Sumida-ku, Tokyo",
+      "opening_hours": "Apr–Sep 9:00–19:30, Oct–Mar 9:00–18:00 (closed New Year period)",
+      "area": "Ryogoku"
+    },
+    "yokoamicho-park": {
+      "name": "Yokoamicho Park",
+      "description": "A metropolitan park opened in 1930. It contains the Tokyo Memorial Hall, dedicated to victims of the Great Kanto Earthquake and the Tokyo air raids, and the Great Kanto Earthquake Memorial Museum.",
+      "address": "2-3-25 Yokoami, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Ryogoku"
+    },
+    "oyokogawa-shinsui-park": {
+      "name": "Oyokogawa Shinsui Park",
+      "description": "A waterside park for strolling. Reliefs based on the Seven Wonders of Honjo, a set of local legends, line one of its paths.",
+      "address": "4-chome Honjo, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Honjo"
+    },
+    "ikenami-birthplace": {
+      "name": "Ikenami Shotaro Birthplace Monument",
+      "description": "A monument marking the birthplace of Ikenami Shotaro, the novelist known for Onihei Hankacho. It was erected in 2007 in the park at Matsuchiyama Shoden.",
+      "address": "7-4-9 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa"
+    },
+    "hiraga-gennai-grave": {
+      "name": "Grave of Hiraga Gennai",
+      "description": "The grave of Hiraga Gennai, the mid-Edo naturalist and inventor known for his elekiter static-electricity generator and thermometer. It stands in a residential area of Hashiba and is a National Historic Site.",
+      "address": "2-22-2 Hashiba, Taito-ku, Tokyo",
+      "opening_hours": "Open only when unlocked",
+      "area": "Hashiba"
+    },
+    "asakusa-mitsuke-ato": {
+      "name": "Asakusa Mitsuke Site Monument",
+      "description": "A monument marking the site of Asakusa Mitsuke, one of the guard gates set up in 1636 to protect Edo Castle. It stands at the foot of Asakusabashi Bridge on the Kanda River.",
+      "address": "Near 1-1-15 Asakusabashi, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusabashi"
+    },
+    "asakusa-okura-ato": {
+      "name": "Asakusa Okura Site Monument",
+      "description": "A monument marking the site of the shogunate's rice granaries, which stored tax rice from its domains across Japan and gave Kuramae its name. It was erected in 1956.",
+      "address": "2-1 Kuramae, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "senryu-birthplace": {
+      "name": "Birthplace of Senryu Monument",
+      "description": "A monument honoring Karai Senryu, who lived here, held his first verse contests, and gave his name to senryu poetry. It was erected in 2007 for the genre's 250th anniversary.",
+      "address": "4-37-8 Kuramae, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "hato-poppo-monument": {
+      "name": "Hato Poppo Song Monument",
+      "description": "A monument to the children's song Hato Poppo. Lyricist Higashi Kume wrote the words after seeing children playing with pigeons at Senso-ji, and Taki Rentaro composed the music. Erected in 1962.",
+      "address": "Senso-ji grounds, 2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "saruwakacho-ichimuraza": {
+      "name": "Ichimura-za Theater Site Monument",
+      "description": "A monument marking the site of the Ichimura-za in Saruwakacho, Edo's kabuki theater district. From the late Tempo era into the Meiji era, the Nakamura-za, Ichimura-za and Kawarasaki-za stood here.",
+      "address": "6-18-13 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kannon-ura"
+    },
+    "obake-jizo": {
+      "name": "Obake Jizo (Ghost Jizo)",
+      "description": "A Jizo statue about 3 m tall at Shoginji, erected in 1721. Several stories explain its name, including one that the large hat it once wore changed direction by itself.",
+      "address": "2-5-3 Hashiba, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hashiba"
+    },
+    "hanashizuka": {
+      "name": "Hanashizuka (Rakugo Mound)",
+      "description": "A mound at Honpoji temple, built in 1941 to mourn rakugo stories banned during the war, such as Akegarasu, and past storytellers. The names of generations of rakugo performers are carved into the outer wall.",
+      "address": "2-9-7 Kotobuki, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kotobuki"
+    },
+    "tozenji-jizo": {
+      "name": "Tozenji Edo Roku Jizo",
+      "description": "A Jizo statue erected at Tozenji in 1710 to pray for the safety of travelers on the Oshu Kaido. It is one of the Six Jizo of Edo, placed along the main roads out of the city.",
+      "address": "2-12-13 Higashi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Higashi-Asakusa"
+    },
+    "myokizuka": {
+      "name": "Myokizuka Mound",
+      "description": "A mound linked to the nun Myoki of the Umewaka legend, told in the Noh play Sumidagawa. The mother is said to have settled here after searching for her son, who had been abducted by a slave trader. It is a Tokyo Metropolitan historic place.",
+      "address": "1-28-3 Hashiba, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hashiba"
+    },
+    "katsu-kaishu-statue": {
+      "name": "Statue of Katsu Kaishu",
+      "description": "A bronze statue of Katsu Kaishu, born in what is now Sumida, beside the Sumida City Office. The figure is 2.5 m tall, or 5.5 m with its base, and shows him in his prime setting his sights on America. Erected in 2003.",
+      "address": "1-23 Azumabashi, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Azumabashi"
     }
   }
 }
