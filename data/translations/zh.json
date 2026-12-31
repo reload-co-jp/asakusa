@@ -6829,6 +6829,97 @@
       "address": "东京都墨田区吾妻桥1-23",
       "opening_hours": null,
       "area": "吾妻桥"
+    },
+    "engawa-asakusa": {
+      "name": "ENGAWA ASAKUSA",
+      "description": "集日本各地工艺品与食品的精选商店和咖啡酒吧于一体的复合型商店，也会举办地方特产展、咖啡活动等限时企划。",
+      "address": "东京都台东区浅草2-1-16 藤田大厦1楼",
+      "opening_hours": "10:00〜19:30（最后点单19:00），周三休息",
+      "area": "浅草寺周边"
+    },
+    "daikokuyu-oshiage": {
+      "name": "押上温泉 大黑汤",
+      "description": "设有可眺望东京晴空塔的露天浴池的钱汤。从下午营业至次日上午10点，药浴每日更换。距押上站步行6分钟。",
+      "address": "东京都墨田区横川3-12-14",
+      "opening_hours": "平日15:00〜次日10:00，周六14:00〜次日10:00，周日及节假日13:00〜次日10:00，周二休息（遇节假日则顺延至次日）",
+      "area": "横川"
+    },
+    "connect-sumida-machidokoro": {
+      "name": "Connect Sumida［街处］",
+      "description": "由墨田区观光协会经营，汇集墨田区制造名品的商店。位于东京水街东区，也会举办区内企业的快闪店。",
+      "address": "东京都墨田区向岛1-23-9 东京水街 东区E03",
+      "opening_hours": "10:30〜18:00，周二休息",
+      "area": "向岛"
+    },
+    "nishisando-shotengai": {
+      "name": "浅草西参道商店街",
+      "description": "位于浅草寺西侧的商店街，与相邻的奥山参拜街一同成为与动画作品联动的“POP UP STREET”活动会场。",
+      "address": "东京都台东区浅草2-7",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "shin-nakamise": {
+      "name": "新仲见世商店街",
+      "description": "与仲见世交叉、东西延伸的浅草最大拱廊商店街。餐饮店、土特产店和服装店林立，还会举办以酸浆果、羽子板为主题的季节活动。",
+      "address": "东京都台东区浅草1丁目",
+      "opening_hours": null,
+      "area": "仲见世"
+    },
+    "hoppy-dori": {
+      "name": "Hoppy通",
+      "description": "浅草寺西侧南北走向的“公园本通”的俗称。两侧大众酒馆林立，白天就能在店前的露天座位享用炖牛筋和Hoppy。",
+      "address": "东京都台东区浅草1・2丁目",
+      "opening_hours": null,
+      "area": "Hoppy通"
+    },
+    "hatsune-koji": {
+      "name": "初音小路",
+      "description": "位于浅草西参道商店街与花屋敷通之间的饮食街。紫藤架覆盖的短巷里，小店林立，不少居酒屋白天就开始营业。",
+      "address": "东京都台东区浅草2-7",
+      "opening_hours": null,
+      "area": "浅草寺周边"
+    },
+    "hisago-dori": {
+      "name": "浅草瓢通商店街",
+      "description": "从浅草六区延伸至言问通、南北约180米的拱廊商店街，汇集老字号、专门店等约50家店铺。街名源自昔日附近的“瓢箪池”。",
+      "address": "东京都台东区浅草2丁目",
+      "opening_hours": null,
+      "area": "瓢通"
+    },
+    "asakusa-yokocho": {
+      "name": "浅草横町",
+      "description": "位于东京乐天地浅草大厦4楼、以祭典与美食为主题的室内横町。汇集7家餐饮店和和服租赁店，并举办阿波舞、盆舞等演出。",
+      "address": "东京都台东区浅草2-6-7 东京乐天地浅草大厦4楼",
+      "opening_hours": null,
+      "area": "浅草六区"
+    },
+    "nitenmon-pier": {
+      "name": "浅草二天门码头（东京水边线）",
+      "description": "隅田川水上巴士“东京水边线”的码头，有开往两国和台场海滨公园的航班。距浅草站步行8分钟。",
+      "address": "东京都台东区花川户2-1前",
+      "opening_hours": null,
+      "area": "花川户"
+    },
+    "kaika-tokyo": {
+      "name": "KAIKA 东京 by THE SHARE HOTELS",
+      "description": "由旧仓库大楼改造、融合艺术品库房与酒店的设施。画廊的作品库房对外展示，1楼GALLERY ROOM・A的展览非住客也可参观。",
+      "address": "东京都墨田区本所2-16-5",
+      "opening_hours": null,
+      "area": "本所"
+    },
+    "tamahime-inari": {
+      "name": "玉姬稻荷神社",
+      "description": "位于台东区清川的稻荷神社。每年春秋两季举办感恩鞋子的“鞋之惠祭市”。",
+      "address": "东京都台东区清川2-13-20",
+      "opening_hours": null,
+      "area": "清川"
+    },
+    "rokku-broadway": {
+      "name": "浅草六区百老汇",
+      "description": "浅草演艺厅等林立的浅草六区中心街道。街上也会举办“桐生八木节祭”、街头职业摔角等活动。",
+      "address": "东京都台东区浅草1・2丁目",
+      "opening_hours": null,
+      "area": "浅草六区"
     }
   }
 }

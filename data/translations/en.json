@@ -6829,6 +6829,97 @@
       "address": "1-23 Azumabashi, Sumida-ku, Tokyo",
       "opening_hours": null,
       "area": "Azumabashi"
+    },
+    "engawa-asakusa": {
+      "name": "ENGAWA ASAKUSA",
+      "description": "A multi-purpose store combining a select shop of crafts and foods from across Japan with a café and bar. It also hosts limited-time events such as regional showcases and coffee fairs.",
+      "address": "Fujita Bldg. 1F, 2-1-16 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "10:00–19:30 (L.O. 19:00), closed Wednesdays",
+      "area": "Around Senso-ji"
+    },
+    "daikokuyu-oshiage": {
+      "name": "Oshiage Onsen Daikokuyu",
+      "description": "A public bathhouse with an open-air bath overlooking Tokyo Skytree. It stays open from the afternoon until 10:00 the next morning and offers a changing menu of medicinal baths. 6 minutes on foot from Oshiage Station.",
+      "address": "3-12-14 Yokokawa, Sumida-ku, Tokyo",
+      "opening_hours": "Weekdays 15:00–10:00 next day, Sat 14:00–10:00, Sun & holidays 13:00–10:00; closed Tuesdays (following day if Tuesday is a holiday)",
+      "area": "Yokokawa"
+    },
+    "connect-sumida-machidokoro": {
+      "name": "Connect Sumida [Machidokoro]",
+      "description": "A shop run by the Sumida City Tourism Association with a wide selection of products made in Sumida. Located in the East Zone of Tokyo Mizumachi, it also hosts pop-up shops by local makers.",
+      "address": "Tokyo Mizumachi East Zone E03, 1-23-9 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": "10:30–18:00, closed Tuesdays",
+      "area": "Mukojima"
+    },
+    "nishisando-shotengai": {
+      "name": "Asakusa Nishi-sando Shopping Street",
+      "description": "A shopping street on the west side of Senso-ji. Together with neighboring Okuyama Omairi-machi, it hosts the “POP UP STREET” anime collaboration events.",
+      "address": "2-7 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "shin-nakamise": {
+      "name": "Shin-Nakamise Shopping Street",
+      "description": "Asakusa’s largest covered shopping arcade, running east–west across Nakamise. It is lined with restaurants, souvenir shops and clothing stores, and hosts seasonal events themed on hozuki lantern plants and hagoita paddles.",
+      "address": "1-chome Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Nakamise"
+    },
+    "hoppy-dori": {
+      "name": "Hoppy Street",
+      "description": "The nickname of Koen Hon-dori, a north–south street west of Senso-ji. Casual pubs line both sides, serving beef tendon stew and Hoppy at outdoor tables from midday.",
+      "address": "1-chome and 2-chome Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hoppy-dori"
+    },
+    "hatsune-koji": {
+      "name": "Hatsune Koji Alley",
+      "description": "A dining alley between Nishi-sando Shopping Street and Hanayashiki-dori. Small izakaya, many open from midday, line the short lane beneath a wisteria trellis.",
+      "address": "2-7 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "hisago-dori": {
+      "name": "Asakusa Hisago-dori Shopping Street",
+      "description": "A covered arcade stretching about 180 m north from Asakusa Rokku to Kototoi-dori, with around 50 long-established and specialty shops. It is named after the gourd-shaped Hyotan Pond that once lay nearby.",
+      "address": "2-chome Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hisago-dori"
+    },
+    "asakusa-yokocho": {
+      "name": "Asakusa Yokocho",
+      "description": "An indoor food alley themed on festivals and food, on the 4th floor of the Tokyo Rakutenchi Asakusa Building. It brings together seven eateries and a kimono rental shop, with performances such as Awa Odori and Bon dancing.",
+      "address": "Tokyo Rakutenchi Asakusa Bldg. 4F, 2-6-7 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa Rokku"
+    },
+    "nitenmon-pier": {
+      "name": "Asakusa Nitenmon Pier (Tokyo Mizube Line)",
+      "description": "A pier for the Tokyo Mizube Line water buses on the Sumida River, with services to Ryogoku and Odaiba Seaside Park. 8 minutes on foot from Asakusa Station.",
+      "address": "Riverside at 2-1 Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "kaika-tokyo": {
+      "name": "KAIKA TOKYO by THE SHARE HOTELS",
+      "description": "A hotel combined with art storage in a converted warehouse. Galleries’ storage spaces are open to view, and exhibitions at GALLERY ROOM・A on the 1st floor welcome non-guests.",
+      "address": "2-16-5 Honjo, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Honjo"
+    },
+    "tamahime-inari": {
+      "name": "Tamahime Inari Shrine",
+      "description": "An Inari shrine in Kiyokawa, Taito. The Kutsu no Megumi Matsuri-ichi, a fair giving thanks for shoes, is held here twice a year in spring and autumn.",
+      "address": "2-13-20 Kiyokawa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kiyokawa"
+    },
+    "rokku-broadway": {
+      "name": "Asakusa Rokku Broadway",
+      "description": "The main street of the Asakusa Rokku district, home to Asakusa Engei Hall and other venues. The street itself also hosts events such as the Kiryu Yagibushi Festival and street pro-wrestling.",
+      "address": "1-chome and 2-chome Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa Rokku"
     }
   }
 }

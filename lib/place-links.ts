@@ -10,7 +10,7 @@ const AMBIGUOUS_IDS = ["azumabashi", "yanagibashi"]
 
 // 直後に続くと別の施設・駅・路線などを指す語
 const OTHER_PLACE_SUFFIX =
-  /^[®\s]*(タウン|ライン|駅|城|街|站|线|アネックス|そよ|和风|微风|码头|售票|商店会|Annex|Town|Station|Line|Soyokaze|Eastyard|Rokku)/i
+  /^[®\s]*(タウン|ライン|駅|城|街|站|线|アネックス|そよ|和风|微风|码头|售票|商店会|Annex|Main Store|Town|Station|Line|Soyokaze|Eastyard|Rokku)/i
 
 // 直前に続くと別の施設を指す語(新仲見世商店街、花畑の大鷲神社など)
 const OTHER_PLACE_PREFIX = /(新|大|本所|Hanahata )$/

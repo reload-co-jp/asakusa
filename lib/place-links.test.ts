@@ -25,7 +25,7 @@ describe("linkPlaces", () => {
     for (const text of [
       "東京スカイツリータウンで",
       "東京スカイツリー駅",
-      "新仲見世商店街で",
+      "新仲見世商店会で",
       "浅草ビューホテル アネックス 六区",
       "台東区雷門2丁目",
       "本所吾妻橋駅",
@@ -35,11 +35,17 @@ describe("linkPlaces", () => {
     expect(linkPlaces("<p>位于东京晴空塔城的店</p>", "zh")).not.toContain("<a")
     expect(linkPlaces("<p>酒店浅草二天门</p>", "zh")).not.toContain("<a")
     expect(linkPlaces("<p>Tokyo Skytree Town</p>", "en")).not.toContain("<a")
+    expect(
+      linkPlaces("<p>Jugemu Asakusa Hoppy Street Main Store</p>", "en")
+    ).not.toContain("<a")
   })
 
   it("長い名称を優先する", () => {
     expect(linkPlaces("<p>隅田公園そよ風ひろばで</p>", "ja")).toContain(
       "/place/sumida-park-soyokaze/"
+    )
+    expect(linkPlaces("<p>新仲見世商店街で</p>", "ja")).toContain(
+      "/place/shin-nakamise/"
     )
   })
 
