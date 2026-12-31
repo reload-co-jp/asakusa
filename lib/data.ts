@@ -169,6 +169,26 @@ export const getContent = (id: number): Content | undefined =>
 export const getSource = (id: string): Source | undefined =>
   sources.find((source) => source.id === id)
 
+// トップページに載せる主要スポット(定番の観光地と、記事の多い会場)。残りは/place/で見せる
+export const FEATURED_PLACE_IDS = [
+  "sensoji",
+  "kaminarimon",
+  "nakamise",
+  "asakusajinja",
+  "hanayashiki",
+  "tokyo-skytree",
+  "kappabashi",
+  "koukaidou",
+  "engei-hall",
+  "toyokan",
+  "rox",
+  "matsuya-asakusa",
+]
+
+export const featuredPlaces = FEATURED_PLACE_IDS.map(getPlace).filter(
+  (place) => place !== undefined
+)
+
 const sortByLatest = (items: Content[]): Content[] =>
   [...items].sort((a, b) => b.published_at.localeCompare(a.published_at))
 

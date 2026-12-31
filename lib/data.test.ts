@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest"
 import {
   contents,
+  FEATURED_PLACE_IDS,
   getAlternativeEvents,
   getArchiveMonths,
   ARCHIVE_MIN_EVENTS,
@@ -23,6 +24,10 @@ describe("data", () => {
   it("places / contents が読み込まれる", () => {
     expect(places.length).toBeGreaterThan(0)
     expect(contents.length).toBeGreaterThan(0)
+  })
+
+  it("トップページの主要スポットはすべて存在する", () => {
+    for (const id of FEATURED_PLACE_IDS) expect(getPlace(id), id).toBeDefined()
   })
 
   it("getThemeEvents はタグ付きの終了していないイベントのみ返す", () => {
