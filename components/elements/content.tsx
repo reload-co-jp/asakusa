@@ -99,7 +99,7 @@ export const Media: FC<{
 }> = ({ content: original, locale, sizes, className, priority, children }) => {
   const { content, place } = localized(original, locale)
   const image = content.image_url ?? place?.image_url
-  const small = image !== undefined && imageWidth(image) < 400
+  const small = !!image && imageWidth(image) < 400
   return (
     <div
       className={`media${small ? " media--small" : ""}${className ? ` ${className}` : ""}`}

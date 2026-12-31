@@ -6094,6 +6094,335 @@
       "address": "2-19-9 Asakusa, Taito-ku, Tokyo",
       "opening_hours": null,
       "area": "Around Senso-ji"
+    },
+    "kaminarimon": {
+      "name": "Kaminarimon Gate",
+      "description": "The main outer gate of Senso-ji. Its giant red lantern, 3.9 m tall and weighing about 700 kg, is the symbol of Asakusa, flanked by statues of the wind and thunder gods. The current gate was rebuilt in 1960 with a donation from Konosuke Matsushita.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kaminarimon"
+    },
+    "hozomon": {
+      "name": "Hozomon Gate",
+      "description": "A two-story vermilion gate in front of Senso-ji's main hall. Nio guardian statues stand on either side, and giant straw sandals weighing about 500 kg hang on the back. The current gate was rebuilt in 1964.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "nitenmon": {
+      "name": "Nitenmon Gate",
+      "description": "One of the gates of Senso-ji, formerly called Zuijinmon. It was renamed after the Meiji-era separation of Shinto and Buddhism, and now houses statues of Jikokuten and Zochoten from the mausoleum of Tokugawa Ietsuna at Kan'ei-ji in Ueno.",
+      "address": "2-3-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "denboin-dori": {
+      "name": "Denboin-dori Street",
+      "description": "A street linking Nakamise-dori with the Rokku entertainment district. Renovated shopfronts and matching signboards recreate the atmosphere of an Edo-period town.",
+      "address": "2-3-7 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Around Senso-ji"
+    },
+    "star-hiroba": {
+      "name": "Star Plaza (Star no Hiroba)",
+      "description": "A plaza in front of the main entrance of Asakusa Public Hall. It displays plates with life-size handprints and autographs of more than 300 actors, rakugo storytellers, singers and other entertainers connected with Asakusa.",
+      "address": "1-38-6 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Asakusa Rokku"
+    },
+    "kappabashi": {
+      "name": "Kappabashi Kitchenware Street",
+      "description": "A shopping street about 800 m long with around 170 shops specializing in everything food-related, from cookware and tableware to replica food. Most shops also sell to the public, and the Kappabashi Tool Festival is held every October.",
+      "address": "3-18-2 Matsugaya, Taito-ku, Tokyo",
+      "opening_hours": "Varies by store",
+      "area": "Matsugaya"
+    },
+    "okazu-yokocho": {
+      "name": "Okazu Yokocho",
+      "description": "The nickname of a traditional shopping street on Torigoe Hon-dori. Shops selling everyday foods line the roughly 230 m street.",
+      "address": "1-chome Torigoe, Taito-ku, Tokyo",
+      "opening_hours": "Varies by store",
+      "area": "Torigoe"
+    },
+    "mikaeri-yanagi": {
+      "name": "Mikaeri Yanagi (Looking-Back Willow)",
+      "description": "A landmark of the former Yoshiwara pleasure quarter. It is named after the visitors who looked back with regret near this willow on their way home. The tree was moved to its present site and has been replanted over several generations.",
+      "address": "4-10-8 Senzoku, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Senzoku"
+    },
+    "sumida-river-walk": {
+      "name": "Sumida River Walk",
+      "description": "A footbridge about 160 m long attached to the Tobu Skytree Line's Sumida River railway bridge. It is the shortest walking route between Asakusa and Tokyo Skytree, with close-up views of passing trains and glass floor panels overlooking the river.",
+      "address": "1-chome Hanakawado, Taito-ku, Tokyo",
+      "opening_hours": "7:00–22:00",
+      "area": "Hanakawado"
+    },
+    "matsuchiyama-shoden": {
+      "name": "Matsuchiyama Shoden",
+      "description": "Officially named Honryu-in. Its lucky symbols are the money pouch for prosperous business and the daikon radish for health and marital harmony, and visitors offer daikon here. It enshrines Bishamonten, one of the Seven Lucky Gods of Asakusa.",
+      "address": "7-4-1 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "6:00–16:30 (temple office 8:30–16:30)",
+      "area": "Asakusa"
+    },
+    "higashi-honganji": {
+      "name": "Higashi Honganji (Asakusa)",
+      "description": "The head temple of the Higashi Honganji school of Jodo Shinshu Buddhism. Founded in Kanda in 1591, it moved to Asakusa after the Great Fire of Meireki in 1657. It appears in Hokusai's Thirty-Six Views of Mount Fuji.",
+      "address": "1-5-5 Nishi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "7:00–15:30",
+      "area": "Nishi-Asakusa"
+    },
+    "komagatado": {
+      "name": "Komagatado Hall",
+      "description": "A hall beside Komagata Bridge on the Sumida River, regarded as the birthplace of Senso-ji. It enshrines Bato Kannon, and the principal image is shown on the 19th of every month. The current hall was rebuilt in 2003.",
+      "address": "2-2-3 Kaminarimon, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Komagata"
+    },
+    "sogenji": {
+      "name": "Sogenji (Kappa Temple)",
+      "description": "A temple popularly known as Kappa-dera. Legend says that kappa water spirits helped Kihachi, an Edo-period raincoat merchant, with the drainage works he funded out of his own pocket.",
+      "address": "3-7-2 Matsugaya, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Matsugaya"
+    },
+    "tobi-fudo": {
+      "name": "Tobi Fudoson",
+      "description": "Officially named Shoboin and said to have been founded in 1530. Long revered as a protector of travelers and a deity who makes misfortune fly away, it is also known for prayers for aviation safety.",
+      "address": "3-11-11 Ryusen, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Ryusen"
+    },
+    "hashiba-fudoson": {
+      "name": "Hashiba Fudoson",
+      "description": "A Tendai temple, Fudoin, said to have been founded in 760. Its main hall dates from 1845 and a giant ginkgo about 700 years old stands in the grounds. Known as the Fudo that protects against fire, it enshrines Hotei, one of the Seven Lucky Gods of Asakusa.",
+      "address": "2-14-19 Hashiba, Taito-ku, Tokyo",
+      "opening_hours": "Goshuin seals 9:00–16:00",
+      "area": "Hashiba"
+    },
+    "imado-jinja": {
+      "name": "Imado Shrine",
+      "description": "A shrine said to have been founded in 1063. Regarded as the birthplace of Imado pottery and the maneki-neko beckoning cat, it is popular for matchmaking. A monument marks the place where Okita Soji is said to have died, and the shrine honors Fukurokuju, one of the Seven Lucky Gods of Asakusa.",
+      "address": "1-5-22 Imado, Taito-ku, Tokyo",
+      "opening_hours": "Shrine office 9:00–16:00",
+      "area": "Imado"
+    },
+    "otori-jinja": {
+      "name": "Otori Shrine",
+      "description": "A shrine famous for the Tori-no-Ichi fair in November, when crowds come to buy lucky decorated rakes. The Nade-Okame mask, said to grant different blessings depending on where you stroke it, is also popular. It enshrines Jurojin, one of the Seven Lucky Gods of Asakusa.",
+      "address": "3-18-7 Senzoku, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Senzoku"
+    },
+    "yoshiwara-jinja": {
+      "name": "Yoshiwara Shrine",
+      "description": "A shrine connected with the former Yoshiwara pleasure quarter. It is known for blessings for business and skill in the arts, and its weeping cherry, Aizome-zakura, blooms in spring. It enshrines Benzaiten, one of the Seven Lucky Gods of Asakusa.",
+      "address": "3-20-2 Senzoku, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Senzoku"
+    },
+    "yasaki-inari": {
+      "name": "Yasaki Inari Shrine",
+      "description": "Founded as the guardian of the Sanjusangendo hall that Tokugawa Iemitsu built in Asakusa in 1642. The coffered ceiling of the worship hall holds 100 paintings depicting the history of horsemanship in Japan. It enshrines Fukurokuju, one of the Seven Lucky Gods of Asakusa.",
+      "address": "2-14-1 Matsugaya, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Matsugaya"
+    },
+    "torigoe-jinja": {
+      "name": "Torigoe Shrine",
+      "description": "A shrine said to date from 651, when Yamato Takeru was enshrined here. At the Torigoe Festival in early June, one of the largest mikoshi in Tokyo is carried through the neighborhood, with a lantern-lit return procession at night.",
+      "address": "2-4-1 Torigoe, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Torigoe"
+    },
+    "kuramae-jinja": {
+      "name": "Kuramae Shrine",
+      "description": "Founded in 1693 by Tokugawa Tsunayoshi as a branch of Iwashimizu Hachimangu in Kyoto. It hosted sumo tournaments in the Edo period and is linked with the rakugo story Moto-inu. In spring, early cherry blossoms and mimosa can be enjoyed together.",
+      "address": "3-14-11 Kuramae, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Kuramae"
+    },
+    "shitaya-jinja": {
+      "name": "Shitaya Shrine",
+      "description": "Said to have been founded in 730, it is known as the oldest Inari shrine in Tokyo. Highlights include a dragon ceiling painting by Yokoyama Taikan and a monument marking the birthplace of yose variety theater. The Shitaya Shrine Grand Festival is held in May.",
+      "address": "3-29-8 Higashi-Ueno, Taito-ku, Tokyo",
+      "opening_hours": "Shrine office 9:00–16:00",
+      "area": "Higashi-Ueno"
+    },
+    "ushijima-jinja": {
+      "name": "Ushijima Shrine",
+      "description": "The guardian shrine of the Honjo area, said to date from the Jogan era (859–879). It is known for the nade-ushi, an ox statue believed to heal the part of your body that matches the part you stroke, as well as a rare three-part torii gate and guardian oxen.",
+      "address": "1-4-5 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "mimeguri-jinja": {
+      "name": "Mimeguri Shrine",
+      "description": "Its name comes from a tale of a white fox that circled a sacred statue three times. Highlights include a monument to Takarai Kikaku's rain-prayer haiku, a three-pillar torii and a Mitsukoshi lion statue. It is one of the stops on the Sumida River Seven Lucky Gods pilgrimage.",
+      "address": "2-5-17 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "takagi-jinja": {
+      "name": "Takagi Shrine",
+      "description": "A shrine about a 5-minute walk from Oshiage Station, said to have been founded in 1468. It enshrines Takamimusubi no Kami. Formerly called Dairokuten-sha, it took its present name in the early Meiji era.",
+      "address": "2-37-9 Oshiage, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Oshiage"
+    },
+    "taikokan": {
+      "name": "Taikokan (Drum Museum)",
+      "description": "A museum that preserves and displays about 900 drums and related materials from around the world. Admission is 500 yen for adults and 150 yen for children.",
+      "address": "4F, 2-1-1 Nishi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "11:00–16:00 (last entry 15:00; closed Mondays except public holidays, and Tuesdays)",
+      "area": "Nishi-Asakusa"
+    },
+    "world-bags-museum": {
+      "name": "World Bags & Luggage Museum",
+      "description": "A museum run by Ace Co., Ltd. with a collection of about 550 bags from around 50 countries, introducing the history and craftsmanship of bags. Admission is free.",
+      "address": "1-8-10 Komagata, Taito-ku, Tokyo",
+      "opening_hours": "10:00–16:30 (closed Sundays, public holidays, New Year period and some irregular days)",
+      "area": "Komagata"
+    },
+    "edo-taito-craft-museum": {
+      "name": "Edo Taito Traditional Crafts Center",
+      "description": "A Taito City facility displaying traditional crafts handed down in the area. Admission is free.",
+      "address": "2-22-13 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "10:00–18:00 (closed 2nd and 4th Tuesdays, or the next day if a public holiday)",
+      "area": "Hisago-dori"
+    },
+    "ichiyo-memorial": {
+      "name": "Ichiyo Memorial Museum",
+      "description": "A Taito City literary museum dedicated to the writer Higuchi Ichiyo, opened in 1961. It holds materials such as a handwritten draft of Takekurabe and a model of her former home. Admission is 300 yen for adults and 100 yen for school students.",
+      "address": "3-18-4 Ryusen, Taito-ku, Tokyo",
+      "opening_hours": "9:00–16:30 (last entry 16:00; closed Mondays, or the next weekday if a public holiday, and New Year period)",
+      "area": "Ryusen"
+    },
+    "ikenami-shotaro-bunko": {
+      "name": "Ikenami Shotaro Memorial Library",
+      "description": "A memorial to the novelist Ikenami Shotaro, known for Onihei Hankacho, located with the Taito City Central Library. It displays his books and personal belongings along with a re-creation of his study.",
+      "address": "3-25-16 Nishi-Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "Mon–Sat 9:00–20:00, Sun and public holidays 9:00–17:00 (closed 3rd Thursdays, New Year period and special maintenance periods)",
+      "area": "Nishi-Asakusa"
+    },
+    "japan-stationery-museum": {
+      "name": "Japan Stationery Museum",
+      "description": "A museum tracing the development of stationery, from writing instruments to early calculators. Exhibits include a replica of a pencil used by the warlord Date Masamune. Admission is free.",
+      "address": "1F, 1-1-15 Yanagibashi, Taito-ku, Tokyo",
+      "opening_hours": "13:00–16:00 (closed Saturdays, Sundays, public holidays and Dec 28–Jan 5; summer and occasional closures)",
+      "area": "Yanagibashi"
+    },
+    "sumida-heritage-museum": {
+      "name": "Sumida Heritage Museum",
+      "description": "A local museum opened in 1998 to introduce the history, culture and traditions of Sumida City. It covers ancient times to the present and displays paintings by survivors of the Great Tokyo Air Raid year-round. Admission is 100 yen for adults.",
+      "address": "2-3-5 Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": "9:00–17:00 (last entry 16:30; closed Mondays and 4th Tuesdays, or the next day if a public holiday, and Dec 29–Jan 2)",
+      "area": "Mukojima"
+    },
+    "tobacco-salt-museum": {
+      "name": "Tobacco & Salt Museum",
+      "description": "A museum operated by JT that introduces the history and culture of tobacco and salt. It moved from Shibuya to Sumida in 2015. Admission is 300 yen for adults and university students and 100 yen for school students (excluding special exhibitions).",
+      "address": "1-16-3 Yokokawa, Sumida-ku, Tokyo",
+      "opening_hours": "10:00–17:00 (last entry 16:30; closed Mondays, or the next weekday if a public holiday, and New Year period)",
+      "area": "Yokokawa"
+    },
+    "postal-museum": {
+      "name": "Postal Museum Japan",
+      "description": "A museum on the history of mail and communications, opened in March 2014 on the 9th floor of Tokyo Solamachi in Tokyo Skytree Town.",
+      "address": "9F Solamachi, Tokyo Skytree Town, 1-1-2 Oshiage, Sumida-ku, Tokyo",
+      "opening_hours": "10:00–17:30 (last entry 17:00; irregular closures)",
+      "area": "Oshiage"
+    },
+    "toyokan": {
+      "name": "Asakusa Toyokan",
+      "description": "The only yose theater in Tokyo devoted mainly to iromono acts such as manzai, comic monologues, sketches and magic. Its official name is Asakusa France-za Engeijo Toyokan.",
+      "address": "4F, 1-43-12 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "Matinee 12:30–17:00 (evening shows irregular)",
+      "area": "Asakusa Rokku"
+    },
+    "mokubatei": {
+      "name": "Mokubatei",
+      "description": "A theater known for its regular rokyoku narrative singing programs. It also hosts rakugo, kodan storytelling and plays.",
+      "address": "2-7-5 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "Varies by show",
+      "area": "Around Senso-ji"
+    },
+    "mokubakan": {
+      "name": "Asakusa Mokubakan Theater",
+      "description": "A popular theater opened in 1977. Leading troupes from across Japan perform plays and dance shows, changing every month.",
+      "address": "2-7-5 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "Matinee 12:00–15:30 / Evening 17:00–20:30",
+      "area": "Around Senso-ji"
+    },
+    "kyugeki": {
+      "name": "Asakusa Kyugeki",
+      "description": "A small theater on the 2nd floor of Asakusa Kyu Club, opened in March 2017. Under the concept of a theater that nurtures people, it stages plays, musicals and talk events.",
+      "address": "2F Asakusa Kyu Club, 2-16-2 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": "Varies by show",
+      "area": "Hisago-dori"
+    },
+    "sumida-aquarium": {
+      "name": "Sumida Aquarium",
+      "description": "An aquarium on the 5th and 6th floors of Solamachi in Tokyo Skytree Town, opened in 2012. It is popular for its Magellanic penguins, jellyfish and garden eels.",
+      "address": "5F–6F Solamachi, Tokyo Skytree Town, 1-1-2 Oshiage, Sumida-ku, Tokyo",
+      "opening_hours": "Varies by day (open year-round with occasional closures)",
+      "area": "Oshiage"
+    },
+    "planetarium-tenku": {
+      "name": "Konica Minolta Planetarium Tenku",
+      "description": "A planetarium on the 7th floor of the East Yard in Tokyo Skytree Town, showing artist collaborations and relaxing healing programs.",
+      "address": "7F East Yard, Tokyo Skytree Town, 1-1-2 Oshiage, Sumida-ku, Tokyo",
+      "opening_hours": "Weekdays 10:30–22:00, weekends and public holidays 9:30–22:00",
+      "area": "Oshiage"
+    },
+    "solamachi": {
+      "name": "Tokyo Solamachi",
+      "description": "A shopping complex next to Tokyo Skytree with more than 300 shops. Seasonal events are held at the 4th-floor Sky Arena and the 1st-floor Solamachi Plaza.",
+      "address": "1-1-2 Oshiage, Sumida-ku, Tokyo",
+      "opening_hours": "10:00–21:00 (restaurants on 6F, 7F, 30F and 31F 11:00–23:00; varies by store)",
+      "area": "Oshiage"
+    },
+    "tokyo-skytree": {
+      "name": "Tokyo Skytree",
+      "description": "A 634 m broadcasting tower and tourist attraction opened in 2012. The Tembo Deck at 350 m and Tembo Galleria at 450 m offer sweeping views of Tokyo, along with seasonal events and limited-time cafes.",
+      "address": "1-1-2 Oshiage, Sumida-ku, Tokyo",
+      "opening_hours": "Varies by day (last entry 1 hour before closing)",
+      "area": "Oshiage"
+    },
+    "tokyo-mizumachi": {
+      "name": "Tokyo Mizumachi",
+      "description": "A commercial complex opened in 2020 under the Tobu Line tracks between Asakusa and Tokyo Skytree stations. Restaurants and shops face Sumida Park and the Kitajukken River.",
+      "address": "1-chome Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": "Varies by store",
+      "area": "Mukojima"
+    },
+    "asakusa-tourist-center": {
+      "name": "Asakusa Culture Tourist Information Center",
+      "description": "Taito City's tourist information center across from Kaminarimon. It offers tourist information on the 1st floor, currency exchange and a nursing room on the 2nd, and an observation terrace and cafe on the 8th.",
+      "address": "2-18-9 Kaminarimon, Taito-ku, Tokyo",
+      "opening_hours": "9:00–20:00 (8F observation terrace until 22:00; open year-round with occasional closures)",
+      "area": "Kaminarimon"
+    },
+    "sumida-park": {
+      "name": "Sumida Park",
+      "description": "A riverside park along the Sumida River. Famous for its cherry blossoms, which can be viewed together with Tokyo Skytree, it also has an open-air cafe and a playground with a whale-shaped slide.",
+      "address": "7-1 Asakusa, Taito-ku, Tokyo, and surrounding area",
+      "opening_hours": null,
+      "area": "Hanakawado"
+    },
+    "sumida-park-soyokaze": {
+      "name": "Sumida Park Soyokaze Plaza",
+      "description": "A plaza on the Sumida City side of Sumida Park that hosts markets, music festivals and other events. Nearby is a Japanese garden that makes use of the pond and other remains of the Mito Tokugawa residence.",
+      "address": "1-chome Mukojima, Sumida-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Mukojima"
+    },
+    "sanyabori-park": {
+      "name": "Sanyabori Park",
+      "description": "A long, narrow park built over the former Sanyabori canal, once plied by the small chokibune boats that carried visitors to Yoshiwara. It has an information board about the boats, and cherry trees bloom in spring.",
+      "address": "From 2-7 Higashi-Asakusa to 7-11-12 Asakusa, Taito-ku, Tokyo",
+      "opening_hours": null,
+      "area": "Imado"
     }
   }
 }
