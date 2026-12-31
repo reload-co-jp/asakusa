@@ -11,6 +11,7 @@ import {
 } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { HotelList } from "@/components/elements/hotel-list"
+import { NearbyPlaces } from "@/components/elements/nearby-places"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
   getNearbyHotels,
@@ -235,6 +236,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             </Link>
           </p>
         )}
+        {!place.genre && (
+          <p style={{ fontSize: ".85rem", margin: "1.5rem 0 0" }}>
+            <Link
+              href={localePath(locale, `/place/type/${place.type}/`)}
+              style={{ color: "var(--accent)" }}
+            >
+              {t.place.typeLink(t.placeTypes[place.type])}
+            </Link>
+          </p>
+        )}
         {place.url && (
           <p style={{ fontSize: ".85rem", margin: "1.5rem 0 0" }}>
             <a
@@ -315,6 +326,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           <ContentList contents={others} />
         </Section>
       )}
+      <NearbyPlaces place={original} />
       <Section
         more={
           place.genre && {

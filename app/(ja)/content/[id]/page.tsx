@@ -5,6 +5,7 @@ import { notFound } from "next/navigation"
 import { FC } from "react"
 import { InArticleAd } from "@/components/elements/ad"
 import { Breadcrumbs, Crumb, JsonLd } from "@/components/elements/breadcrumbs"
+import { NearbyPlaces } from "@/components/elements/nearby-places"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
   AreaLabel,
@@ -29,6 +30,7 @@ import { formatDate } from "@/lib/date"
 import { alternates, getDictionary, localePath } from "@/lib/i18n"
 import { postalAddress, SITE_URL } from "@/lib/json-ld"
 import { renderMarkdown } from "@/lib/markdown"
+import { linkPlaces } from "@/lib/place-links"
 import { EVENT_CATEGORIES } from "@/lib/types"
 
 export const generateStaticParams = () =>
@@ -91,8 +93,11 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       ? { latitude: jaPlace.latitude, longitude: jaPlace.longitude }
       : undefined
   // 本文先頭の見出しがタイトルと同じならh1と重複するため除く
-  const bodyHtml = renderMarkdown(
-    content.body.trimStart().replace(`## ${content.title}\n`, "")
+  const bodyHtml = linkPlaces(
+    renderMarkdown(
+      content.body.trimStart().replace(`## ${content.title}\n`, "")
+    ),
+    locale
   )
   const url = `${SITE_URL}${localePath(locale, `/content/${content.id}/`)}`
   const categoryCrumb: Crumb = {
@@ -318,6 +323,7 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           </Section>
         </div>
       )}
+      {jaPlace && <NearbyPlaces place={jaPlace} />}
     </>
   )
 }

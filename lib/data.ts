@@ -48,24 +48,58 @@ export const getNearbyHotels = (
     .slice(0, limit)
 }
 
+// 位置情報のない施設は距離を比べられないため除く
+const sortByDistance = (
+  items: Place[],
+  latitude: number,
+  longitude: number
+): Place[] => {
+  const origin = { latitude, longitude }
+  return items
+    .flatMap((place) =>
+      place.latitude == null || place.longitude == null
+        ? []
+        : [
+            {
+              place,
+              distance: distanceMeters(origin, {
+                latitude: place.latitude,
+                longitude: place.longitude,
+              }),
+            },
+          ]
+    )
+    .sort((a, b) => a.distance - b.distance)
+    .map(({ place }) => place)
+}
+
 export const getNearbyGourmet = (
   latitude: number,
   longitude: number,
-  limit = 6
-): Place[] => {
-  const origin = { latitude, longitude }
-  const distance = (place: Place): number =>
-    place.latitude == null || place.longitude == null
-      ? Infinity
-      : distanceMeters(origin, {
-          latitude: place.latitude,
-          longitude: place.longitude,
-        })
-  return places
-    .filter((place) => place.genre)
-    .sort((a, b) => distance(a) - distance(b))
-    .slice(0, limit)
-}
+  limit = 6,
+  excludeId?: string
+): Place[] =>
+  sortByDistance(
+    places.filter((place) => place.genre && place.id !== excludeId),
+    latitude,
+    longitude
+  ).slice(0, limit)
+
+// 飲食・物販店以外の近くのスポット
+export const getNearbySpots = (
+  latitude: number,
+  longitude: number,
+  excludeId?: string,
+  limit = 8
+): Place[] =>
+  sortByDistance(
+    places.filter(
+      (place) =>
+        !place.genre && place.type !== "store" && place.id !== excludeId
+    ),
+    latitude,
+    longitude
+  ).slice(0, limit)
 
 export const getGourmetPlacesByArea = (area: GourmetArea): Place[] =>
   places.filter((place) => place.genre && place.area === GOURMET_AREAS[area])
