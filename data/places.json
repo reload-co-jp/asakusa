@@ -78,7 +78,13 @@
     "opening_hours": "昼の部 11:40〜 / 夜の部 16:40〜",
     "phone": "03-3841-6545",
     "url": "https://www.asakusaengei.com/",
-    "image_url": "/images/spots/engei-hall.jpg",
+    "image_url": "/images/spots/engei-hall-exterior.jpg",
+    "image_credit": {
+      "author": "Nesnad",
+      "url": "https://commons.wikimedia.org/wiki/File:Asakusa_Engei_Hall_Oct_20_2021_09-58AM.jpeg",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/"
+    },
     "area": "浅草六区",
     "source_id": "engei-hall",
     "source_url": "https://www.asakusaengei.com/schedule/",
