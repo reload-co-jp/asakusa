@@ -183,6 +183,33 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             width={800}
           />
         )}
+        {place.image_credit && (
+          <p
+            style={{
+              color: "var(--muted)",
+              fontSize: ".75rem",
+              margin: "-1rem 0 1.5rem",
+            }}
+          >
+            <a
+              href={place.image_credit.url}
+              rel="noreferrer"
+              style={{ color: "var(--muted)" }}
+              target="_blank"
+            >
+              {t.place.photoCredit(place.image_credit.author)}
+            </a>
+            {" / "}
+            <a
+              href={place.image_credit.license_url}
+              rel="noreferrer"
+              style={{ color: "var(--muted)" }}
+              target="_blank"
+            >
+              {place.image_credit.license}
+            </a>
+          </p>
+        )}
         <span
           style={{
             color: "var(--muted)",

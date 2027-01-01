@@ -157,6 +157,14 @@ export type HotelTheme = (typeof HOTEL_THEMES)[number]
 
 export type GourmetGenre = keyof typeof GOURMET_GENRES
 
+// 表示条件(撮影者・ライセンスの明記)がある写真の出典
+export type ImageCredit = {
+  author: string
+  url: string
+  license: string
+  license_url: string
+}
+
 export type Place = {
   id: string
   name: string
@@ -169,6 +177,7 @@ export type Place = {
   phone: string | null
   url: string | null
   image_url: string | null
+  image_credit?: ImageCredit
   genre?: GourmetGenre
   area: string
   source_id: string | null

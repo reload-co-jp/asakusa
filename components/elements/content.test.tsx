@@ -16,4 +16,20 @@ describe("Media", () => {
     expect(container.querySelector(".placeholder")).not.toBeNull()
     expect(container.querySelector("img")).toBeNull()
   })
+
+  it("出典の明記が必要なスポット写真は記事カードに使わない", () => {
+    const place = places.find((p) => p.image_url)!
+    place.image_credit = {
+      author: "撮影者",
+      url: "https://example.com/photo",
+      license: "CC BY 4.0",
+      license_url: "https://creativecommons.org/licenses/by/4.0/",
+    }
+    const content = { ...contents[0], image_url: null, place_id: place.id }
+    const { container } = render(
+      <Media content={content} locale="ja" sizes="100vw" />
+    )
+    expect(container.querySelector(".placeholder")).not.toBeNull()
+    expect(container.querySelector("img")).toBeNull()
+  })
 })

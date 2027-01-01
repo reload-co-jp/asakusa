@@ -98,7 +98,9 @@ export const Media: FC<{
   children?: ReactNode
 }> = ({ content: original, locale, sizes, className, priority, children }) => {
   const { content, place } = localized(original, locale)
-  const image = content.image_url ?? place?.image_url
+  // 出典の明記が必要な写真は、出典を表示する施設ページ以外では使わない
+  const image =
+    content.image_url ?? (place?.image_credit ? null : place?.image_url)
   const small = !!image && imageWidth(image) < 400
   return (
     <div
