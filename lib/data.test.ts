@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest"
 import {
   contents,
+  FEATURED_PLACE_IDS,
+  getAlternativeEvents,
   getArchiveMonths,
   ARCHIVE_MIN_EVENTS,
   getContentsByCategory,
@@ -9,18 +11,28 @@ import {
   getMonthEvents,
   getPlaceContents,
   getRelatedContents,
+  isEnded,
   getLatestContents,
   getOngoingContentsByCategory,
   getPlace,
   getNextFestivalEvent,
   getThemeEvents,
   places,
+  getNearbyGourmet,
+  getNearbySpots,
+  getSimilarPlaces,
+  COURSE_IDS,
+  getCoursesByPlace,
 } from "./data"
 
 describe("data", () => {
   it("places / contents が読み込まれる", () => {
     expect(places.length).toBeGreaterThan(0)
     expect(contents.length).toBeGreaterThan(0)
+  })
+
+  it("トップページの主要スポットはすべて存在する", () => {
+    for (const id of FEATURED_PLACE_IDS) expect(getPlace(id), id).toBeDefined()
   })
 
   it("getThemeEvents はタグ付きの終了していないイベントのみ返す", () => {
@@ -107,10 +119,70 @@ describe("data", () => {
 
   it("getRelatedContents は自分を含まず上限以内", () => {
     const target = contents.find((c) => c.place_id === "sensoji")!
-    const related = getRelatedContents(target, 6)
+    const related = getRelatedContents(
+      target,
+      6,
+      new Date("2026-10-17T12:00:00+09:00")
+    )
     expect(related.length).toBeLessThanOrEqual(6)
     expect(related.some((c) => c.id === target.id)).toBe(false)
     expect(related[0]?.place_id).toBe("sensoji")
+  })
+
+  it("getRelatedContents は終了したイベントを後ろに回す", () => {
+    const now = new Date("2026-12-20T12:00:00+09:00")
+    for (const target of contents) {
+      const ended = getRelatedContents(target, 6, now).map((content) =>
+        isEnded(content, now)
+      )
+      expect(ended).toEqual([...ended].sort((a, b) => Number(a) - Number(b)))
+    }
+  })
+
+  it("getAlternativeEvents は終了していないイベントを同じ施設優先で返す", () => {
+    const now = new Date("2026-12-20T12:00:00+09:00")
+    const target = contents.find(
+      (content) => content.place_id === "hanagekijo" && isEnded(content, now)
+    )!
+    const events = getAlternativeEvents(target, now)
+    expect(events[0].place_id).toBe("hanagekijo")
+    expect(events.some((content) => isEnded(content, now))).toBe(false)
+    expect(events.some((content) => content.id === target.id)).toBe(false)
+  })
+
+  it("getSimilarPlaces は同じ種別・ジャンルのみ12件までで、周辺の施設と重複しない", () => {
+    for (const place of places) {
+      const similar = getSimilarPlaces(place)
+      const { latitude, longitude } = place
+      const nearby =
+        latitude != null && longitude != null
+          ? [
+              ...getNearbySpots(latitude, longitude, place.id),
+              ...getNearbyGourmet(latitude, longitude, 8, place.id),
+            ].map(({ id }) => id)
+          : []
+      expect(similar.length).toBeLessThanOrEqual(12)
+      for (const other of similar) {
+        expect(other.id).not.toBe(place.id)
+        expect(nearby).not.toContain(other.id)
+        expect(other.genre).toBe(place.genre)
+        if (!place.genre) expect(other.type).toBe(place.type)
+      }
+    }
+  })
+
+  it("モデルコースは本文でリンクした施設から引ける", () => {
+    const placeIds = new Set(places.map((place) => place.id))
+    for (const id of COURSE_IDS) {
+      const course = contents.find((content) => content.id === id)!
+      const linked = [...course.body.matchAll(/\]\(\/place\/([\w-]+)\)/g)]
+      expect(linked.length).toBeGreaterThan(0)
+      for (const [, placeId] of linked) {
+        expect(placeIds.has(placeId), placeId).toBe(true)
+        expect(getCoursesByPlace(placeId)).toContain(course)
+      }
+    }
+    expect(getCoursesByPlace("rox")).toEqual([])
   })
 
   it("getArchiveMonths はしきい値以上の月のみ", () => {

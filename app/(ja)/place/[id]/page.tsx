@@ -11,12 +11,16 @@ import {
 } from "@/components/elements/breadcrumbs"
 import { ContentList, Section } from "@/components/elements/content"
 import { HotelList } from "@/components/elements/hotel-list"
+import { NearbyPlaces } from "@/components/elements/nearby-places"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
+  getCoursesByPlace,
   getNearbyHotels,
   getPlace,
   getPlaceContents,
+  getSimilarPlaces,
   gourmetAreas,
+  isTranslated,
   localizePlace,
   places,
 } from "@/lib/data"
@@ -104,6 +108,10 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { locale, t } = await getDictionary()
   const place = localizePlace(original, locale)
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
+  const courses = getCoursesByPlace(place.id).filter((course) =>
+    isTranslated(course, locale)
+  )
+  const similar = getSimilarPlaces(original)
   // 緯度経度未設定の施設は雷門基準
   const hotels = getNearbyHotels(
     place.latitude ?? 35.7111,
@@ -175,6 +183,33 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
             width={800}
           />
         )}
+        {place.image_credit && (
+          <p
+            style={{
+              color: "var(--muted)",
+              fontSize: ".75rem",
+              margin: "-1rem 0 1.5rem",
+            }}
+          >
+            <a
+              href={place.image_credit.url}
+              rel="noreferrer"
+              style={{ color: "var(--muted)" }}
+              target="_blank"
+            >
+              {t.place.photoCredit(place.image_credit.author)}
+            </a>
+            {" / "}
+            <a
+              href={place.image_credit.license_url}
+              rel="noreferrer"
+              style={{ color: "var(--muted)" }}
+              target="_blank"
+            >
+              {place.image_credit.license}
+            </a>
+          </p>
+        )}
         <span
           style={{
             color: "var(--muted)",
@@ -232,6 +267,16 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
               style={{ color: "var(--accent)" }}
             >
               {t.gourmet.areaLink(place.area)}
+            </Link>
+          </p>
+        )}
+        {!place.genre && (
+          <p style={{ fontSize: ".85rem", margin: "1.5rem 0 0" }}>
+            <Link
+              href={localePath(locale, `/place/type/${place.type}/`)}
+              style={{ color: "var(--accent)" }}
+            >
+              {t.place.typeLink(t.placeTypes[place.type])}
             </Link>
           </p>
         )}
@@ -301,44 +346,52 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       </article>
       <InArticleAd />
       {ongoing.length > 0 && (
-        <Section title={t.place.ongoing(place.name)}>
+        <Section title={t.place.ongoing(place.name)} track="place_events">
           <ContentList contents={ongoing} />
         </Section>
       )}
       {upcoming.length > 0 && (
-        <Section title={t.place.upcoming(place.name)}>
+        <Section title={t.place.upcoming(place.name)} track="place_events">
           <ContentList contents={upcoming} />
         </Section>
       )}
       {others.length > 0 && (
-        <Section title={t.place.others(place.name)}>
+        <Section title={t.place.others(place.name)} track="place_events">
           <ContentList contents={others} />
         </Section>
       )}
-      <Section
-        more={
-          place.genre && {
-            href: localePath(locale, "/gourmet/"),
-            label: t.gourmet.viewAll,
+      {courses.length > 0 && (
+        <Section title={t.place.courses(place.name)} track="place_courses">
+          <ContentList contents={courses} />
+        </Section>
+      )}
+      <NearbyPlaces place={original} />
+      {similar.length > 0 && (
+        <Section
+          more={{
+            href: localePath(
+              locale,
+              place.genre
+                ? `/gourmet/${place.genre}/`
+                : `/place/type/${place.type}/`
+            ),
+            label: t.home.viewAll,
+          }}
+          title={
+            place.genre
+              ? t.gourmet.sameGenre(t.gourmetGenres[place.genre])
+              : t.place.otherPlaces(t.placeTypes[place.type])
           }
-        }
-        title={
-          place.genre
-            ? t.gourmet.sameGenre(t.gourmetGenres[place.genre])
-            : t.place.otherPlaces
-        }
-      >
-        <LinkList
-          links={places
-            .filter(
-              (other) => other.id !== place.id && other.genre === place.genre
-            )
-            .map((other) => ({
+          track="similar_places"
+        >
+          <LinkList
+            links={similar.map((other) => ({
               name: localizePlace(other, locale).name,
               href: `/place/${other.id}/`,
             }))}
-        />
-      </Section>
+          />
+        </Section>
+      )}
     </>
   )
 }

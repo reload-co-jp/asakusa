@@ -98,8 +98,10 @@ export const Media: FC<{
   children?: ReactNode
 }> = ({ content: original, locale, sizes, className, priority, children }) => {
   const { content, place } = localized(original, locale)
-  const image = content.image_url ?? place?.image_url
-  const small = image !== undefined && imageWidth(image) < 400
+  // 出典の明記が必要な写真は、出典を表示する施設ページ以外では使わない
+  const image =
+    content.image_url ?? (place?.image_credit ? null : place?.image_url)
+  const small = !!image && imageWidth(image) < 400
   return (
     <div
       className={`media${small ? " media--small" : ""}${className ? ` ${className}` : ""}`}
@@ -397,11 +399,22 @@ export const Section: FC<{
   id?: string
   // 見出し右の「すべて見る」リンク(言語プレフィックス付きで渡す)
   more?: { href: string; label: string }
+  // クリック計測の枠名(LinkTracker)
+  track?: string
   children: ReactNode
-}> = ({ title, eyebrow, description, level = 2, id, more, children }) => {
+}> = ({
+  title,
+  eyebrow,
+  description,
+  level = 2,
+  id,
+  more,
+  track,
+  children,
+}) => {
   const Heading = level === 1 ? "h1" : "h2"
   return (
-    <section className="section" id={id}>
+    <section className="section" data-track={track} id={id}>
       <header className="section__head">
         {eyebrow && (
           <span aria-hidden="true" className="section__eyebrow">

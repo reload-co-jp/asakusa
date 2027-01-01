@@ -18,8 +18,8 @@ import {
   getTodayEvents,
   getWeekendEvents,
   getContentsByCategory,
+  featuredPlaces,
   localizePlace,
-  places,
 } from "@/lib/data"
 import { formatShortDate, jstDateString } from "@/lib/date"
 import { alternates, getDictionary, HTML_LANG, localePath } from "@/lib/i18n"
@@ -214,14 +214,17 @@ const Page: FC = async () => {
           )}
         />
       </Section>
-      <Section eyebrow="SPOTS" title={t.home.places}>
+      <Section
+        eyebrow="SPOTS"
+        more={{ href: href("/place/"), label: t.place.viewAll }}
+        title={t.home.places}
+        track="home_spots"
+      >
         <LinkList
-          links={places
-            .filter((place) => !place.genre)
-            .map((place) => ({
-              name: localizePlace(place, locale).name,
-              href: `/place/${place.id}/`,
-            }))}
+          links={featuredPlaces.map((place) => ({
+            name: localizePlace(place, locale).name,
+            href: `/place/${place.id}/`,
+          }))}
         />
       </Section>
     </>
