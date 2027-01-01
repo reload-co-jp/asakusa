@@ -248,27 +248,31 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
           }}
         />
         <InArticleAd />
-        <ul
-          style={{
-            background: "var(--surface)",
-            borderLeft: "2px solid var(--accent)",
-            display: "grid",
-            gap: ".6rem",
-            listStyle: "none",
-            margin: "2rem 0 0",
-            padding: "1.25rem 1.5rem",
-          }}
-        >
-          {content.start_at && (
-            <InfoRow
-              label={t.content.period}
-              value={formatContentPeriod(content, locale)}
-            />
-          )}
-          {place && <InfoRow label={t.content.place} value={place.name} />}
-          {place && <InfoRow label={t.content.address} value={place.address} />}
-          {source && <InfoRow label={t.content.source} value={source.name} />}
-        </ul>
+        {(content.start_at || place || source) && (
+          <ul
+            style={{
+              background: "var(--surface)",
+              borderLeft: "2px solid var(--accent)",
+              display: "grid",
+              gap: ".6rem",
+              listStyle: "none",
+              margin: "2rem 0 0",
+              padding: "1.25rem 1.5rem",
+            }}
+          >
+            {content.start_at && (
+              <InfoRow
+                label={t.content.period}
+                value={formatContentPeriod(content, locale)}
+              />
+            )}
+            {place && <InfoRow label={t.content.place} value={place.name} />}
+            {place && (
+              <InfoRow label={t.content.address} value={place.address} />
+            )}
+            {source && <InfoRow label={t.content.source} value={source.name} />}
+          </ul>
+        )}
         {place && coords && (
           <PlaceMap
             {...coords}

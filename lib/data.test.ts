@@ -21,6 +21,8 @@ import {
   getNearbyGourmet,
   getNearbySpots,
   getSimilarPlaces,
+  COURSE_IDS,
+  getCoursesByPlace,
 } from "./data"
 
 describe("data", () => {
@@ -167,6 +169,20 @@ describe("data", () => {
         if (!place.genre) expect(other.type).toBe(place.type)
       }
     }
+  })
+
+  it("モデルコースは本文でリンクした施設から引ける", () => {
+    const placeIds = new Set(places.map((place) => place.id))
+    for (const id of COURSE_IDS) {
+      const course = contents.find((content) => content.id === id)!
+      const linked = [...course.body.matchAll(/\]\(\/place\/([\w-]+)\)/g)]
+      expect(linked.length).toBeGreaterThan(0)
+      for (const [, placeId] of linked) {
+        expect(placeIds.has(placeId), placeId).toBe(true)
+        expect(getCoursesByPlace(placeId)).toContain(course)
+      }
+    }
+    expect(getCoursesByPlace("rox")).toEqual([])
   })
 
   it("getArchiveMonths はしきい値以上の月のみ", () => {

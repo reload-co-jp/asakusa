@@ -343,6 +343,16 @@ export const getPlaceContents = (placeId: string, now = new Date()) => {
   }
 }
 
+// モデルコースの記事。本文でリンクしている施設のページから案内する
+export const COURSE_IDS = [1062, 1063, 1064]
+
+export const getCoursesByPlace = (placeId: string): Content[] =>
+  contents.filter(
+    (content) =>
+      COURSE_IDS.includes(content.id) &&
+      content.body.includes(`](/place/${placeId})`)
+  )
+
 export const getCategoryCount = (category: Category): number =>
   contents.filter((content) => content.category === category).length
 

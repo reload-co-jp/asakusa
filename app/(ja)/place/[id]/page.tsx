@@ -14,11 +14,13 @@ import { HotelList } from "@/components/elements/hotel-list"
 import { NearbyPlaces } from "@/components/elements/nearby-places"
 import { googleMapsUrl, PlaceMap } from "@/components/elements/place-map"
 import {
+  getCoursesByPlace,
   getNearbyHotels,
   getPlace,
   getPlaceContents,
   getSimilarPlaces,
   gourmetAreas,
+  isTranslated,
   localizePlace,
   places,
 } from "@/lib/data"
@@ -106,6 +108,9 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
   const { locale, t } = await getDictionary()
   const place = localizePlace(original, locale)
   const { ongoing, upcoming, others } = getPlaceContents(place.id)
+  const courses = getCoursesByPlace(place.id).filter((course) =>
+    isTranslated(course, locale)
+  )
   const similar = getSimilarPlaces(original)
   // 緯度経度未設定の施設は雷門基準
   const hotels = getNearbyHotels(
@@ -326,6 +331,11 @@ const Page: FC<{ params: Promise<{ id: string }> }> = async ({ params }) => {
       {others.length > 0 && (
         <Section title={t.place.others(place.name)} track="place_events">
           <ContentList contents={others} />
+        </Section>
+      )}
+      {courses.length > 0 && (
+        <Section title={t.place.courses(place.name)} track="place_courses">
+          <ContentList contents={courses} />
         </Section>
       )}
       <NearbyPlaces place={original} />
